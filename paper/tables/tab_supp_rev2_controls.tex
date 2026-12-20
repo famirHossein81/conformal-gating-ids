@@ -1,0 +1,96 @@
+{\tiny\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{llrrrl}
+\caption{\textbf{Extended Revision Controls: Per-Scheme HPO, Overlap Purge, Hygiene, Score/Allocation Ablations, and Raw-Rare Endpoints ($J=10$).} Consolidated verification runs from \texttt{rev2-core-controls}, \texttt{rev2-hygiene-conformal}, and \texttt{rev2-ablation-alloc-cost}.}\\
+\label{tab:supp_rev2_controls}\\
+\toprule
+\textbf{Control / Audit} & \textbf{Condition} & \textbf{Rare Macro-F1} & \textbf{Rare Recall} & \textbf{Benign FPR} & \textbf{Key Detail} \\
+\midrule
+\endfirsthead
+\multicolumn{6}{c}{{\bfseries Table \thetable\ continued}} \\\toprule\textbf{Control / Audit} & \textbf{Condition} & \textbf{Rare Macro-F1} & \textbf{Rare Recall} & \textbf{Benign FPR} & \textbf{Key Detail} \\\midrule\endhead
+\bottomrule\endlastfoot
+Per-Scheme HPO (M3/A7) & ciciot LightGBM (cb) & 0.6149 $\pm$ 0.0047 & 0.5729 & 1.01\% & 20-trial TPE optimizing rare macro-F1 \\
+Per-Scheme HPO (M3/A7) & ciciot LightGBM (none) & 0.5773 $\pm$ 0.0050 & 0.5150 & 0.96\% & 20-trial TPE optimizing rare macro-F1 \\
+Per-Scheme HPO (M3/A7) & unsw\_random LightGBM (cb) & 0.3773 $\pm$ 0.0189 & 0.4934 & 0.99\% & 20-trial TPE optimizing rare macro-F1 \\
+Per-Scheme HPO (M3/A7) & unsw\_random LightGBM (none) & 0.3299 $\pm$ 0.0200 & 0.2959 & 1.00\% & 20-trial TPE optimizing rare macro-F1 \\
+\midrule
+UNSW-Off. Clean/Purged (A1/M4/H4) & full / conformal\_0.01: LightGBM (cb) & 0.3337 $\pm$ 0.0061 & 0.5632 & 3.90\% & Train-only HPO; 5 splits x 2 seeds \\
+UNSW-Off. Clean/Purged (A1/M4/H4) & full / conformal\_0.01: LightGBM (none) & 0.2852 $\pm$ 0.0197 & 0.3133 & 4.36\% & Train-only HPO; 5 splits x 2 seeds \\
+UNSW-Off. Clean/Purged (A1/M4/H4) & full / conformal\_0.01: XGBoost (cb) & 0.3153 $\pm$ 0.0079 & 0.5616 & 3.89\% & Train-only HPO; 5 splits x 2 seeds \\
+UNSW-Off. Clean/Purged (A1/M4/H4) & full / matched\_fpr\_3.5pct: LightGBM (cb) & 0.3356 $\pm$ 0.0059 & 0.5609 & 3.50\% & Train-only HPO; 5 splits x 2 seeds \\
+UNSW-Off. Clean/Purged (A1/M4/H4) & full / matched\_fpr\_3.5pct: LightGBM (none) & 0.2884 $\pm$ 0.0211 & 0.3108 & 3.50\% & Train-only HPO; 5 splits x 2 seeds \\
+UNSW-Off. Clean/Purged (A1/M4/H4) & full / matched\_fpr\_3.5pct: XGBoost (cb) & 0.3181 $\pm$ 0.0062 & 0.5603 & 3.50\% & Train-only HPO; 5 splits x 2 seeds \\
+UNSW-Off. Clean/Purged (A1/M4/H4) & purged\_no\_overlap / conformal\_0.01: LightGBM (cb) & 0.3719 $\pm$ 0.0075 & 0.5728 & 4.05\% & Train-only HPO; 5 splits x 2 seeds \\
+UNSW-Off. Clean/Purged (A1/M4/H4) & purged\_no\_overlap / conformal\_0.01: LightGBM (none) & 0.3118 $\pm$ 0.0208 & 0.3139 & 4.52\% & Train-only HPO; 5 splits x 2 seeds \\
+UNSW-Off. Clean/Purged (A1/M4/H4) & purged\_no\_overlap / conformal\_0.01: XGBoost (cb) & 0.3522 $\pm$ 0.0077 & 0.5774 & 4.03\% & Train-only HPO; 5 splits x 2 seeds \\
+\midrule
+Linear Anchor (H5) & botiot LogisticRegression (cb) & 0.1374 $\pm$ 0.0663 & 0.2152 & 1.68\% & StandardScaler + OHE \\
+Linear Anchor (H5) & botiot LogisticRegression (none) & 0.1245 $\pm$ 0.0766 & 0.0949 & 1.69\% & StandardScaler + OHE \\
+Linear Anchor (H5) & ciciot LogisticRegression (cb) & 0.4024 $\pm$ 0.0109 & 0.3668 & 0.96\% & StandardScaler + OHE \\
+Linear Anchor (H5) & ciciot LogisticRegression (none) & 0.3497 $\pm$ 0.0096 & 0.3191 & 0.99\% & StandardScaler + OHE \\
+Linear Anchor (H5) & edge LogisticRegression (cb) & 0.7578 $\pm$ 0.1864 & 0.7052 & 0.99\% & StandardScaler + OHE \\
+Linear Anchor (H5) & edge LogisticRegression (none) & 0.7966 $\pm$ 0.1324 & 0.7522 & 1.00\% & StandardScaler + OHE \\
+Linear Anchor (H5) & unsw\_official LogisticRegression (cb) & 0.1356 $\pm$ 0.0116 & 0.4009 & 2.94\% & StandardScaler + OHE \\
+Linear Anchor (H5) & unsw\_official LogisticRegression (none) & 0.0315 $\pm$ 0.0210 & 0.0232 & 2.81\% & StandardScaler + OHE \\
+Linear Anchor (H5) & unsw\_random LogisticRegression (cb) & 0.1169 $\pm$ 0.0191 & 0.2878 & 0.99\% & StandardScaler + OHE \\
+Linear Anchor (H5) & unsw\_random LogisticRegression (none) & 0.0316 $\pm$ 0.0178 & 0.0185 & 0.99\% & StandardScaler + OHE \\
+\midrule
+Extended Hygiene (A5/P3) & ciciot \texttt{no\_win} (34f, cb) & 0.5213 $\pm$ 0.0133 & 0.4775 & 0.97\% & Ablating ct\_ / ident / window features \\
+Extended Hygiene (A5/P3) & ciciot \texttt{no\_win} (34f, none) & 0.4906 $\pm$ 0.0112 & 0.4231 & 0.94\% & Ablating ct\_ / ident / window features \\
+Extended Hygiene (A5/P3) & edge \texttt{no\_ident} (42f, cb) & 0.4444 $\pm$ 0.3105 & 0.4828 & 0.82\% & Ablating ct\_ / ident / window features \\
+Extended Hygiene (A5/P3) & edge \texttt{no\_ident} (42f, none) & 0.4921 $\pm$ 0.2946 & 0.4989 & 0.81\% & Ablating ct\_ / ident / window features \\
+Extended Hygiene (A5/P3) & unsw\_random \texttt{no\_ct} (30f, cb) & 0.3165 $\pm$ 0.0137 & 0.3870 & 1.00\% & Ablating ct\_ / ident / window features \\
+Extended Hygiene (A5/P3) & unsw\_random \texttt{no\_ct} (30f, none) & 0.2408 $\pm$ 0.0476 & 0.2019 & 0.95\% & Ablating ct\_ / ident / window features \\
+\midrule
+Bot-IoT Conflict Purge (H3) & baseline (cb) & 0.6604 $\pm$ 0.1007 & 0.7477 & 3.03\% & $n_{\mathrm{cal}}=88.8$ \\
+Bot-IoT Conflict Purge (H3) & purge\_cal\_and\_test (cb) & 0.6546 $\pm$ 0.0953 & 0.7486 & 0.61\% & $n_{\mathrm{cal}}=85.5$ \\
+Bot-IoT Conflict Purge (H3) & purge\_cal\_only (cb) & 0.6622 $\pm$ 0.0921 & 0.7699 & 3.03\% & $n_{\mathrm{cal}}=85.5$ \\
+Bot-IoT Conflict Purge (H3) & purge\_test\_only (cb) & 0.6441 $\pm$ 0.0988 & 0.7146 & 0.61\% & $n_{\mathrm{cal}}=88.8$ \\
+\midrule
+Score Ablation (K2) & ciciot \texttt{1\_minus\_max\_att} & 0.0000 $\pm$ 0.0000 & 0.0000 & 1.03\% & Same folds, alpha=0.01 \\
+Score Ablation (K2) & ciciot \texttt{1\_minus\_p0} & 0.6057 $\pm$ 0.0044 & 0.5550 & 0.94\% & Same folds, alpha=0.01 \\
+Score Ablation (K2) & ciciot \texttt{isotonic\_split} & 0.6016 $\pm$ 0.0063 & 0.5478 & 0.75\% & Same folds, alpha=0.01 \\
+Score Ablation (K2) & ciciot \texttt{margin\_max\_att\_minus\_p0} & 0.5704 $\pm$ 0.0037 & 0.5023 & 1.05\% & Same folds, alpha=0.01 \\
+Score Ablation (K2) & unsw\_random \texttt{1\_minus\_max\_att} & 0.0000 $\pm$ 0.0000 & 0.0000 & 0.96\% & Same folds, alpha=0.01 \\
+Score Ablation (K2) & unsw\_random \texttt{1\_minus\_p0} & 0.3803 $\pm$ 0.0156 & 0.4686 & 0.98\% & Same folds, alpha=0.01 \\
+Score Ablation (K2) & unsw\_random \texttt{isotonic\_split} & 0.3808 $\pm$ 0.0139 & 0.4648 & 0.81\% & Same folds, alpha=0.01 \\
+Score Ablation (K2) & unsw\_random \texttt{margin\_max\_att\_minus\_p0} & 0.3700 $\pm$ 0.0251 & 0.3626 & 1.00\% & Same folds, alpha=0.01 \\
+\midrule
+Edge Tie-Breaking (A3) & edge \texttt{deterministic\_strict} & 0.4683 $\pm$ 0.3697 & -- & 0.71\% & Tie mass at q=1.11\% \\
+Edge Tie-Breaking (A3) & edge \texttt{randomized\_tie\_break} & 0.5001 $\pm$ 0.3288 & -- & 0.83\% & Tie mass at q=1.11\% \\
+\midrule
+Routed Train \& PR-AUC (A6/J1) & ciciot \texttt{2tier\_routed\_trained} & 0.5503 & 0.4990 & 1.00\% & Rare PR-AUC=0.5860 \\
+Routed Train \& PR-AUC (A6/J1) & ciciot \texttt{2tier\_teacher\_forced} & 0.5522 & 0.5021 & 1.00\% & Rare PR-AUC=0.6450 \\
+Routed Train \& PR-AUC (A6/J1) & ciciot \texttt{flat\_cb} & 0.6057 & 0.5550 & 0.94\% & Rare PR-AUC=0.6451 \\
+Routed Train \& PR-AUC (A6/J1) & unsw\_random \texttt{2tier\_routed\_trained} & 0.3833 & 0.4678 & 0.98\% & Rare PR-AUC=0.3996 \\
+Routed Train \& PR-AUC (A6/J1) & unsw\_random \texttt{2tier\_teacher\_forced} & 0.3856 & 0.4745 & 0.98\% & Rare PR-AUC=0.4193 \\
+Routed Train \& PR-AUC (A6/J1) & unsw\_random \texttt{flat\_cb} & 0.3803 & 0.4686 & 0.98\% & Rare PR-AUC=0.4071 \\
+\midrule
+Allocation Sens. (K3) & botiot cal=12.5\% 2tier (cb) & 0.7722 $\pm$ 0.0168 & -- & 1.32\% & $n_{\mathrm{cal}}=51$ \\
+Allocation Sens. (K3) & botiot cal=12.5\% flat (cb) & 0.6910 $\pm$ 0.1132 & -- & 0.00\% & $n_{\mathrm{cal}}=51$ \\
+Allocation Sens. (K3) & botiot cal=12.5\% flat (none) & 0.5985 $\pm$ 0.0205 & -- & 0.00\% & $n_{\mathrm{cal}}=51$ \\
+Allocation Sens. (K3) & botiot cal=25.0\% 2tier (cb) & 0.6569 $\pm$ 0.0960 & -- & 1.76\% & $n_{\mathrm{cal}}=83$ \\
+Allocation Sens. (K3) & botiot cal=25.0\% flat (cb) & 0.6376 $\pm$ 0.1017 & -- & 3.66\% & $n_{\mathrm{cal}}=83$ \\
+Allocation Sens. (K3) & botiot cal=25.0\% flat (none) & 0.5839 $\pm$ 0.0234 & -- & 3.47\% & $n_{\mathrm{cal}}=83$ \\
+Allocation Sens. (K3) & ciciot cal=5.0\% 2tier (cb) & 0.5559 $\pm$ 0.0114 & -- & 0.91\% & $n_{\mathrm{cal}}=782$ \\
+Allocation Sens. (K3) & ciciot cal=5.0\% flat (cb) & 0.6081 $\pm$ 0.0060 & -- & 0.89\% & $n_{\mathrm{cal}}=782$ \\
+Allocation Sens. (K3) & ciciot cal=5.0\% flat (none) & 0.5820 $\pm$ 0.0073 & -- & 0.83\% & $n_{\mathrm{cal}}=782$ \\
+Allocation Sens. (K3) & ciciot cal=12.5\% 2tier (cb) & 0.5554 $\pm$ 0.0119 & -- & 0.96\% & $n_{\mathrm{cal}}=1936$ \\
+Allocation Sens. (K3) & ciciot cal=12.5\% flat (cb) & 0.6089 $\pm$ 0.0041 & -- & 1.09\% & $n_{\mathrm{cal}}=1936$ \\
+Allocation Sens. (K3) & ciciot cal=12.5\% flat (none) & 0.5804 $\pm$ 0.0050 & -- & 0.93\% & $n_{\mathrm{cal}}=1936$ \\
+Allocation Sens. (K3) & ciciot cal=25.0\% 2tier (cb) & 0.5514 $\pm$ 0.0049 & -- & 0.99\% & $n_{\mathrm{cal}}=3928$ \\
+Allocation Sens. (K3) & ciciot cal=25.0\% flat (cb) & 0.6066 $\pm$ 0.0039 & -- & 0.93\% & $n_{\mathrm{cal}}=3928$ \\
+Allocation Sens. (K3) & ciciot cal=25.0\% flat (none) & 0.5752 $\pm$ 0.0037 & -- & 0.91\% & $n_{\mathrm{cal}}=3928$ \\
+\midrule
+H5 Representation/SMOTE (B5/J2) & ciciot \texttt{SMOTE\_LightGBM\_cb} & 0.5903 $\pm$ 0.0028 & -- & 0.97\% & Matched representation/weighting \\
+H5 Representation/SMOTE (B5/J2) & unsw\_random \texttt{OneHot\_RF\_cb} & 0.3813 $\pm$ 0.0224 & -- & 1.04\% & Matched representation/weighting \\
+H5 Representation/SMOTE (B5/J2) & unsw\_random \texttt{OneHot\_XGB\_cb} & 0.3837 $\pm$ 0.0212 & -- & 1.06\% & Matched representation/weighting \\
+H5 Representation/SMOTE (B5/J2) & unsw\_random \texttt{SMOTE\_LightGBM\_cb} & 0.3442 $\pm$ 0.0211 & -- & 0.99\% & Matched representation/weighting \\
+\midrule
+Raw-Rare Endpoint (C13) & botiot (none, 6 cls) & 0.5862 $\pm$ 0.0438 & -- & -- & vs 4 sampled classes \\
+Raw-Rare Endpoint (C13) & botiot (cb, 6 cls) & 0.6158 $\pm$ 0.0641 & -- & -- & vs 4 sampled classes \\
+Raw-Rare Endpoint (C13) & ciciot (none, 22 cls) & 0.5937 $\pm$ 0.0035 & -- & -- & vs 18 sampled classes \\
+Raw-Rare Endpoint (C13) & ciciot (cb, 22 cls) & 0.6174 $\pm$ 0.0043 & -- & -- & vs 18 sampled classes \\
+Raw-Rare Endpoint (C13) & edge (none, 3 cls) & 0.7203 $\pm$ 0.2027 & -- & -- & vs 2 sampled classes \\
+Raw-Rare Endpoint (C13) & edge (cb, 3 cls) & 0.7220 $\pm$ 0.2018 & -- & -- & vs 2 sampled classes \\
+\end{longtable}
+}

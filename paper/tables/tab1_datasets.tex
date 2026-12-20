@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\caption{\textbf{Evaluated IoT and Network Intrusion Benchmark Datasets.} Characteristics after protocol-specified two-pass sampling, duplicate group hashing, and feature sanitization. Unique flows across the four underlying corpora total $2{,}354{,}929$ ($236{,}940 + 257{,}673 + 550{,}734 + 1{,}309{,}582$; UNSW-NB15 appears under two evaluation splits). \textbf{Dup.\ Groups (\%)} reports within-partition feature-identical groups; \textbf{Test-in-Train (\%)} reports exact cross-partition test-to-train overlap (applicable to the official split). On Bot-IoT, $20.5\%$ ($48{,}578$ flows across $2{,}561$ groups) carry conflicting labels within feature-identical groups.}
+\label{tab:datasets}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrp{5.2cm}rrrl}
+\toprule
+\textbf{Dataset} & \textbf{Total Flows} & \textbf{Benign Flows} & \textbf{Attack Classes} & \textbf{Rare Set ($<2\%$ sampled)} & \textbf{Feats} & \textbf{Dup.\ Groups (\%)} & \textbf{Test-in-Train (\%)} & \textbf{Source / Protocol} \\
+\midrule
+Bot-IoT (5\% Extract) & 236,940 & 477 & 10 & \textit{DDoS-HTTP, DoS-HTTP, Theft-Data\_Exfiltration, Theft-Keylogging} & 18 & 35.7\% & -- & \texttt{vigneshvenkateswaran/bot-iot-5-data} \\
+UNSW-NB15 (Exchangeable) & 257,673 & 93,000 & 9 & \textit{Analysis, Backdoor, Shellcode, Worms} & 42 & 40.4\% & -- & \texttt{mrwellsdavid/unsw-nb15 (unsw\_random)} \\
+UNSW-NB15 (Official Drift) & 257,673 & 93,000 & 9 & \textit{Analysis, Backdoor, Shellcode, Worms} & 42 & -- & 10.4\% & \texttt{mrwellsdavid/unsw-nb15 (unsw\_official)} \\
+Edge-IIoTset & 550,734 & 161,377 & 14 & \textit{Fingerprinting, MITM} & 46 & 3.0\% & -- & \texttt{mohamedamineferrag/edgeiiotset} \\
+CICIoT2023 & 1,309,582 & 21,707 & 33 & \textit{Backdoor\_Malware, BrowserHijacking, CommandInjection, DDoS-ACK\_Frag., DDoS-ICMP\_Frag., DDoS-SlowLoris, DDoS-UDP\_Frag., DNS\_Spoofing, DictBruteForce, MITM-ArpSpoofing, Mirai-greeth\_flood, Mirai-greip\_flood, Mirai-udpplain, Recon-HostDiscovery, Recon-PingSweep, SqlInjection, Uploading\_Attack, XSS} & 45 & 7.5\% & -- & \texttt{congyuanxu/ciciot2023} \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

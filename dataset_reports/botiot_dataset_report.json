@@ -1,0 +1,115 @@
+{
+  "dataset": "Bot-IoT",
+  "source": "vigneshvenkateswaran/bot-iot-5-data",
+  "raw_counts": {
+    "DoS-TCP": 615800,
+    "DoS-UDP": 1032975,
+    "DoS-HTTP": 1485,
+    "DDoS-TCP": 977380,
+    "DDoS-HTTP": 989,
+    "DDoS-UDP": 948255,
+    "Reconnaissance-Service_Scan": 73168,
+    "Reconnaissance-OS_Fingerprint": 17914,
+    "Benign": 477,
+    "Theft-Keylogging": 73,
+    "Theft-Data_Exfiltration": 6
+  },
+  "sampled_counts": {
+    "Reconnaissance-Service_Scan": 73168,
+    "DoS-UDP": 41402,
+    "DDoS-TCP": 38853,
+    "DDoS-UDP": 37927,
+    "DoS-TCP": 24646,
+    "Reconnaissance-OS_Fingerprint": 17914,
+    "DoS-HTTP": 1485,
+    "DDoS-HTTP": 989,
+    "Benign": 477,
+    "Theft-Keylogging": 73,
+    "Theft-Data_Exfiltration": 6
+  },
+  "rare_classes": [
+    "DDoS-HTTP",
+    "DoS-HTTP",
+    "Theft-Data_Exfiltration",
+    "Theft-Keylogging"
+  ],
+  "family_map": {
+    "Benign": "Benign",
+    "DoS-HTTP": "DoS",
+    "DoS-TCP": "DoS",
+    "DoS-UDP": "DoS",
+    "DDoS-HTTP": "DDoS",
+    "DDoS-TCP": "DDoS",
+    "DDoS-UDP": "DDoS",
+    "Reconnaissance-OS_Fingerprint": "Reconnaissance",
+    "Reconnaissance-Service_Scan": "Reconnaissance",
+    "Theft-Keylogging": "Theft",
+    "Theft-Data_Exfiltration": "Theft"
+  },
+  "features_main": [
+    "proto",
+    "flgs",
+    "state",
+    "pkts",
+    "bytes",
+    "dur",
+    "mean",
+    "stddev",
+    "sum",
+    "min",
+    "max",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "srate",
+    "drate"
+  ],
+  "features_dropped_reasons": {
+    "identifiers_time": [
+      "pkseqid",
+      "stime",
+      "ltime",
+      "saddr",
+      "daddr",
+      "sport",
+      "dport",
+      "seq"
+    ],
+    "redundant_encodings": [
+      "flgs_number",
+      "proto_number",
+      "state_number"
+    ],
+    "leakage_aggregates": [
+      "tnbpsrcip",
+      "tnbpdstip",
+      "tnp_psrcip",
+      "tnp_pdstip",
+      "tnp_perproto",
+      "tnp_per_dport",
+      "ar_p_proto_p_srcip",
+      "ar_p_proto_p_dstip",
+      "n_in_conn_p_dstip",
+      "n_in_conn_p_srcip",
+      "ar_p_proto_p_sport",
+      "ar_p_proto_p_dport",
+      "pkts_p_state_p_protocol_p_destip",
+      "pkts_p_state_p_protocol_p_srcip"
+    ],
+    "targets": [
+      "attack",
+      "category",
+      "subcategory"
+    ]
+  },
+  "total_rows": 236940,
+  "unique_groups": 152453,
+  "pct_exact_duplicates": 35.65755043470921,
+  "n_conflicting_groups": 2561,
+  "n_conflicting_rows": 48578,
+  "len_dev": 24306,
+  "len_pool": 212633,
+  "dropped_dev_small_class_rows": 1
+}

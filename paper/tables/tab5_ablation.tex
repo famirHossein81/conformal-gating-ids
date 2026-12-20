@@ -1,0 +1,67 @@
+\begin{table*}[t]
+\centering
+\caption{\textbf{Controlled Level-0 Routing, Soft-Hierarchy, and Baseline Cascade Ablations across All Five Protocols.} Evaluation at the primary conformal operating point ($\alpha=0.01$; $\alpha=0.02$ on Bot-IoT; $J=10$ runs) under \textbf{both} primary argmax ($A_0$) and calibration-scaled threshold ($A_1$) assignment rules from \texttt{rev\_ablation\_all.csv}. Newly included architectures span hard and soft-family 3-tier mixtures (\texttt{3tier\_soft\_family}), uncalibrated margin gating (\texttt{hce\_boost}), and the Stage-0 unsupervised autoencoder cascade following Verkerken et al.~\cite{verkerken2023multistage}. On CICIoT2023 ($A_1$), 2-tier continuous soft-product routing (\texttt{2tier\_soft\_product}, recovered from \texttt{results/cascade\_l0\_ablation.csv}) yields $0.5204 \pm 0.0054$, virtually identical to \texttt{2tier\_bin\_l0} ($0.5205 \pm 0.0055$). $^\dagger$Canonical regularized Edge-IIoTset \texttt{flat} model (with \texttt{max\_delta\_step}=2.0) yields $0.6408 \pm 0.2978$ ($A_0$, FPR $0.72\%$, $0.00\%$ L0 loss) and $0.5528 \pm 0.1716$ ($A_1$, FPR $1.06\%$, $0.00\%$ L0 loss); unregularized refits suffer fold-2/9 logit saturation ($0.4683$ $A_0$, $28.13\%$ L0 loss).}
+\label{tab:ablation}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lllrrr}
+\toprule
+\textbf{Dataset} & \textbf{Assign} & \textbf{Topology / Baseline} & \textbf{Rare Macro-F1 [95\% CI]} & \textbf{Benign FPR} & \textbf{Lost at Gate/L0 (\%)} \\
+\midrule
+Bot-IoT ($\alpha=0.02$) & $A_0$ & Single-Stage Flat (\texttt{flat}) & 0.6604 $\pm$ 0.1007 [0.5981, 0.7228] & 3.03\% $\pm$ 4.96\% & 2.42\% $\pm$ 2.61\% \\
+Bot-IoT ($\alpha=0.02$) & $A_0$ & 2-Tier Binary L0 (\texttt{2tier\_bin\_l0}) & 0.6178 $\pm$ 0.0760 [0.5707, 0.6650] & 1.88\% $\pm$ 3.94\% & 0.68\% $\pm$ 0.43\% \\
+Bot-IoT ($\alpha=0.02$) & $A_0$ & 2-Tier Subclass-Weighted L0 (\texttt{2tier\_subw\_l0}) & 0.6820 $\pm$ 0.1123 [0.6124, 0.7515] & 2.76\% $\pm$ 4.95\% & 0.51\% $\pm$ 0.27\% \\
+Bot-IoT ($\alpha=0.02$) & $A_0$ & 3-Tier Hard Cascade (\texttt{3tier\_hard}) & 0.6013 $\pm$ 0.0211 [0.5882, 0.6144] & 1.88\% $\pm$ 3.94\% & 0.68\% $\pm$ 0.43\% \\
+Bot-IoT ($\alpha=0.02$) & $A_0$ & 3-Tier Soft-Family Mixture (\texttt{3tier\_soft\_family}) & 0.5968 $\pm$ 0.0273 [0.5799, 0.6137] & 1.88\% $\pm$ 3.94\% & 0.68\% $\pm$ 0.43\% \\
+Bot-IoT ($\alpha=0.02$) & $A_0$ & Uncalibrated Margin Cascade (\texttt{hce\_boost}) & 0.6299 $\pm$ 0.0534 [0.5968, 0.6630] & 38.71\% $\pm$ 7.15\% & 0.00\% $\pm$ 0.00\% \\
+Bot-IoT ($\alpha=0.02$) & $A_0$ & Unsupervised Stage-0 AE (\cite{verkerken2023multistage}) & 0.0140 $\pm$ 0.0297 [-0.0044, 0.0324] & 2.14\% $\pm$ 3.03\% & 98.26\% $\pm$ 3.73\% \\
+Bot-IoT ($\alpha=0.02$) & $A_1$ & Single-Stage Flat (\texttt{flat}) & 0.6293 $\pm$ 0.0912 [0.5728, 0.6858] & 3.03\% $\pm$ 4.96\% & 2.42\% $\pm$ 2.61\% \\
+Bot-IoT ($\alpha=0.02$) & $A_1$ & 2-Tier Binary L0 (\texttt{2tier\_bin\_l0}) & 0.5827 $\pm$ 0.0537 [0.5494, 0.6160] & 1.88\% $\pm$ 3.94\% & 0.68\% $\pm$ 0.43\% \\
+Bot-IoT ($\alpha=0.02$) & $A_1$ & 2-Tier Subclass-Weighted L0 (\texttt{2tier\_subw\_l0}) & 0.6456 $\pm$ 0.1101 [0.5774, 0.7138] & 2.76\% $\pm$ 4.95\% & 0.51\% $\pm$ 0.27\% \\
+Bot-IoT ($\alpha=0.02$) & $A_1$ & 3-Tier Soft-Family Mixture (\texttt{3tier\_soft\_family}) & 0.5994 $\pm$ 0.0272 [0.5825, 0.6162] & 1.88\% $\pm$ 3.94\% & 0.68\% $\pm$ 0.43\% \\
+\midrule
+CICIoT2023 ($\alpha=0.01$) & $A_0$ & Single-Stage Flat (\texttt{flat}) & 0.6057 $\pm$ 0.0044 [0.6030, 0.6085] & 0.94\% $\pm$ 0.23\% & 19.21\% $\pm$ 1.20\% \\
+CICIoT2023 ($\alpha=0.01$) & $A_0$ & 2-Tier Binary L0 (\texttt{2tier\_bin\_l0}) & 0.5522 $\pm$ 0.0077 [0.5475, 0.5570] & 1.00\% $\pm$ 0.29\% & 23.76\% $\pm$ 1.65\% \\
+CICIoT2023 ($\alpha=0.01$) & $A_0$ & 2-Tier Subclass-Weighted L0 (\texttt{2tier\_subw\_l0}) & 0.5642 $\pm$ 0.0049 [0.5611, 0.5673] & 1.00\% $\pm$ 0.21\% & 23.81\% $\pm$ 1.28\% \\
+CICIoT2023 ($\alpha=0.01$) & $A_0$ & 3-Tier Hard Cascade (\texttt{3tier\_hard}) & 0.5460 $\pm$ 0.0067 [0.5418, 0.5502] & 1.00\% $\pm$ 0.29\% & 23.76\% $\pm$ 1.65\% \\
+CICIoT2023 ($\alpha=0.01$) & $A_0$ & 3-Tier Soft-Family Mixture (\texttt{3tier\_soft\_family}) & 0.5466 $\pm$ 0.0070 [0.5422, 0.5509] & 1.00\% $\pm$ 0.29\% & 23.76\% $\pm$ 1.65\% \\
+CICIoT2023 ($\alpha=0.01$) & $A_0$ & Uncalibrated Margin Cascade (\texttt{hce\_boost}) & 0.6290 $\pm$ 0.0034 [0.6269, 0.6311] & 100.00\% $\pm$ 0.00\% & 0.00\% $\pm$ 0.00\% \\
+CICIoT2023 ($\alpha=0.01$) & $A_0$ & Unsupervised Stage-0 AE (\cite{verkerken2023multistage}) & 0.1951 $\pm$ 0.0164 [0.1849, 0.2053] & 0.93\% $\pm$ 0.21\% & 70.87\% $\pm$ 1.49\% \\
+CICIoT2023 ($\alpha=0.01$) & $A_1$ & 2-Tier Soft-Product (\texttt{2tier\_soft\_product}) & 0.5204 $\pm$ 0.0054 [0.5171, 0.5237] & 1.00\% $\pm$ 0.29\% & 23.76\% $\pm$ 1.65\% \\
+CICIoT2023 ($\alpha=0.01$) & $A_1$ & Single-Stage Flat (\texttt{flat}) & 0.5719 $\pm$ 0.0030 [0.5701, 0.5738] & 0.94\% $\pm$ 0.23\% & 19.21\% $\pm$ 1.20\% \\
+CICIoT2023 ($\alpha=0.01$) & $A_1$ & 2-Tier Binary L0 (\texttt{2tier\_bin\_l0}) & 0.5205 $\pm$ 0.0055 [0.5171, 0.5238] & 1.00\% $\pm$ 0.29\% & 23.76\% $\pm$ 1.65\% \\
+CICIoT2023 ($\alpha=0.01$) & $A_1$ & 2-Tier Subclass-Weighted L0 (\texttt{2tier\_subw\_l0}) & 0.5339 $\pm$ 0.0033 [0.5319, 0.5360] & 1.00\% $\pm$ 0.21\% & 23.81\% $\pm$ 1.28\% \\
+CICIoT2023 ($\alpha=0.01$) & $A_1$ & 3-Tier Soft-Family Mixture (\texttt{3tier\_soft\_family}) & 0.5221 $\pm$ 0.0054 [0.5187, 0.5254] & 1.00\% $\pm$ 0.29\% & 23.76\% $\pm$ 1.65\% \\
+\midrule
+Edge-IIoTset ($\alpha=0.01$) & $A_0$ & Single-Stage Flat (\texttt{flat})$^\dagger$ & 0.6408 $\pm$ 0.2978 [0.4562, 0.8254] & 0.72\% $\pm$ 0.48\% & 0.00\% $\pm$ 0.00\% \\
+Edge-IIoTset ($\alpha=0.01$) & $A_0$ & 2-Tier Binary L0 (\texttt{2tier\_bin\_l0}) & 0.7426 $\pm$ 0.2062 [0.6148, 0.8704] & 0.00\% $\pm$ 0.00\% & 0.00\% $\pm$ 0.00\% \\
+Edge-IIoTset ($\alpha=0.01$) & $A_0$ & 2-Tier Subclass-Weighted L0 (\texttt{2tier\_subw\_l0}) & 0.7426 $\pm$ 0.2062 [0.6148, 0.8704] & 0.00\% $\pm$ 0.00\% & 0.00\% $\pm$ 0.00\% \\
+Edge-IIoTset ($\alpha=0.01$) & $A_0$ & 3-Tier Hard Cascade (\texttt{3tier\_hard}) & 0.6826 $\pm$ 0.2367 [0.5359, 0.8293] & 0.00\% $\pm$ 0.00\% & 0.00\% $\pm$ 0.00\% \\
+Edge-IIoTset ($\alpha=0.01$) & $A_0$ & 3-Tier Soft-Family Mixture (\texttt{3tier\_soft\_family}) & 0.6826 $\pm$ 0.2367 [0.5359, 0.8293] & 0.00\% $\pm$ 0.00\% & 0.00\% $\pm$ 0.00\% \\
+Edge-IIoTset ($\alpha=0.01$) & $A_0$ & Uncalibrated Margin Cascade (\texttt{hce\_boost}) & 0.7408 $\pm$ 0.2045 [0.6140, 0.8675] & 100.00\% $\pm$ 0.00\% & 0.00\% $\pm$ 0.00\% \\
+Edge-IIoTset ($\alpha=0.01$) & $A_0$ & Unsupervised Stage-0 AE (\cite{verkerken2023multistage}) & 0.7420 $\pm$ 0.2056 [0.6146, 0.8694] & 0.99\% $\pm$ 1.12\% & 0.00\% $\pm$ 0.00\% \\
+Edge-IIoTset ($\alpha=0.01$) & $A_1$ & Single-Stage Flat (\texttt{flat})$^\dagger$ & 0.5528 $\pm$ 0.1716 [0.4464, 0.6592] & 1.06\% $\pm$ 1.24\% & 0.00\% $\pm$ 0.00\% \\
+Edge-IIoTset ($\alpha=0.01$) & $A_1$ & 2-Tier Binary L0 (\texttt{2tier\_bin\_l0}) & 0.5975 $\pm$ 0.1803 [0.4858, 0.7093] & 0.00\% $\pm$ 0.00\% & 0.00\% $\pm$ 0.00\% \\
+Edge-IIoTset ($\alpha=0.01$) & $A_1$ & 2-Tier Subclass-Weighted L0 (\texttt{2tier\_subw\_l0}) & 0.5975 $\pm$ 0.1803 [0.4858, 0.7093] & 0.00\% $\pm$ 0.00\% & 0.00\% $\pm$ 0.00\% \\
+Edge-IIoTset ($\alpha=0.01$) & $A_1$ & 3-Tier Soft-Family Mixture (\texttt{3tier\_soft\_family}) & 0.5144 $\pm$ 0.2076 [0.3858, 0.6431] & 0.00\% $\pm$ 0.00\% & 0.00\% $\pm$ 0.00\% \\
+\midrule
+UNSW-official ($\alpha=0.01$) & $A_0$ & Single-Stage Flat (\texttt{flat}) & 0.2822 $\pm$ 0.0076 [0.2774, 0.2869] & 3.47\% $\pm$ 0.34\% & 6.62\% $\pm$ 0.66\% \\
+UNSW-official ($\alpha=0.01$) & $A_0$ & 2-Tier Binary L0 (\texttt{2tier\_bin\_l0}) & 0.2993 $\pm$ 0.0193 [0.2874, 0.3113] & 3.45\% $\pm$ 0.36\% & 5.93\% $\pm$ 0.45\% \\
+UNSW-official ($\alpha=0.01$) & $A_0$ & 2-Tier Subclass-Weighted L0 (\texttt{2tier\_subw\_l0}) & 0.2844 $\pm$ 0.0180 [0.2733, 0.2956] & 3.70\% $\pm$ 0.47\% & 4.66\% $\pm$ 0.66\% \\
+UNSW-official ($\alpha=0.01$) & $A_0$ & Uncalibrated Margin Cascade (\texttt{hce\_boost}) & 0.2577 $\pm$ 0.0193 [0.2457, 0.2696] & 100.00\% $\pm$ 0.00\% & 0.00\% $\pm$ 0.00\% \\
+UNSW-official ($\alpha=0.01$) & $A_0$ & Unsupervised Stage-0 AE (\cite{verkerken2023multistage}) & 0.0378 $\pm$ 0.0150 [0.0285, 0.0471] & 1.71\% $\pm$ 0.27\% & 64.71\% $\pm$ 0.50\% \\
+UNSW-official ($\alpha=0.01$) & $A_1$ & Single-Stage Flat (\texttt{flat}) & 0.2110 $\pm$ 0.0217 [0.1975, 0.2244] & 3.47\% $\pm$ 0.34\% & 6.62\% $\pm$ 0.66\% \\
+UNSW-official ($\alpha=0.01$) & $A_1$ & 2-Tier Binary L0 (\texttt{2tier\_bin\_l0}) & 0.2327 $\pm$ 0.0471 [0.2035, 0.2619] & 3.45\% $\pm$ 0.36\% & 5.93\% $\pm$ 0.45\% \\
+UNSW-official ($\alpha=0.01$) & $A_1$ & 2-Tier Subclass-Weighted L0 (\texttt{2tier\_subw\_l0}) & 0.2203 $\pm$ 0.0475 [0.1909, 0.2498] & 3.70\% $\pm$ 0.47\% & 4.66\% $\pm$ 0.66\% \\
+\midrule
+UNSW-random ($\alpha=0.01$) & $A_0$ & Single-Stage Flat (\texttt{flat}) & 0.3803 $\pm$ 0.0156 [0.3706, 0.3900] & 0.98\% $\pm$ 0.10\% & 12.72\% $\pm$ 1.40\% \\
+UNSW-random ($\alpha=0.01$) & $A_0$ & 2-Tier Binary L0 (\texttt{2tier\_bin\_l0}) & 0.3856 $\pm$ 0.0203 [0.3730, 0.3982] & 0.98\% $\pm$ 0.10\% & 12.73\% $\pm$ 1.34\% \\
+UNSW-random ($\alpha=0.01$) & $A_0$ & 2-Tier Subclass-Weighted L0 (\texttt{2tier\_subw\_l0}) & 0.3850 $\pm$ 0.0174 [0.3742, 0.3958] & 1.00\% $\pm$ 0.08\% & 11.23\% $\pm$ 1.35\% \\
+UNSW-random ($\alpha=0.01$) & $A_0$ & Uncalibrated Margin Cascade (\texttt{hce\_boost}) & 0.3923 $\pm$ 0.0198 [0.3801, 0.4046] & 100.00\% $\pm$ 0.00\% & 0.00\% $\pm$ 0.00\% \\
+UNSW-random ($\alpha=0.01$) & $A_0$ & Unsupervised Stage-0 AE (\cite{verkerken2023multistage}) & 0.0768 $\pm$ 0.0251 [0.0612, 0.0924] & 0.98\% $\pm$ 0.24\% & 71.18\% $\pm$ 1.86\% \\
+UNSW-random ($\alpha=0.01$) & $A_1$ & Single-Stage Flat (\texttt{flat}) & 0.2710 $\pm$ 0.0233 [0.2566, 0.2855] & 0.98\% $\pm$ 0.10\% & 12.72\% $\pm$ 1.40\% \\
+UNSW-random ($\alpha=0.01$) & $A_1$ & 2-Tier Binary L0 (\texttt{2tier\_bin\_l0}) & 0.2734 $\pm$ 0.0315 [0.2538, 0.2929] & 0.98\% $\pm$ 0.10\% & 12.73\% $\pm$ 1.34\% \\
+UNSW-random ($\alpha=0.01$) & $A_1$ & 2-Tier Subclass-Weighted L0 (\texttt{2tier\_subw\_l0}) & 0.2773 $\pm$ 0.0303 [0.2586, 0.2961] & 1.00\% $\pm$ 0.08\% & 11.23\% $\pm$ 1.35\% \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

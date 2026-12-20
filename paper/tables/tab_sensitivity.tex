@@ -1,0 +1,37 @@
+\begin{table*}[t]
+\centering
+\caption{\textbf{Pre-Registered Feature-Hygiene Sensitivity Analysis (Complete $J=10$ Folds Across All Conditions).} Flat LightGBM performance at the primary conformal operating point ($\alpha=0.01$, $A_0$; Bot-IoT at $\alpha=0.02$) comparing sanitized baseline feature sets (\texttt{main}) against retaining 14 capture-wide per-IP aggregate features on Bot-IoT (\texttt{botiot\_agg}), ablating the 3 TTL state features on UNSW-NB15 (\texttt{unsw\_nottl}), and retaining capture-time \texttt{IAT} on CICIoT2023 (\texttt{cic\_iat}, complete across all $J=10$ folds in \texttt{ciciot/metrics\_long.csv}). All values denote cross-validation mean $\pm$ standard deviation ($J=10$).}
+\label{tab:sensitivity}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lllrrrrrr}
+\toprule
+\textbf{Dataset} & \textbf{Weighting} & \textbf{Feature Variant} & \textbf{Rare Macro-F1} & \textbf{Rare Recall} & \textbf{Rare Precision} & \textbf{Benign FPR (\%)} & \textbf{Macro-F1 (All)} & \textbf{MCC} \\
+\midrule
+botiot & \texttt{none} & \texttt{main} & 0.600 $\pm$ 0.068 & 0.576 $\pm$ 0.065 & 0.676 $\pm$ 0.080 & 2.92 $\pm$ 5.00 & 0.751 $\pm$ 0.029 & 0.909 $\pm$ 0.006 \\
+botiot & \texttt{none} & \texttt{botiot\_agg} & 0.809 $\pm$ 0.120 & 0.803 $\pm$ 0.116 & 0.818 $\pm$ 0.126 & 0.93 $\pm$ 1.06 & 0.920 $\pm$ 0.045 & 0.987 $\pm$ 0.005 \\
+botiot & \texttt{balanced} & \texttt{main} & 0.568 $\pm$ 0.095 & 0.809 $\pm$ 0.128 & 0.525 $\pm$ 0.091 & 2.76 $\pm$ 4.98 & 0.734 $\pm$ 0.027 & 0.854 $\pm$ 0.015 \\
+botiot & \texttt{balanced} & \texttt{botiot\_agg} & 0.710 $\pm$ 0.046 & 0.928 $\pm$ 0.117 & 0.645 $\pm$ 0.037 & 0.34 $\pm$ 0.74 & 0.842 $\pm$ 0.026 & 0.923 $\pm$ 0.009 \\
+botiot & \texttt{cb} & \texttt{main} & 0.660 $\pm$ 0.101 & 0.748 $\pm$ 0.129 & 0.628 $\pm$ 0.098 & 3.03 $\pm$ 4.96 & 0.748 $\pm$ 0.045 & 0.903 $\pm$ 0.010 \\
+botiot & \texttt{cb} & \texttt{botiot\_agg} & 0.877 $\pm$ 0.112 & 0.901 $\pm$ 0.132 & 0.869 $\pm$ 0.102 & 0.91 $\pm$ 1.12 & 0.938 $\pm$ 0.041 & 0.979 $\pm$ 0.007 \\
+botiot & \texttt{cb\_pow} & \texttt{main} & 0.602 $\pm$ 0.083 & 0.726 $\pm$ 0.129 & 0.574 $\pm$ 0.085 & 3.30 $\pm$ 5.09 & 0.712 $\pm$ 0.035 & 0.893 $\pm$ 0.021 \\
+botiot & \texttt{cb\_pow} & \texttt{botiot\_agg} & 0.834 $\pm$ 0.110 & 0.897 $\pm$ 0.132 & 0.807 $\pm$ 0.109 & 1.13 $\pm$ 2.43 & 0.911 $\pm$ 0.042 & 0.969 $\pm$ 0.009 \\
+\midrule
+unsw\_random & \texttt{none} & \texttt{main} & 0.301 $\pm$ 0.025 & 0.282 $\pm$ 0.022 & 0.540 $\pm$ 0.062 & 0.99 $\pm$ 0.11 & 0.522 $\pm$ 0.011 & 0.758 $\pm$ 0.005 \\
+unsw\_random & \texttt{none} & \texttt{unsw\_nottl} & 0.283 $\pm$ 0.028 & 0.264 $\pm$ 0.023 & 0.527 $\pm$ 0.050 & 0.98 $\pm$ 0.08 & 0.509 $\pm$ 0.014 & 0.753 $\pm$ 0.005 \\
+unsw\_random & \texttt{balanced} & \texttt{main} & 0.360 $\pm$ 0.021 & 0.554 $\pm$ 0.035 & 0.281 $\pm$ 0.028 & 0.99 $\pm$ 0.08 & 0.549 $\pm$ 0.008 & 0.702 $\pm$ 0.005 \\
+unsw\_random & \texttt{balanced} & \texttt{unsw\_nottl} & 0.326 $\pm$ 0.017 & 0.541 $\pm$ 0.037 & 0.242 $\pm$ 0.021 & 1.01 $\pm$ 0.12 & 0.535 $\pm$ 0.008 & 0.700 $\pm$ 0.006 \\
+unsw\_random & \texttt{cb} & \texttt{main} & 0.380 $\pm$ 0.016 & 0.469 $\pm$ 0.027 & 0.332 $\pm$ 0.026 & 0.98 $\pm$ 0.10 & 0.574 $\pm$ 0.007 & 0.736 $\pm$ 0.006 \\
+unsw\_random & \texttt{cb} & \texttt{unsw\_nottl} & 0.345 $\pm$ 0.018 & 0.447 $\pm$ 0.031 & 0.293 $\pm$ 0.027 & 0.98 $\pm$ 0.10 & 0.558 $\pm$ 0.009 & 0.733 $\pm$ 0.005 \\
+unsw\_random & \texttt{cb\_pow} & \texttt{main} & 0.342 $\pm$ 0.021 & 0.567 $\pm$ 0.029 & 0.257 $\pm$ 0.026 & 1.00 $\pm$ 0.06 & 0.545 $\pm$ 0.010 & 0.707 $\pm$ 0.008 \\
+unsw\_random & \texttt{cb\_pow} & \texttt{unsw\_nottl} & 0.309 $\pm$ 0.018 & 0.562 $\pm$ 0.027 & 0.222 $\pm$ 0.020 & 1.02 $\pm$ 0.08 & 0.529 $\pm$ 0.007 & 0.702 $\pm$ 0.007 \\
+\midrule
+ciciot & \texttt{none} & \texttt{main} & 0.574 $\pm$ 0.004 & 0.508 $\pm$ 0.004 & 0.766 $\pm$ 0.008 & 0.98 $\pm$ 0.24 & 0.673 $\pm$ 0.002 & 0.793 $\pm$ 0.002 \\
+ciciot & \texttt{none} & \texttt{cic\_iat} & 0.725 $\pm$ 0.006 & 0.665 $\pm$ 0.007 & 0.827 $\pm$ 0.007 & 0.91 $\pm$ 0.24 & 0.824 $\pm$ 0.004 & 0.934 $\pm$ 0.001 \\
+ciciot & \texttt{balanced} & \texttt{main} & 0.602 $\pm$ 0.004 & 0.580 $\pm$ 0.007 & 0.654 $\pm$ 0.009 & 0.88 $\pm$ 0.22 & 0.681 $\pm$ 0.003 & 0.780 $\pm$ 0.003 \\
+ciciot & \texttt{balanced} & \texttt{cic\_iat} & 0.729 $\pm$ 0.004 & 0.719 $\pm$ 0.008 & 0.751 $\pm$ 0.008 & 0.97 $\pm$ 0.25 & 0.824 $\pm$ 0.002 & 0.928 $\pm$ 0.002 \\
+ciciot & \texttt{cb} & \texttt{main} & 0.606 $\pm$ 0.004 & 0.555 $\pm$ 0.006 & 0.706 $\pm$ 0.008 & 0.94 $\pm$ 0.23 & 0.688 $\pm$ 0.003 & 0.791 $\pm$ 0.003 \\
+ciciot & \texttt{cb} & \texttt{cic\_iat} & 0.740 $\pm$ 0.004 & 0.702 $\pm$ 0.007 & 0.796 $\pm$ 0.006 & 0.92 $\pm$ 0.21 & 0.831 $\pm$ 0.003 & 0.933 $\pm$ 0.001 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\caption{\textbf{Complete Frozen Hyperparameter Configurations Across Benchmarks (Supplementary).} Tuned via 30-trial Optuna TPE on the 10\% development set under \texttt{balanced} weights (UNSW-Official train-only HPO is a supplementary leak-free control; primary Tables 2--3 UNSW-Official rows use the UNSW-Random parameters). Class-balanced parameters split explicitly into $\beta^*$, $\beta^{**}$, and power exponent $s^*$.}
+\label{tab:hpo_params}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lp{3.9cm}p{3.9cm}p{3.2cm}lp{2.4cm}}
+\toprule
+\textbf{Protocol} & \textbf{LightGBM} & \textbf{XGBoost} & \textbf{Random Forest} & \textbf{MLP} & \textbf{CB ($\beta^*, \beta^{**}, s^*$)} \\
+\midrule
+Bot-IoT & leaves=37, d=8, T=274, lr=0.069, mcs=41, ff=0.80, bf=0.89, $\lambda_2$=8.625 & d=9, T=51, lr=0.129, mcw=1.36, sub=0.71, col=0.92, $\lambda$=0.004 & T=300, d=30, msl=1, mf=0.3, ms=0.5 & lr=0.001, drop=0.1 & $\beta^*=0.999$, $\beta^{**}=0.999$, $s^*=1.25$ \\
+UNSW-Random & leaves=100, d=12, T=26, lr=0.087, mcs=9, ff=0.96, bf=0.58, $\lambda_2$=0.023 & d=10, T=140, lr=0.049, mcw=1.93, sub=0.99, col=0.62, $\lambda$=0.003 & T=300, d=None, msl=7, mf=0.5, ms=0.5 & lr=0.001, drop=0.1 & $\beta^*=0.9999$, $\beta^{**}=0.999$, $s^*=1.25$ \\
+Edge-IIoTset & leaves=248, d=12, T=24, lr=0.121, mcs=5, ff=0.91, bf=0.69, $\lambda_2$=0.073 & d=11, T=228, lr=0.030, mcw=1.16, sub=0.62, col=0.93, $\lambda$=0.093 & T=300, d=20, msl=1, mf=0.3, ms=0.5 & lr=0.001, drop=0.1 & $\beta^*=0.99$, $\beta^{**}=0.99$, $s^*=1.25$ \\
+CICIoT2023 & leaves=179, d=-1, T=110, lr=0.022, mcs=14, ff=0.84, bf=0.72, $\lambda_2$=0.028 & d=12, T=155, lr=0.039, mcw=1.17, sub=0.96, col=0.59, $\lambda$=0.024 & T=200, d=None, msl=3, mf=0.3, ms=0.5 & lr=0.001, drop=0.1 & $\beta^*=0.9999$, $\beta^{**}=0.9999$, $s^*=1.0$ \\
+UNSW-Official (Train-only, Supp.) & leaves=135, d=-1, T=70, lr=0.032, mcs=23, ff=0.86, bf=0.96, $\lambda_2$=0.015 & d=11, T=876, lr=0.024, mcw=1.66, sub=0.99, col=0.50, $\lambda$=0.068 & T=200, d=20, msl=8, mf=0.5, ms=0.5 & -- & $\beta^*=0.9999$, $s^*=1.0$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

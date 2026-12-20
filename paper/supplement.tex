@@ -1,0 +1,73 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{booktabs,longtable,graphicx,amsmath,amssymb,hyperref,algorithm,algorithmicx,algpseudocode}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thealgorithm}{S\arabic{algorithm}}
+
+\title{\textbf{Supplementary Information}\\[4pt]\large Dissecting Weighting, Topology, and Conformal Gating in Imbalanced Network Intrusion Detection}
+\author{Amirhossein Fathi, Hossein Shaemi, Ahmadreza Montazerolghaem}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Supplementary Note S1: Pre-Registered Plan Deviations, Suppressed Metrics, and Raw-Rare Flips}
+\begin{enumerate}
+    \item \textbf{Bot-IoT Primary Operating Point ($\alpha = 0.02$ vs.\ planned $\alpha = 0.01$):} Only $2/10$ Bot-IoT folds meet $n_{\mathrm{cal,0}} \ge 99$ at $\alpha = 0.01$; $\alpha = 0.02$ ($n_{\mathrm{cal,0}} \ge 49$) yields $10/10$ feasible folds (with $8/10$ reducing to the sample-maximum $k = n_{\mathrm{cal,0}}$).
+    \item \textbf{CICIoT2023 \texttt{cb\_pow} Omission:} Optuna selected $s^* = 1.0$, making \texttt{cb\_pow} identical to \texttt{cb}.
+    \item \textbf{Holm Multiplicity Scope:} Per-hypothesis families ($m=1$--$5$) in Table~3 are paired with global 52-test Holm ($p_{\mathrm{Holm,52}}$) and Dietterich $5\times2$ ($p_{5\times2}$) columns.
+    \item \textbf{Raw-Rare vs.\ Sampled-Rare Membership Flips:} Under raw attack counts ($<2\%$), eight classes shift status relative to post-sampling sets: Bot-IoT \textit{Reconnaissance-OS\_Fingerprint} ($0.49\%$ raw $\to 7.6\%$ sampled) and \textit{Reconnaissance-Service\_Scan} ($1.995\% \to 30.9\%$); CICIoT2023 \textit{Recon-OSScan} ($0.22\%$), \textit{Recon-PortScan} ($0.18\%$), \textit{DoS-HTTP\_Flood} ($0.16\%$), \textit{VulnerabilityScan} ($0.08\%$), \textit{DDoS-HTTP\_Flood} ($0.06\%$), and \textit{Mirai-greeth\_flood} ($2.18\%$ raw $\to 1.56\%$ sampled); and Edge-IIoTset \textit{Ransomware} ($1.81\% \to 2.81\%$). Raw-rare macro-F1 results appear in Table~S7.
+    \item \textbf{Logged Secondary Metrics:} \texttt{balanced\_accuracy}, \texttt{detection\_rate}, \texttt{nonrare\_attack\_macro\_f1}, \texttt{pr\_auc} (flat $R_0$ + routed-train controls), and \texttt{fit\_seconds} are archived in \texttt{results/*/metrics\_long.csv} and \texttt{train\_log.csv}.
+\end{enumerate}
+
+\section*{Supplementary Note S2: 3-Tier Family Maps and Singleton Families}
+\begin{itemize}
+    \item \textbf{Bot-IoT (4 families):} DoS (3), DDoS (3), Reconnaissance (2), Theft (2).
+    \item \textbf{Edge-IIoTset (5 families):} DDoS (4), InfoGathering (3), Injection (3), Malware (3), \textbf{MITM (1 singleton)}.
+    \item \textbf{CICIoT2023 (6 families):} DDoS (12), DoS (4), Mirai (3), Recon (5), Spoofing (2), Web (6), \textbf{BruteForce (1 singleton: \textit{DictionaryBruteForce})}.
+\end{itemize}
+
+\section*{Supplementary Note S3: Code-Version Manifest and Parquet SHA-256 Checksums}
+Canonical logs in \texttt{results/*/metrics\_long.csv} combine \texttt{b853dba4} and \texttt{v4-1793705203}. All H1 (weighting) and H2 (topology) comparisons are $100\%$ version-consistent within every paired run ($0/10$ cross-version pairs); only H5 cross-learner comparisons span versions on Bot-IoT, UNSW, and CICIoT2023 (Edge-IIoTset is single-version throughout). Missing \texttt{7\_\_run7\_\_lgbm\_\_flat\_\_cb\_\_cic\_iat.npz} was restored from \texttt{rev2-core-controls}.
+
+\begin{algorithm}[h]
+\caption{Split-Conformal and PAC False-Alarm Gating Engine}\label{alg:conformal_gate}
+\begin{algorithmic}[1]
+\Require Calibration set $\mathcal{D}_{\mathrm{cal}}$ ($n_{\mathrm{cal,0}}$ benign flows); budget $\alpha \in (0, 1)$; confidence $\delta \in (0, 1)$; rule $\in \{\mathrm{conformal}, \mathrm{pac}\}$; scorer $\hat{P}(Y=0 \mid \mathbf{x})$; test flow $\mathbf{x}_{\mathrm{test}}$.
+\Ensure Decision $D \in \{\text{Benign}, \text{Anomalous}\}$; threshold $\hat{q}$.
+\State Compute benign scores $S_i \gets 1.0 - \hat{P}(Y=0 \mid \mathbf{x}_i)$ on $\mathcal{D}_{\mathrm{cal}}^0$ and sort $S_{(1)} \le \dots \le S_{(n_{\mathrm{cal,0}})}$.
+\If{$\mathrm{rule} == \mathrm{conformal}$}
+    \If{$n_{\mathrm{cal,0}} < \lceil 1/\alpha - 1 \rceil$} \Return $\text{Infeasible}$ \EndIf
+    \State $k \gets \lceil (n_{\mathrm{cal,0}} + 1)(1 - \alpha) - 10^{-9} \rceil$; $\hat{q} \gets S_{(k)}$
+\ElsIf{$\mathrm{rule} == \mathrm{pac}$}
+    \If{$n_{\mathrm{cal,0}} < \lceil \ln(\delta)/\ln(1 - \alpha) \rceil$} \Return $\text{Infeasible}$ \EndIf
+    \State $k \gets \min\{k : \sum_{j=0}^{n_{\mathrm{cal,0}}-k}\binom{n_{\mathrm{cal,0}}}{j}\alpha^j(1-\alpha)^{n_{\mathrm{cal,0}}-j} \le \delta\}$; $\hat{q} \gets S_{(k)}$
+\EndIf
+\State \Return $\text{Benign}$ if $1.0 - \hat{P}(Y=0 \mid \mathbf{x}_{\mathrm{test}}) \le \hat{q}$, else $\text{Anomalous}$ (to $A_0/A_1/A_2$).
+\end{algorithmic}
+\end{algorithm}
+
+\input{tables/tab_supp_hashes.tex}
+
+\clearpage
+\section*{Supplementary Tables}
+\input{tables/tab_sensitivity.tex}
+\clearpage
+\input{tables/tab4_routing_trace.tex}
+\clearpage
+\input{tables/tab5_ablation.tex}
+\clearpage
+\input{tables/tab_cost.tex}
+\clearpage
+\input{tables/tab_hpo_params.tex}
+\clearpage
+\input{tables/tab_supp_revision_audits.tex}
+\clearpage
+\input{tables/tab_supp_rev2_controls.tex}
+\clearpage
+\input{tables/tab_supp_all_operating_points.tex}
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

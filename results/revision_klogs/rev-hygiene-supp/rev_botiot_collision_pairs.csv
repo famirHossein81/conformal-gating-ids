@@ -1,0 +1,7 @@
+colliding_label_set,total_rows_affected
+"('Reconnaissance-OS_Fingerprint', 'Reconnaissance-Service_Scan')",44710
+"('Benign', 'Reconnaissance-Service_Scan')",3744
+"('Reconnaissance-Service_Scan', 'Theft-Keylogging')",103
+"('DDoS-TCP', 'DoS-TCP')",13
+"('DoS-HTTP', 'Reconnaissance-Service_Scan')",4
+"('Reconnaissance-OS_Fingerprint', 'Reconnaissance-Service_Scan', 'Theft-Keylogging')",4

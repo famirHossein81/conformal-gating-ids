@@ -1,0 +1,150 @@
+% Springer Nature template December 2024 version (Scientific Reports compliant)
+\documentclass[pdflatex,sn-nature]{sn-jnl}
+
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{threeparttable}
+\usepackage{placeins}
+\hypersetup{hypertexnames=false}
+
+\theoremstyle{thmstyleone}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{thmstyletwo}
+\newtheorem{remark}{Remark}
+\theoremstyle{thmstylethree}
+\newtheorem{definition}{Definition}
+
+\raggedbottom
+\setlength{\bibsep}{0.0pt}
+\begin{document}
+
+\title[Imbalanced Network Intrusion Detection]{Dissecting Weighting, Topology, and Conformal Gating in Imbalanced Network Intrusion Detection}
+
+\author*[1]{\fnm{Amirhossein} \sur{Fathi}}\email{fathiamir@eng.ui.ac.ir}
+\author[1]{\fnm{Hossein} \sur{Shaemi}}\email{hossein.shaemi@mehr.ui.ac.ir}
+\author[1]{\fnm{Ahmadreza} \sur{Montazerolghaem}}\email{a.montazerolghaem@comp.ui.ac.ir}
+
+\affil*[1]{\orgdiv{Faculty of Computer Engineering}, \orgname{University of Isfahan}, \orgaddress{\city{Isfahan}, \country{Iran}}}
+
+\abstract{Multi-stage sequential classification cascades are widely advocated for imbalanced network intrusion detection (NIDS) on the premise that decomposing multiclass boundaries shields rare attacks. We present a pre-specified, artifact-backed audit of loss weighting, cascade topology, and split-conformal false-alarm gating over homogeneous tabular flow records across four corpora (Bot-IoT, UNSW-NB15, Edge-IIoTset, CICIoT2023). Group-aware splits eliminate duplicate-flow leakage on exchangeable protocols, while the official UNSW-NB15 split ($10.4\%$ test-in-train overlap) serves strictly as a drift stress test. Class-Balanced loss weighting significantly improves rare macro-F1 over unweighted models on both well-powered, non-degenerate corpora (UNSW-NB15 and CICIoT2023; global $p_{\mathrm{Holm,52}} \le 0.020$, confirmed under per-scheme HPO), whereas Bot-IoT ($1$-sample rare class) and Edge-IIoTset ($\beta^*=0.99$ saturation) are null. With weighting fixed, cascades degrade CICIoT2023 rare macro-F1 by $-0.053$ to $-0.060$ unmatched ($-0.014$ under matched binary capacity; $-0.045$ under dedicated stage-HPO) and remain TOST-inconclusive elsewhere. Split-conformal gates guarantee marginal expectation $\mathbb{E}[\mathrm{FPR}] \le \alpha$ over calibration draws under exchangeability ($3/10$--$5/10$ single deployments exceed $\alpha$; Bot-IoT collapses to a sample-maximum gate $k=n$; UNSW-official violates $\alpha=0.01$ at $3.47\%$ FPR under shift). For $60\%$-data evaluated tabular pipelines under non-adversarial drift, practitioners should prioritize cost-sensitive flat boosting with conformal gating.}
+
+\keywords{Network intrusion detection, Class imbalance, Conformal prediction, Cost-sensitive learning, False-alarm gating, IoT security}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Network intrusion detection systems (NIDS) in Internet of Things (IoT) perimeters face extreme class asymmetry: volumetric floods and benign background traffic dominate telemetry, whereas targeted exploits, backdoors, and reconnaissance probes comprise $<2\%$ of flows~\cite{koroniotis2019towards,moustafa2015unsw,alsaedi2020toniot,ferrag2022edge,neto2023ciciot2023}. Under unweighted empirical risk minimization, classifiers collapse minority recall~\cite{cui2019class,lin2020focal,arp2022dos,saba2022anomaly}, whereas standard resampling (e.g., SMOTE~\cite{chawla2002smote}) or cost-sensitive reweighting~\cite{cui2019class,menon2021longtail} without calibrated thresholding inflates benign false positive rates (FPR) to $8.8\%$--$41.9\%$, triggering analyst fatigue under base-rate asymmetry~\cite{axelsson2000base,sommer2010outside}.
+
+To protect rare classes from majority interference, prior studies frequently advocate sequential multi-tier cascades~\cite{silla2011survey,pajouh2019twotier,ferrag2019deep,verkerken2023multistage,alfageer2026multistage} that filter benign traffic at Level 0 before classifying attack families (Level 1) and subcategories (Level 2). Unlike hardware middleboxes exploiting asymmetric packet-vs-DPI extraction costs, academic NIDS studies evaluate cascades over homogeneous, pre-computed tabular flow vectors. Prior evaluations often confounded architectural decomposition with implicit loss reweighting, uncalibrated probability cutoffs~\cite{guo2017calibration,talpini2024uq}, or duplicate-flow leakage across random splits~\cite{arp2022dos,pendlebury2019tesseract,engelen2021troubleshooting,flood2024bad,apruzzese2023sok,sarhan2021standard,tolay2026beyond}. While Uddin et al.~\cite{uddin2025hierarchical} noted that unweighted hierarchical models shift errors from false negatives to inter-attack confusion, it remains unclear whether cascades offer any advantage once cost-sensitive weighting and distribution-free Neyman--Pearson conformal gates~\cite{scott2005neyman,tong2018neyman,vovk2005algorithmic,shafer2008tutorial,bates2021distribution,angelopoulos2021gentle,romano2020classification} are isolated. Moreover, under covariate shift or non-stationarity, conformal guarantees degrade~\cite{tibshirani2019conformal,laxhammar2015inductive,jordaney2017transcend,barbero2022transcending,escudero2025conformal}, motivating group-conditional Mondrian~\cite{vovk2012conditional,ding2023class} and adaptive conformal inference (ACI)~\cite{gibbs2021adaptive,angelopoulos2024conformal} audits.
+
+We isolate loss weighting, cascade topology, learner family (LightGBM~\cite{ke2017lightgbm}, XGBoost~\cite{chen2016xgboost}, Random Forest, MLP~\cite{grinsztajn2022tree,mcelfresh2023neural}, SMOTE-LightGBM, BalancedRandomForest), false-alarm rules ($R_0$--$R_3$), and post-gate assignments ($A_0$--$A_2$) across four corpora ($2{,}354{,}929$ unique flows) under group-aware anti-leakage splits on exchangeable protocols and the official UNSW-NB15 drift stress test ($10.4\%$ test-in-train overlap). We address six questions: (RQ1) weighting vs.\ unweighted recovery (H1); (RQ2) cascades vs.\ flat topology at fixed weighting against $\pm 0.02$ TOST equivalence (H2); (RQ3) learner comparisons at fixed nominal $\alpha$ (H5); (RQ4) $R_0$--$R_3$ and $A_0$--$A_2$ trade-offs against $\pm 0.01$ TOST (H4); (RQ5) conformal validity, finite-sample bounds, Mondrian stratification, and recalibration under drift (H3); and (RQ6) pinned CPU end-to-end latency, throughput, and memory footprint. Figure~\ref{fig:pipeline_schematic} summarizes the architecture.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig1_pipeline_schematic.pdf}
+\caption{\textbf{Overview of the Conformal-Gated Detection Pipeline and Anti-Leakage Framework.} \textbf{(a) Online Single-Pass Detection:} Held-out test flows are scored by $\hat{P}(Y \mid \mathbf{x})$ (flat vs.\ decoupled cascades). Flows with $S \le \hat{q}$ are evicted at line rate ($\mathbb{E}[\text{FPR}] \le \alpha$ over calibration draws); rejected flows enter attack attribution ($A_0/A_1/A_2$). \textbf{(b) Offline Calibration:} A quarantined 10\% dev set freezes Optuna TPE hyperparameters; group-hashed folds split the remaining 90\% into 60\% train, 20\% calibration, and 20\% test.}
+\label{fig:pipeline_schematic}
+\end{figure*}
+
+\section{Results}\label{sec:results}
+
+\subsection{Benchmark Hygiene, Duplicates, and Sensitivity Audits}
+
+Table~\ref{tab:datasets} summarizes the four sanitized corpora ($2{,}354{,}929$ unique flows; UNSW-NB15 evaluated under both exchangeable $2\times 5$ CV and the official drift split). Duplicate feature groups span $35.7\%$ of Bot-IoT (including $2{,}561$ conflicting-label groups covering $48{,}578$ flows / $20.5\%$), $40.4\%$ of exchangeable UNSW-NB15, $3.0\%$ of Edge-IIoTset, and $7.5\%$ of CICIoT2023, while \texttt{unsw\_official} exhibits $10.4\%$ exact test-in-train overlap. Group-hashed partitioning isolates identical vectors within single folds on exchangeable protocols, whereas within-partition conflicting groups on Bot-IoT impose an irreducible Bayes error ceiling (purging conflicting groups from calibration/test lowers Bot-IoT LightGBM-cb FPR from $3.03\%$ to $0.61\% \pm 1.36\%$; Supplementary Table~S7).
+
+\input{tables/tab1_datasets.tex}
+
+Feature-hygiene sensitivity controls (Supplementary Table~S1, $J=10$ runs) confirm that shortcut features severely inflate rare macro-F1: retaining Bot-IoT's 14 IP aggregates (\texttt{botiot\_agg}) raises LightGBM-cb rare macro-F1 from $0.660 \pm 0.101$ to $0.877 \pm 0.112$ ($+0.216$, $p=0.0204$), and retaining CICIoT2023's \texttt{IAT} timestamp proxy (\texttt{cic\_iat}, completed across all $J=10$ folds) inflates rare macro-F1 from $0.606 \pm 0.004$ to $0.740 \pm 0.004$ ($+0.134$, $p < 10^{-4}$). Extended hygiene controls (Supplementary Table~S7) dropping UNSW \texttt{ct\_*} session aggregates (\texttt{no\_ct}: \texttt{cb} $0.3165$ vs.\ \texttt{none} $0.2408$), CICIoT window moments (\texttt{no\_win}: \texttt{cb} $0.5213$ vs.\ \texttt{none} $0.4906$), and Edge identifiers (\texttt{no\_ident}: \texttt{cb} $0.4444$ vs.\ \texttt{none} $0.4921$) confirm that weighting gains persist on UNSW and CICIoT2023 under stricter sanitization, while raw-count rare-set re-evaluations (accounting for 8 membership flips from downsampling) yield the same directional hierarchy (Bot-IoT $0.616$ vs.\ $0.586$, CICIoT $0.617$ vs.\ $0.594$, Edge $0.722$ vs.\ $0.720$).
+
+\subsection{Weighting versus Cascade Topology (RQ1 and RQ2)}
+
+Figure~\ref{fig:weight_topo} and Table~\ref{tab:primary_operating_point} compare weighting schemes and classifier topologies at the primary conformal operating point ($\alpha=0.01$; $\alpha=0.02$ on Bot-IoT, $A_0$). Across both well-powered, non-degenerate corpora, in-training Class-Balanced (\texttt{cb}) weighting substantially outperforms unweighted (\texttt{none}) models and survives global 52-test Holm correction (Table~\ref{tab:planned_comparisons}): on \texttt{unsw\_random}, rare macro-F1 rises from $0.301 \pm 0.025$ to $0.380 \pm 0.016$ ($+0.080$, $p_{\mathrm{Holm,52}} = 0.0203$); on CICIoT2023, from $0.574 \pm 0.004$ to $0.606 \pm 0.004$ ($+0.032$, $p_{\mathrm{Holm,52}} < 10^{-4}$); and on the \texttt{unsw\_official} drift stress test, from $0.214 \pm 0.017$ to $0.282 \pm 0.008$ ($+0.069$, $p_{\mathrm{Holm,52}} = 0.0028$). Dedicated per-scheme HPO optimizing \texttt{rare\_macro\_f1} (Supplementary Table~S7) confirms H1 (`unsw\_random`: `cb` $0.3773$ vs.\ `none` $0.3299$; CICIoT2023: $0.6149$ vs.\ $0.5773$), as does leak-free train-only HPO on \texttt{unsw\_official} ($0.3337$ vs.\ $0.2852$, and $0.3719$ vs.\ $0.3118$ after purging the $10.4\%$ overlap). Conversely, Edge-IIoTset ($\beta^*=0.99$ saturating below rare counts, making \texttt{cb} $0.640 \pm 0.299$ nearly identical to \texttt{none} $0.638 \pm 0.301$, with run~1 collapsing to $0.000$) and Bot-IoT (dominated by 1-sample \textit{Theft-Data\_Exfiltration}) yield null results ($p_{\mathrm{Holm}} = 1.0000$). Crucially, per-class recall auditing shows weighting induces inter-attack trade-offs rather than monotonic gains: on \texttt{unsw\_random}, \texttt{cb} lifts \textit{Analysis} ($0.051 \to 0.099$), \textit{Shellcode} ($0.579 \to 0.801$), and \textit{Worms} ($0.419 \to 0.734$) recall while compressing \textit{Exploits} ($0.894 \to 0.581$) and \textit{Fuzzers} ($0.258 \to 0.228$).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/fig2_weighting_topology.pdf}
+\caption{\textbf{Impact of Class Weighting and Classifier Topologies on Rare-Attack Macro-F1.} Evaluated at the primary conformal operating point ($\alpha=0.01$; Bot-IoT $\alpha=0.02$; $A_0$). Error bars show cross-validation intervals. Class-Balanced weighting improves rare macro-F1 on both non-degenerate benchmarks ($p_{\mathrm{Holm,52}} \le 0.0203$), whereas cascades never significantly outperform flat architectures.}
+\label{fig:weight_topo}
+\end{figure*}
+
+With weighting fixed at \texttt{cb}, sequential cascades never significantly outperform flat models ($p_{\mathrm{Holm}} \ge 0.25$) and degrade 33-class CICIoT2023 significantly: two-tier ($0.552 \pm 0.008$, $-0.053$) and three-tier ($0.546 \pm 0.007$, $-0.060$) fall below flat ($0.606 \pm 0.004$, $p_{\mathrm{Holm,52}} < 10^{-4}$). All non-CICIoT H2 contrasts remain TOST-inconclusive at $\pm 0.02$ (note that $\pm 0.02$ spans $\pm 5$ SD on CICIoT2023 vs.\ $\pm 0.07$ SD on Edge-IIoTset). Supplementary capacity and routing controls (Supplementary Tables~S6--S7) show that dedicated stage-HPO yields $0.5607 \pm 0.0093$ ($-0.0450$ vs.\ flat), scaling Level-0 to $3{,}740$ trees narrows the gap to $-0.0136$ ($0.5921 \pm 0.0048$), routed-trained Level-1 yields $0.5503$ (threshold-free rare PR-AUC $0.5860$ vs.\ flat $0.6451$ and teacher-forced $0.6450$), and $5\%$--$25\%$ calibration allocations leave the $-0.052$ to $-0.055$ deficit invariant.
+
+\input{tables/tab2_primary_operating_point.tex}
+\input{tables/tab3_planned_comparisons.tex}
+
+\subsection{Learners, Decision Rules, Assignments, and Routing (RQ3 and RQ4)}
+
+Figure~\ref{fig:operating_curves} contrasts prior-invariant Rare Macro-Recall vs.\ Benign FPR (top) and pooled operational Alert Rate $A = \pi\cdot\mathrm{TPR}+(1-\pi)\cdot\mathrm{FPR}$ across $\alpha$ (bottom; Bot-IoT has $0/10$ feasible folds at $\alpha \le 0.005$ and $2/10$ at $\alpha=0.01$). Gradient-boosted trees dominate MLPs (including Logit-Adjustment and Focal controls, Supplementary Table~S6) across UNSW and CICIoT2023 ($p_{\mathrm{Holm,52}} \le 0.004$), while \texttt{OneHot} RF ($0.3813$) and XGBoost ($0.3837$) match LightGBM on \texttt{unsw\_random}, \texttt{SMOTE+cb} ($0.5903$ CICIoT, $0.3442$ UNSW) narrows but does not surpass flat \texttt{cb}, and \texttt{LogisticRegression} anchors score $0.117$--$0.402$ (Supplementary Table~S7). On \texttt{unsw\_official}, XGBoost's nominal edge over LightGBM ($+0.033$, $p_{\mathrm{Holm}}=0.0129$) fails global correction ($p_{\mathrm{Holm,52}}=0.2064$) and vanishes when matched at $3.5\%$ realized FPR under clean HPO (LightGBM $0.3356$ vs.\ XGBoost $0.3181$).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/fig3_operating_curves.pdf}
+\caption{\textbf{Prior-Invariant Operating Curves and Operational Alert Rates.} Across $\alpha \in \{0.001, 0.005, 0.01, 0.02, 0.05\}$ under conformal gating ($A_0$) for feasible folds (Bot-IoT has $0/10$ feasible folds at $\alpha \le 0.005$ and $2/10$ at $\alpha=0.01$). \textbf{(a)} Rare Macro-Recall vs.\ Benign FPR (\%). \textbf{(b)} Pooled Alert Rate $A$ (\%) relative to testbed attack prevalence $\pi$ (dashed lines).}
+\label{fig:operating_curves}
+\end{figure*}
+
+Conformal gating ($R_2$) clamps ungated \texttt{cb} benign FPR from $8.83\%$--$41.92\%$ ($R_0$) down to nominal $\alpha$ under exchangeability while matching percentile thresholding ($R_1$, $\Delta \approx 0.000$; exact identity on Edge-IIoTset due to tie mass, $p_{\mathrm{TOST}}=0.0$). Among gate survivors, post-hoc logit adjustment ($A_2$) largely selects $t^*=0.0$ when \texttt{cb} is active (fixed-$t$ and rare-F1-tuned sensitivity in Supplementary Table~S7), whereas $A_1$ over-allocates to ultra-rare classes and degrades F1. Flow-routing traces (Figure~\ref{fig:routing_breakdown}; Supplementary Tables~S2--S3) show cascade degradation tracks benign-vs-attack separability: on CICIoT2023, 2-tier cascades raise Level-0 eviction from $19.21\%$ (flat) to $23.76\%$, including \textit{BrowserHijacking} ($58.2\% \to 78.7\%$) and \textit{DNS\_Spoofing} ($60.0\% \to 68.9\%$), while 3-tier cascades divert $41.1\%$ of \textit{SqlInjection} and $69.8\%$ of Edge \textit{MITM} at Level 1.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/fig5_routing_breakdown.pdf}
+\caption{\textbf{Normalized Rare-Class Flow Routing Decomposition (Flat vs.\ 2-Tier LightGBM-cb).} Pooled test fold-appearances across 28 non-overlapping rare classes (Bot-IoT $\alpha=0.02$; UNSW-random, Edge-IIoTset, CICIoT2023 $\alpha=0.01$). Full 88-row counts and Level-0/soft-routing ablations appear in Supplementary Tables~S2--S3.}
+\label{fig:routing_breakdown}
+\end{figure*}
+
+\subsection{Conformal Validity, Drift Recalibration, and CPU Cost (RQ5 and RQ6)}
+
+Under exchangeable splits (Figure~\ref{fig:validity_drift}a--b), mean realized FPR tracks $\alpha=0.01$ on \texttt{unsw\_random} ($0.98\% \pm 0.10\%$), CICIoT2023 ($0.94\% \pm 0.23\%$), and Edge-IIoTset ($0.72\% \pm 0.48\%$, conservative due to score ties; randomized tie-breaking gives $0.83\% \pm 0.45\%$). Because split conformal bounds marginal expectation $\mathbb{E}[\mathrm{FPR}] \le \alpha$ over calibration draws, $3/10$ (\texttt{unsw\_random}), $5/10$ (CICIoT2023), $4/10$ (Edge), and $4/10$ (Bot-IoT at $\alpha=0.02$, max $12.5\%$, where $8/10$ folds collapse to sample-max $k=n_{\mathrm{cal,0}}$) single deployments exceed $\alpha$. Under official UNSW-NB15 drift (group-aware domain AUC $0.9163 \pm 0.0018$), FPR inflates $3.5\times$ to $3.47\% \pm 0.34\%$ ($8.64\%$ on HTTP), mitigated to $2.66\%$ ($2.89\%$ HTTP) by service-strata Mondrian calibration (Supplementary Table~S6). Common-holdout recalibration (Figure~\ref{fig:validity_drift}c; Supplementary Table~S7) restores mean FPR under stationary permutations ($m=500$--$1{,}000$), whereas chronological prefixes escalate from $0.05\%$ ($m=100$) to $14.43\%$ ($m=5{,}000$) due to intra-capture non-stationarity.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig4_validity_drift_recal.pdf}
+\caption{\textbf{Conformal Validity, Beta--Binomial Check, and Drift Recalibration (RQ5).} \textbf{(a)} Realized Benign FPR vs.\ nominal $\alpha$. \textbf{(b)} Analytic Beta--Binomial check at $\alpha=0.01$. \textbf{(c)} Target recalibration vs.\ chronological block drift on UNSW-Official.}
+\label{fig:validity_drift}
+\end{figure*}
+
+End-to-end CPU profiling across all five protocols (Supplementary Table~S4) reveals that while post-encoding MLP scoring is fastest ($151.1$--$159.5\,\mu\text{s}$), its quantile+one-hot preprocessor (\texttt{prep\_mlp}) adds $8.3$--$17.4\,\text{ms}$ per flow ($8.9$--$19.2\,\text{ms}$ E2E), making LightGBM faster end-to-end single-flow ($3.1$--$5.8\,\text{ms}$ 1T, $1.9$--$6.8\,\text{ms}$ 4T) with compact disk size ($2.4$--$61.7\,\text{MB}$ vs.\ $152\,\text{MB}$--$3.22\,\text{GB}$ Random Forest; peak RSS $4.7$--$5.1\,\text{GB}$), while MLPs lead E2E batch throughput ($68.6\text{k}$--$161.6\text{k f/s}$).
+
+\section{Discussion}\label{sec:discussion}
+
+Over homogeneous tabular flow features, minority attack recovery is governed by cost-sensitive loss weighting over a unified logit space rather than sequential cascading, which forfeits asymmetric feature-extraction savings while compounding early-stage routing errors on low-separability subclasses (and narrowing only partially when Level-0 tree capacity is matched). Split-conformal gating acts as a distribution-free safety wrapper with marginal expectation $\mathbb{E}[\mathrm{FPR}] \le \alpha$ over calibration draws, though enterprise deployment ($\pi \approx 10^{-4}$) converts $\alpha=0.001$ ($\mathrm{TPR}=52.6\%$--$90.0\%$, $\mathrm{FPR}=0.069\%$--$0.092\%$) into Bayes-reweighted operational precision of $6.0\%$--$11.5\%$ rather than testbed precision ($60.5\%$--$79.2\%$), requiring downstream alert triage or $\alpha \ll 10^{-4}$.
+
+Our findings carry four scope boundaries: (i) evaluations correspond to $60\%$-train / $20\%$-calibration pipelines (practitioners may ship the $60\%$ model with $\hat{q}$ or refit on $80\%$ with a fresh vetted holdout); (ii) guarantees assume non-adversarial drift, as bounded benign-mimicry perturbations ($\epsilon=0.25$--$0.75$) drop detection to $16.8\%$--$68.6\%$ (Supplementary Table~S7); (iii) Bot-IoT ($1$-sample rare class, $k=n$ sample-max gate, conflicting-label ceiling) and Edge-IIoTset ($\beta^*=0.99$ no-op, tie mass, Run~1 collapse) limit generalizability across those two corpora; and (iv) pre-split majority downsampling alters F1 priors, though raw-rare endpoints and prior-invariant recall curves corroborate our conclusions.
+
+For homogeneous tabular NIDS pipelines under non-adversarial drift, we recommend: (1) single-stage flat GBDTs with Class-Balanced weighting tuned on the target metric; (2) split-conformal, PAC, or service-Mondrian gates obeying $n_{\mathrm{cal,0}} \ge \lceil 1/\alpha - 1 \rceil$ with per-deployment variance awareness; (3) LightGBM for end-to-end single-flow CPU latency and compact disk footprint (or MLPs for vectorized batches); and (4) $500$--$1{,}000$ protocol-stratified benign flows for stationary shift recalibration, transitioning to delayed-feedback ACI~\cite{angelopoulos2024conformal} under within-session non-stationarity.
+
+\section{Methods}\label{sec:methods}
+
+\subsection{Datasets, Hygiene, and Sampling}
+Four corpora were selected under our pre-specified plan (\texttt{TON-IoT Modbus} was excluded a priori due to 4 register features and $71.5\%$ duplicates with conflicting labels). Two-pass sampling (made hash-seed deterministic via sorted class iteration in \texttt{src/data\_botiot.py} and \texttt{src/data\_ciciot.py}, with SHA-256 parquet checksums in Supplementary Note~S3) capped classes $>100{,}000$ rows at $f=0.04$ (Bot-IoT), $f=0.10$ (Edge-IIoTset), and $f=0.02$ (CICIoT2023). Feature-identical vectors received group hashes enforcing zero cross-fold leakage on exchangeable splits (\texttt{unsw\_random}, Bot-IoT, Edge, CICIoT2023). Rare classes are defined as $<2\%$ of attack flows (both sampled and raw-count definitions are audited in Supplementary Note~S1 and Table~S7).
+
+\subsection{HPO, Preprocessing, and Baselines}
+A quarantined 10\% dev split (excluding classes $<100$ rows) tuned 30 Optuna TPE trials under \texttt{balanced} weights (plus per-scheme HPO optimizing \texttt{rare\_macro\_f1} and UNSW-official train-only HPO in Supplementary Table~S7). \texttt{max\_delta\_step}=2.0 was applied in Edge revision refits (\texttt{src/hpo.py} baseline uses \texttt{0.0}). Weights are normalized so the mean \textit{class} weight equals $1$ (weighted mass: $5.8\%$ Bot-IoT, $56.8\%$ CICIoT2023, $100\%$ Edge). LightGBM uses native frequency-encoded categoricals; XGBoost/RF treat them as numeric (\texttt{OneHot} control in Table~S7; \texttt{max\_samples}=0.5 for RF/BRF); MLP uses top-30 one-hot + quantile-normal features on 90\% of train with Linear logits and CrossEntropyLoss; SMOTE-LightGBM oversamples rare classes to $2\%$ of train (\texttt{SMOTE+cb} in Table~S7). Ablations (\texttt{2tier\_subw\_l0}, \texttt{3tier\_soft\_family}, \texttt{hce\_boost} [$\hat{P}(\text{Benign}) < 1-\alpha$], \texttt{verkerken\_ae\_stage0}, \texttt{2tier\_routed\_trained}, and score $S = 1-\hat{P}_0$ vs.\ margin/split-isotonic) are detailed in Supplementary Tables~S3, S6, and S7.
+
+\subsection{Conformal Guarantees and Statistical Testing}
+\begin{proposition}[Split-Conformal Marginal Validity]\label{prop:conformal}
+Given calibration benign scores $\{S_i\}_{i=1}^{n_{\mathrm{cal,0}}}$ with $S(\mathbf{x}) = 1 - \hat{P}(Y=0 \mid \mathbf{x})$ and $k = \lceil (n_{\mathrm{cal,0}} + 1)(1 - \alpha) - 10^{-9} \rceil \le n_{\mathrm{cal,0}}$, $\hat{q} = S_{(k)}$. Under benign-only exchangeability (for continuous scores or randomized tie-breaking; conservative under strict inequality $S > \hat{q}$ with ties), $\mathbb{P}(S(\mathbf{X}_{n_{\mathrm{cal,0}}+1}) > \hat{q} \mid Y_{n_{\mathrm{cal,0}}+1}=0) \le \alpha$~\cite{vovk2005algorithmic,angelopoulos2021gentle}.
+\end{proposition}
+\begin{proposition}[PAC Gate Validity]\label{prop:pac}
+For $\delta \in (0, 1)$, selecting minimal $k_{\mathrm{PAC}}$ with $\sum_{j=0}^{n_{\mathrm{cal,0}}-k}\binom{n_{\mathrm{cal,0}}}{j}\alpha^j(1-\alpha)^{n_{\mathrm{cal,0}}-j} \le \delta$ (feasible if $n_{\mathrm{cal,0}} \ge \lceil \ln(\delta)/\ln(1-\alpha) \rceil$) guarantees $\mathbb{P}_{\mathbf{X}}(S(\mathbf{X}) > \hat{q} \mid Y=0, \mathcal{D}_{\mathrm{cal}}) \le \alpha$ with probability $\ge 1-\delta$~\cite{tong2018neyman,bates2021distribution,bates2023testing}.
+\end{proposition}
+Inference uses the Nadeau--Bengio corrected $t$-test~\cite{nadeau2003inference,dietterich1998approximate} ($\mathrm{df}=9$, $n_{\mathrm{test}}/n_{\mathrm{train}}=1/3$ on exchangeable splits and $82{,}332/140{,}272$ on \texttt{unsw\_official}), with family-wise Holm ($m=1$--$5$), global 52-test Holm~\cite{holm1979simple} ($p_{\mathrm{Holm,52}}$), Dietterich $5\times2$ ($p_{5\times2}$), and TOST equivalence intervals reported in Table~\ref{tab:planned_comparisons} (plan deviations in Supplementary Note~S1). Assistive LLM tooling (\texttt{apply\_humanized\_academic\_style.py}) was used solely for prose formatting and code refactoring.
+
+\bmhead{Declarations}
+\textbf{Funding:} No external grant or dedicated funding.
+\textbf{Ethics Approval:} Not applicable (public benchmark datasets; no human or animal subjects).
+\textbf{Data and Code Availability:} Underlying corpora originate from public institutional releases~\cite{koroniotis2019towards,moustafa2015unsw,ferrag2022edge,neto2023ciciot2023}. Processed parquet SHA-256 checksums, frozen HPO configs, pinned \texttt{requirements.txt}, code-version manifest, \texttt{verify\_against\_data.py}, and all scripts are included in the reproducibility archive and will be deposited in Zenodo upon publication.
+\textbf{Acknowledgements:} We thank the Bot-IoT, UNSW-NB15, Edge-IIoTset, and CICIoT2023 maintainers.
+\textbf{Author Contributions:} A.F.: Conceptualization, methodology, software, execution, data curation, writing - original draft. H.S.: Formal analysis, validation, review \& editing. A.M.: Supervision, project administration, review \& editing.
+\textbf{Competing Interests:} None declared.
+
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,40 @@
+\begin{table*}[t]
+\centering
+\caption{\textbf{Pinned x86\_64 Xeon CPU Latency, End-to-End Preprocessing, Batch Throughput, and Footprint.} Measured on Kaggle CPU (\texttt{Intel Xeon @ 2.20\,GHz}) across all five protocols using the unified profiler. \textbf{Model (1T/4T)} reports post-encoding model+gate median single-flow latency ($\mu$s); \textbf{E2E (1T/4T)} includes feature preprocessing (\texttt{TabularPreprocessor\_Tree} or \texttt{TabularPreprocessor\_MLP} quantile+one-hot) plus conformal gating; \textbf{RSS} reports peak process memory (MB) alongside serialized \textbf{Disk} size. Note that \texttt{prep\_mlp} adds $8.3$--$17.4$\,ms single-flow overhead, reversing the post-encoding MLP latency advantage end-to-end.}
+\label{tab:cpu_cost}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{llrrrrrrr}
+\toprule
+\textbf{Dataset} & \textbf{Learner} & \textbf{Model 1T ($\mu$s)} & \textbf{E2E 1T ($\mu$s)} & \textbf{E2E 4T ($\mu$s)} & \textbf{Batch E2E 1T (f/s)} & \textbf{Batch E2E 4T (f/s)} & \textbf{Disk (MB)} & \textbf{Peak RSS (MB)} \\
+\midrule
+Bot-IoT & LightGBM & 1,783.3 & 4,606.6 & 5,157.1 & 2,990 & 13,117 & 6.40 & 4,724 \\
+Bot-IoT & MLP & 151.1 & 8,898.6 & 9,861.7 & 135,364 & 161,635 & 0.21 & 4,724 \\
+Bot-IoT & XGBoost$^*$ & 437.9 & 3,053.7 & -- & 83,306 & 158,202 & 1.02 & 0.5 \\
+Bot-IoT & RandomForest$^*$ & 22,309.2 & 24,925.0 & -- & 48,031 & 62,040 & 152.12 & 4.6 \\
+Bot-IoT & 2tier-LightGBM$^*$ & 2,350.1 & 4,965.9 & -- & 4,042 & 12,047 & 6.49 & 1.6 \\
+\midrule
+CICIoT2023 & LightGBM & 2,357.7 & 3,071.9 & 1,853.6 & 1,362 & 6,820 & 61.74 & 5,062 \\
+CICIoT2023 & MLP & 159.5 & 14,554.0 & 15,430.3 & 103,746 & 118,866 & 0.22 & 5,062 \\
+CICIoT2023 & XGBoost$^*$ & 3,416.0 & 3,822.0 & -- & 3,604 & 9,904 & 87.20 & 1.3 \\
+CICIoT2023 & RandomForest$^*$ & 15,036.8 & 15,442.8 & -- & 10,220 & 28,811 & 3224.67 & 13.3 \\
+CICIoT2023 & 2tier-LightGBM$^*$ & 2,885.5 & 3,291.5 & -- & 2,025 & 6,765 & 61.68 & 3.9 \\
+\midrule
+Edge-IIoTset & LightGBM & 814.5 & 5,752.2 & 6,759.3 & 37,777 & 65,705 & 2.36 & 5,062 \\
+Edge-IIoTset & MLP & 154.4 & 17,983.8 & 19,206.6 & 78,048 & 86,732 & 0.27 & 5,062 \\
+Edge-IIoTset & XGBoost$^*$ & 983.2 & 7,590.5 & -- & 11,714 & 26,243 & 12.24 & 0.6 \\
+Edge-IIoTset & RandomForest$^*$ & 22,455.4 & 29,062.7 & -- & 86,695 & 58,651 & 158.91 & 6.0 \\
+Edge-IIoTset & 2tier-LightGBM$^*$ & 880.3 & 7,487.6 & -- & 920,032 & 1,890,142 & 2.26 & 1.8 \\
+\midrule
+UNSW-Random & LightGBM & 811.7 & 3,305.5 & 3,692.1 & 45,946 & 78,990 & 2.51 & 5,062 \\
+UNSW-Random & MLP & 151.6 & 16,792.0 & 17,873.6 & 68,591 & 75,334 & 0.27 & 5,062 \\
+UNSW-Random & XGBoost$^*$ & 767.6 & 3,728.2 & -- & 18,648 & 43,270 & 9.36 & 0.4 \\
+UNSW-Random & RandomForest$^*$ & 22,975.4 & 25,935.9 & -- & 31,370 & 57,076 & 199.32 & 4.1 \\
+UNSW-Random & 2tier-LightGBM$^*$ & 896.9 & 3,857.4 & -- & 239,237 & 496,617 & 2.50 & 1.7 \\
+\midrule
+UNSW-Official & LightGBM & 831.6 & 3,470.7 & 4,055.2 & 32,266 & 69,878 & 2.51 & 5,062 \\
+UNSW-Official & MLP & 152.9 & 16,898.4 & 17,813.7 & 68,647 & 76,398 & 0.27 & 5,062 \\
+\bottomrule
+\end{tabular}
+}
+\begin{flushleft}\footnotesize $^*$XGBoost, RandomForest, and 2-tier LightGBM rows report post-encoding model latencies from the unified multi-learner run with tree preprocessing median added for E2E 1T approximation.\end{flushleft}
+\end{table*}

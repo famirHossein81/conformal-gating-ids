@@ -1,0 +1,389 @@
+=== 1. R15: FLAT LIGHTGBM-CB PER-CLASS BREAKDOWN FROM CONFUSION NPZs ===
+  botiot        | DDoS-HTTP                    | tot=  1792 | lost_gate=    20 (  1.1%) | wrong_att=    99 (  5.5%) | corr=  1673 ( 93.4%)
+  botiot        | DoS-HTTP                     | tot=  2760 | lost_gate=    69 (  2.5%) | wrong_att=    68 (  2.5%) | corr=  2623 ( 95.0%)
+  botiot        | Theft-Data_Exfiltration      | tot=    12 | lost_gate=     4 ( 33.3%) | wrong_att=     3 ( 25.0%) | corr=     5 ( 41.7%)
+  botiot        | Theft-Keylogging             | tot=   144 | lost_gate=    21 ( 14.6%) | wrong_att=    21 ( 14.6%) | corr=   102 ( 70.8%)
+  unsw_random   | Analysis                     | tot=  4900 | lost_gate=  1002 ( 20.4%) | wrong_att=  3413 ( 69.7%) | corr=   485 (  9.9%)
+  unsw_random   | Backdoor                     | tot=  4212 | lost_gate=   102 (  2.4%) | wrong_att=  3116 ( 74.0%) | corr=   994 ( 23.6%)
+  unsw_random   | Shellcode                    | tot=  2708 | lost_gate=   404 ( 14.9%) | wrong_att=   134 (  4.9%) | corr=  2170 ( 80.1%)
+  unsw_random   | Worms                        | tot=   320 | lost_gate=    36 ( 11.2%) | wrong_att=    49 ( 15.3%) | corr=   235 ( 73.4%)
+  unsw_official | Analysis                     | tot=  6770 | lost_gate=   572 (  8.4%) | wrong_att=  5355 ( 79.1%) | corr=   843 ( 12.5%)
+  unsw_official | Backdoor                     | tot=  5830 | lost_gate=    88 (  1.5%) | wrong_att=  4225 ( 72.5%) | corr=  1517 ( 26.0%)
+  unsw_official | Shellcode                    | tot=  3780 | lost_gate=   394 ( 10.4%) | wrong_att=    91 (  2.4%) | corr=  3295 ( 87.2%)
+  unsw_official | Worms                        | tot=   440 | lost_gate=    59 ( 13.4%) | wrong_att=    65 ( 14.8%) | corr=   316 ( 71.8%)
+  edge          | Fingerprinting               | tot=  1750 | lost_gate=   112 (  6.4%) | wrong_att=   630 ( 36.0%) | corr=  1008 ( 57.6%)
+  edge          | MITM                         | tot=  2354 | lost_gate=    71 (  3.0%) | wrong_att=  1642 ( 69.8%) | corr=   641 ( 27.2%)
+  ciciot        | Backdoor_Malware             | tot=  5770 | lost_gate=  2309 ( 40.0%) | wrong_att=  1802 ( 31.2%) | corr=  1659 ( 28.8%)
+  ciciot        | BrowserHijacking             | tot= 10592 | lost_gate=  6169 ( 58.2%) | wrong_att=  1315 ( 12.4%) | corr=  3108 ( 29.3%)
+  ciciot        | CommandInjection             | tot=  9722 | lost_gate=  3884 ( 40.0%) | wrong_att=  2838 ( 29.2%) | corr=  3000 ( 30.9%)
+  ciciot        | DDoS-ACK_Fragmentation       | tot= 10332 | lost_gate=   173 (  1.7%) | wrong_att=    99 (  1.0%) | corr= 10060 ( 97.4%)
+  ciciot        | DDoS-ICMP_Fragmentation      | tot= 16094 | lost_gate=   234 (  1.5%) | wrong_att=   102 (  0.6%) | corr= 15758 ( 97.9%)
+  ciciot        | DDoS-SlowLoris               | tot= 42216 | lost_gate=  4849 ( 11.5%) | wrong_att=   813 (  1.9%) | corr= 36554 ( 86.6%)
+  ciciot        | DDoS-UDP_Fragmentation       | tot= 10400 | lost_gate=   137 (  1.3%) | wrong_att=    43 (  0.4%) | corr= 10220 ( 98.3%)
+  ciciot        | DNS_Spoofing                 | tot=  6294 | lost_gate=  3777 ( 60.0%) | wrong_att=  1242 ( 19.7%) | corr=  1275 ( 20.3%)
+  ciciot        | DictionaryBruteForce         | tot= 23592 | lost_gate= 13112 ( 55.6%) | wrong_att=  3168 ( 13.4%) | corr=  7312 ( 31.0%)
+  ciciot        | MITM-ArpSpoofing             | tot= 11208 | lost_gate=  4840 ( 43.2%) | wrong_att=  1042 (  9.3%) | corr=  5326 ( 47.5%)
+  ciciot        | Mirai-greeth_flood           | tot= 36418 | lost_gate=   125 (  0.3%) | wrong_att=   687 (  1.9%) | corr= 35606 ( 97.8%)
+  ciciot        | Mirai-greip_flood            | tot= 27524 | lost_gate=   231 (  0.8%) | wrong_att=   332 (  1.2%) | corr= 26961 ( 98.0%)
+  ciciot        | Mirai-udpplain               | tot= 32186 | lost_gate=   170 (  0.5%) | wrong_att=    95 (  0.3%) | corr= 31921 ( 99.2%)
+  ciciot        | Recon-HostDiscovery          | tot=  4882 | lost_gate=  1380 ( 28.3%) | wrong_att=  1004 ( 20.6%) | corr=  2498 ( 51.2%)
+  ciciot        | Recon-PingSweep              | tot=  4020 | lost_gate=  2394 ( 59.6%) | wrong_att=   720 ( 17.9%) | corr=   906 ( 22.5%)
+  ciciot        | SqlInjection                 | tot=  9476 | lost_gate=  3505 ( 37.0%) | wrong_att=  2923 ( 30.8%) | corr=  3048 ( 32.2%)
+  ciciot        | Uploading_Attack             | tot=  2272 | lost_gate=  1214 ( 53.4%) | wrong_att=   758 ( 33.4%) | corr=   300 ( 13.2%)
+  ciciot        | XSS                          | tot=  6884 | lost_gate=  3333 ( 48.4%) | wrong_att=  2358 ( 34.3%) | corr=  1193 ( 17.3%)
+
+=== 2. R10/R16/R19: UNIFIED KAGGLE XEON COST ===
+  botiot      | 2tier-LightGBM  | med=  2350.1 | p99=  3906.8 | 1T=    4,042 | 4T=   12,047 | KB=   6336.0 | MB=1.62
+  botiot      | LightGBM        | med=  1274.5 | p99=  2123.1 | 1T=    4,115 | 4T=   12,760 | KB=   6242.6 | MB=1.54
+  botiot      | MLP             | med=   142.1 | p99=   440.3 | 1T=  325,654 | 4T=  691,531 | KB=    208.8 | MB=0.04
+  botiot      | RandomForest    | med= 22309.2 | p99= 27801.4 | 1T=   48,031 | 4T=   62,040 | KB= 148554.3 | MB=4.58
+  PRE botiot      | med=2615.8us | p99=4202.0us | batch1T=890,873/s
+  botiot      | XGBoost         | med=   437.9 | p99=  1164.8 | 1T=   83,306 | 4T=  158,202 | KB=    993.6 | MB=0.46
+  ciciot      | 2tier-LightGBM  | med=  2885.5 | p99=  4518.5 | 1T=    2,025 | 4T=    6,765 | KB=  60235.1 | MB=3.91
+  ciciot      | LightGBM        | med=  1834.5 | p99=  3102.3 | 1T=    1,665 | 4T=    5,738 | KB=  60425.2 | MB=4.32
+  ciciot      | MLP             | med=   138.7 | p99=   277.0 | 1T=  297,705 | 4T=  594,250 | KB=    219.7 | MB=0.04
+  ciciot      | RandomForest    | med= 15036.8 | p99= 21517.8 | 1T=   10,220 | 4T=   28,811 | KB=3149092.0 | MB=13.26
+  PRE ciciot      | med=406.0us | p99=947.9us | batch1T=6,655,529/s
+  ciciot      | XGBoost         | med=  3416.0 | p99=  5136.3 | 1T=    3,604 | 4T=    9,904 | KB=  85155.3 | MB=1.33
+  edge        | 2tier-LightGBM  | med=   880.3 | p99=  1788.9 | 1T=  920,032 | 4T=1,890,142 | KB=   2206.6 | MB=1.84
+  edge        | LightGBM        | med=   937.3 | p99=  1867.9 | 1T=  114,129 | 4T=  173,162 | KB=   1904.2 | MB=2.91
+  edge        | MLP             | med=   136.8 | p99=   195.1 | 1T=  273,595 | 4T=  596,558 | KB=    259.8 | MB=0.04
+  edge        | RandomForest    | med= 22455.4 | p99= 28561.0 | 1T=   86,695 | 4T=   58,651 | KB= 155188.3 | MB=6.03
+  PRE edge        | med=6607.3us | p99=9422.2us | batch1T=255,354/s
+  edge        | XGBoost         | med=   983.2 | p99=  1973.1 | 1T=   11,714 | 4T=   26,243 | KB=  11955.1 | MB=0.61
+  unsw_random | 2tier-LightGBM  | med=   896.9 | p99=  1805.0 | 1T=  239,237 | 4T=  496,617 | KB=   2444.4 | MB=1.69
+  unsw_random | LightGBM        | med=   918.5 | p99=  1811.7 | 1T=   60,288 | 4T=  110,626 | KB=   2458.5 | MB=2.37
+  unsw_random | MLP             | med=   149.1 | p99=   500.7 | 1T=  280,736 | 4T=  571,635 | KB=    261.6 | MB=0.04
+  unsw_random | RandomForest    | med= 22975.4 | p99= 28962.7 | 1T=   31,370 | 4T=   57,076 | KB= 194644.5 | MB=4.12
+  PRE unsw_random | med=2960.6us | p99=4535.9us | batch1T=771,252/s
+  unsw_random | XGBoost         | med=   767.6 | p99=  1556.0 | 1T=   18,648 | 4T=   43,270 | KB=   9138.8 | MB=0.42
+
+=== 3. R5: PLANNED COMPARISONS FULL STATS ===
+  botiot        | LGBM cb vs none            | diff=+0.0608 | CI=[-0.0917,+0.2133] | t(9)=+0.901 | p_raw=0.3909 | dz=+0.60 | p_holm=1
+  botiot        | LGBM balanced vs none      | diff=-0.0314 | CI=[-0.2331,+0.1704] | t(9)=-0.352 | p_raw=0.7332 | dz=-0.23 | p_holm=1
+  botiot        | LGBM cb_pow vs none        | diff=+0.0019 | CI=[-0.1750,+0.1789] | t(9)=+0.024 | p_raw=0.981 | dz=+0.02 | p_holm=1
+  botiot        | 2-tier cb vs flat cb       | diff=-0.0426 | CI=[-0.1702,+0.0850] | t(9)=-0.755 | p_raw=0.4695 | dz=-0.50 | p_holm=0.8929
+  botiot        | 3-tier cb vs flat cb       | diff=-0.0591 | CI=[-0.2271,+0.1089] | t(9)=-0.796 | p_raw=0.4464 | dz=-0.53 | p_holm=0.8929
+  botiot        | Conformal vs Percentile    | diff=-0.0032 | CI=[-0.0183,+0.0119] | t(9)=-0.479 | p_raw=0.6433 | dz=-0.32 | p_holm=0.6433
+  botiot        | XGBoost cb vs LGBM cb      | diff=-0.0517 | CI=[-0.1825,+0.0791] | t(9)=-0.894 | p_raw=0.3946 | dz=-0.59 | p_holm=0.7892
+  botiot        | RF cb vs LGBM cb           | diff=-0.2926 | CI=[-0.8172,+0.2321] | t(9)=-1.262 | p_raw=0.2388 | dz=-0.83 | p_holm=0.7165
+  botiot        | MLP cb vs LGBM cb          | diff=-0.3343 | CI=[-0.5858,-0.0827] | t(9)=-3.006 | p_raw=0.01481 | dz=-1.98 | p_holm=0.05923
+  botiot        | SMOTE-LGBM vs LGBM cb      | diff=+0.0026 | CI=[-0.0634,+0.0685] | t(9)=+0.088 | p_raw=0.9317 | dz=+0.06 | p_holm=0.9317
+  botiot        | BRF vs LGBM cb             | diff=-0.2837 | CI=[-0.4592,-0.1082] | t(9)=-3.657 | p_raw=0.005263 | dz=-2.41 | p_holm=0.02632
+  unsw_random   | LGBM cb vs none            | diff=+0.0795 | CI=[+0.0453,+0.1138] | t(9)=+5.254 | p_raw=0.000525 | dz=+3.46 | p_holm=0.001575
+  unsw_random   | LGBM balanced vs none      | diff=+0.0591 | CI=[+0.0124,+0.1058] | t(9)=+2.863 | p_raw=0.01868 | dz=+1.88 | p_holm=0.03737
+  unsw_random   | LGBM cb_pow vs none        | diff=+0.0412 | CI=[-0.0029,+0.0853] | t(9)=+2.114 | p_raw=0.06368 | dz=+1.39 | p_holm=0.06368
+  unsw_random   | 2-tier cb vs flat cb       | diff=+0.0052 | CI=[-0.0160,+0.0264] | t(9)=+0.558 | p_raw=0.5906 | dz=+0.37 | p_holm=0.5906
+  unsw_random   | Conformal vs Percentile    | diff=+0.0004 | CI=[-0.0009,+0.0016] | t(9)=+0.641 | p_raw=0.5374 | dz=+0.42 | p_holm=0.5374
+  unsw_random   | XGBoost cb vs LGBM cb      | diff=+0.0055 | CI=[-0.0081,+0.0190] | t(9)=+0.911 | p_raw=0.3862 | dz=+0.60 | p_holm=0.7724
+  unsw_random   | RF cb vs LGBM cb           | diff=-0.0033 | CI=[-0.0218,+0.0152] | t(9)=-0.401 | p_raw=0.6977 | dz=-0.26 | p_holm=0.7724
+  unsw_random   | MLP cb vs LGBM cb          | diff=-0.1843 | CI=[-0.2136,-0.1551] | t(9)=-14.271 | p_raw=1.738e-07 | dz=-9.39 | p_holm=6.951e-07
+  unsw_random   | SMOTE-LGBM vs LGBM cb      | diff=-0.0419 | CI=[-0.0663,-0.0176] | t(9)=-3.901 | p_raw=0.003615 | dz=-2.57 | p_holm=0.01084
+  unsw_random   | BRF vs LGBM cb             | diff=-0.2037 | CI=[-0.2222,-0.1852] | t(9)=-24.892 | p_raw=1.308e-09 | dz=-16.38 | p_holm=6.54e-09
+  unsw_official | LGBM cb vs none            | diff=+0.0686 | CI=[+0.0461,+0.0911] | t(9)=+6.899 | p_raw=7.079e-05 | dz=+5.72 | p_holm=0.0002124
+  unsw_official | LGBM balanced vs none      | diff=+0.0724 | CI=[+0.0436,+0.1011] | t(9)=+5.696 | p_raw=0.0002957 | dz=+4.72 | p_holm=0.0005913
+  unsw_official | LGBM cb_pow vs none        | diff=+0.0621 | CI=[+0.0318,+0.0923] | t(9)=+4.642 | p_raw=0.001216 | dz=+3.85 | p_holm=0.001216
+  unsw_official | 2-tier cb vs flat cb       | diff=+0.0172 | CI=[-0.0149,+0.0492] | t(9)=+1.210 | p_raw=0.2571 | dz=+1.00 | p_holm=0.2571
+  unsw_official | Conformal vs Percentile    | diff=+0.0005 | CI=[-0.0025,+0.0035] | t(9)=+0.371 | p_raw=0.719 | dz=+0.31 | p_holm=0.719
+  unsw_official | XGBoost cb vs LGBM cb      | diff=+0.0331 | CI=[+0.0119,+0.0544] | t(9)=+3.527 | p_raw=0.00644 | dz=+2.92 | p_holm=0.01288
+  unsw_official | RF cb vs LGBM cb           | diff=-0.0489 | CI=[-0.0772,-0.0206] | t(9)=-3.907 | p_raw=0.003581 | dz=-3.24 | p_holm=0.01074
+  unsw_official | MLP cb vs LGBM cb          | diff=-0.1848 | CI=[-0.2064,-0.1633] | t(9)=-19.438 | p_raw=1.167e-08 | dz=-16.11 | p_holm=4.669e-08
+  unsw_official | SMOTE-LGBM vs LGBM cb      | diff=-0.0334 | CI=[-0.0774,+0.0106] | t(9)=-1.719 | p_raw=0.1197 | dz=-1.42 | p_holm=0.1197
+  unsw_official | BRF vs LGBM cb             | diff=-0.1839 | CI=[-0.2023,-0.1654] | t(9)=-22.558 | p_raw=3.133e-09 | dz=-18.70 | p_holm=1.566e-08
+  edge          | LGBM cb vs none            | diff=+0.0024 | CI=[-0.0107,+0.0155] | t(9)=+0.418 | p_raw=0.686 | dz=+0.27 | p_holm=1
+  edge          | LGBM balanced vs none      | diff=-0.0751 | CI=[-0.4896,+0.3395] | t(9)=-0.410 | p_raw=0.6916 | dz=-0.27 | p_holm=1
+  edge          | LGBM cb_pow vs none        | diff=+0.0023 | CI=[-0.0119,+0.0165] | t(9)=+0.366 | p_raw=0.7229 | dz=+0.24 | p_holm=1
+  edge          | 2-tier cb vs flat cb       | diff=+0.0295 | CI=[-0.1881,+0.2470] | t(9)=+0.306 | p_raw=0.7662 | dz=+0.20 | p_holm=1
+  edge          | 3-tier cb vs flat cb       | diff=+0.1270 | CI=[-0.3014,+0.5554] | t(9)=+0.671 | p_raw=0.5193 | dz=+0.44 | p_holm=1
+  edge          | Conformal vs Percentile    | diff=+0.0000 | CI=[+0.0000,+0.0000] | t(9)=+0.000 | p_raw=1 | dz=+0.00 | p_holm=1
+  edge          | XGBoost cb vs LGBM cb      | diff=+0.0726 | CI=[-0.4121,+0.5573] | t(9)=+0.339 | p_raw=0.7426 | dz=+0.22 | p_holm=1
+  edge          | RF cb vs LGBM cb           | diff=+0.1876 | CI=[-0.3154,+0.6907] | t(9)=+0.844 | p_raw=0.4207 | dz=+0.55 | p_holm=1
+  edge          | MLP cb vs LGBM cb          | diff=+0.0274 | CI=[-0.3859,+0.4406] | t(9)=+0.150 | p_raw=0.8843 | dz=+0.10 | p_holm=1
+  edge          | SMOTE-LGBM vs LGBM cb      | diff=-0.0292 | CI=[-0.4519,+0.3934] | t(9)=-0.156 | p_raw=0.8791 | dz=-0.10 | p_holm=1
+  edge          | BRF vs LGBM cb             | diff=-0.0297 | CI=[-0.4810,+0.4216] | t(9)=-0.149 | p_raw=0.8849 | dz=-0.10 | p_holm=1
+  ciciot        | LGBM cb vs none            | diff=+0.0318 | CI=[+0.0264,+0.0371] | t(9)=+13.488 | p_raw=2.829e-07 | dz=+8.88 | p_holm=2.829e-07
+  ciciot        | LGBM balanced vs none      | diff=+0.0279 | CI=[+0.0243,+0.0314] | t(9)=+17.702 | p_raw=2.656e-08 | dz=+11.65 | p_holm=5.312e-08
+  ciciot        | 2-tier cb vs flat cb       | diff=-0.0535 | CI=[-0.0642,-0.0428] | t(9)=-11.282 | p_raw=1.3e-06 | dz=-7.43 | p_holm=1.3e-06
+  ciciot        | 3-tier cb vs flat cb       | diff=-0.0597 | CI=[-0.0701,-0.0493] | t(9)=-12.951 | p_raw=4.011e-07 | dz=-8.52 | p_holm=8.022e-07
+  ciciot        | Conformal vs Percentile    | diff=-0.0005 | CI=[-0.0013,+0.0002] | t(9)=-1.602 | p_raw=0.1436 | dz=-1.05 | p_holm=0.1436
+  ciciot        | XGBoost cb vs LGBM cb      | diff=+0.0039 | CI=[-0.0014,+0.0092] | t(9)=+1.647 | p_raw=0.134 | dz=+1.08 | p_holm=0.134
+  ciciot        | RF cb vs LGBM cb           | diff=-0.0408 | CI=[-0.0467,-0.0348] | t(9)=-15.489 | p_raw=8.535e-08 | dz=-10.19 | p_holm=3.414e-07
+  ciciot        | MLP cb vs LGBM cb          | diff=-0.0462 | CI=[-0.0609,-0.0315] | t(9)=-7.109 | p_raw=5.614e-05 | dz=-4.68 | p_holm=0.0001123
+  ciciot        | SMOTE-LGBM vs LGBM cb      | diff=-0.0195 | CI=[-0.0252,-0.0138] | t(9)=-7.691 | p_raw=3.027e-05 | dz=-5.06 | p_holm=9.08e-05
+  ciciot        | BRF vs LGBM cb             | diff=-0.0737 | CI=[-0.0791,-0.0684] | t(9)=-31.199 | p_raw=1.751e-10 | dz=-20.54 | p_holm=8.755e-10
+
+=== 4. R11: CLEAN UNSW-OFFICIAL CONFORMAL (J=10) ===
+  BalancedRandomForest | flat  | none     | F1=0.1049+-0.0063 | Rec=0.5635 | Prec=0.0638 | FPR=3.70%+-0.50%
+  LightGBM             | 2tier | balanced | F1=0.3002+-0.0066 | Rec=0.6115 | Prec=0.2131 | FPR=3.63%+-0.13%
+  LightGBM             | 2tier | cb       | F1=0.3073+-0.0106 | Rec=0.4922 | Prec=0.2372 | FPR=3.46%+-0.38%
+  LightGBM             | 2tier | none     | F1=0.2518+-0.0296 | Rec=0.2801 | Prec=0.2791 | FPR=3.54%+-0.27%
+  LightGBM             | flat  | balanced | F1=0.3008+-0.0056 | Rec=0.6175 | Prec=0.2143 | FPR=3.60%+-0.35%
+  LightGBM             | flat  | cb       | F1=0.3082+-0.0068 | Rec=0.5165 | Prec=0.2326 | FPR=3.67%+-0.43%
+  LightGBM             | flat  | none     | F1=0.2379+-0.0328 | Rec=0.2758 | Prec=0.2333 | FPR=3.82%+-0.26%
+  MLP                  | flat  | cb       | F1=0.1029+-0.0175 | Rec=0.3924 | Prec=0.0843 | FPR=3.18%+-1.27%
+  MLP                  | flat  | none     | F1=0.1663+-0.0263 | Rec=0.1750 | Prec=0.3009 | FPR=2.46%+-0.83%
+  RandomForest         | flat  | balanced | F1=0.2047+-0.0089 | Rec=0.4909 | Prec=0.1342 | FPR=3.38%+-0.35%
+  RandomForest         | flat  | cb       | F1=0.2085+-0.0094 | Rec=0.4754 | Prec=0.1379 | FPR=3.40%+-0.31%
+  RandomForest         | flat  | none     | F1=0.2376+-0.0246 | Rec=0.2781 | Prec=0.2802 | FPR=3.38%+-0.21%
+  SMOTE-LightGBM       | flat  | none     | F1=0.2714+-0.0120 | Rec=0.3467 | Prec=0.2407 | FPR=3.85%+-0.16%
+  XGBoost              | flat  | balanced | F1=0.3408+-0.0060 | Rec=0.6419 | Prec=0.2536 | FPR=3.51%+-0.32%
+  XGBoost              | flat  | cb       | F1=0.3543+-0.0081 | Rec=0.5611 | Prec=0.2823 | FPR=4.67%+-0.31%
+  XGBoost              | flat  | none     | F1=0.3076+-0.0182 | Rec=0.3304 | Prec=0.3240 | FPR=5.26%+-0.51%
+
+=== 5. R13: MLP LOGIT ADJUSTMENT & FOCAL LOSS (ALL 5 BENCHMARKS, n=10) ===
+  botiot        | R0        | focal_cb        | n=10 | F1=0.3701+-0.0603 | Rec=0.5831 | FPR=15.24%
+  botiot        | R0        | focal_none      | n=10 | F1=0.3829+-0.0659 | Rec=0.3684 | FPR=18.63%
+  botiot        | R0        | logit_adj_tau1  | n=10 | F1=0.3411+-0.0360 | Rec=0.7280 | FPR=5.14%
+  botiot        | R0        | none            | n=10 | F1=0.3974+-0.0640 | Rec=0.3801 | FPR=20.98%
+  botiot        | conformal | focal_cb        | n=10 | F1=0.2917+-0.1469 | Rec=0.3519 | FPR=1.00%
+  botiot        | conformal | focal_none      | n=10 | F1=0.3383+-0.0503 | Rec=0.3317 | FPR=0.88%
+  botiot        | conformal | logit_adj_tau1  | n=10 | F1=0.3218+-0.0578 | Rec=0.4640 | FPR=1.60%
+  botiot        | conformal | none            | n=10 | F1=0.3232+-0.0624 | Rec=0.3068 | FPR=0.43%
+  ciciot        | R0        | focal_cb        | n=10 | F1=0.5605+-0.0072 | Rec=0.6077 | FPR=52.19%
+  ciciot        | R0        | focal_none      | n=10 | F1=0.5685+-0.0048 | Rec=0.5251 | FPR=56.00%
+  ciciot        | R0        | logit_adj_tau1  | n=10 | F1=0.5448+-0.0082 | Rec=0.6528 | FPR=29.15%
+  ciciot        | R0        | none            | n=10 | F1=0.5643+-0.0043 | Rec=0.5191 | FPR=55.24%
+  ciciot        | conformal | focal_cb        | n=10 | F1=0.5344+-0.0132 | Rec=0.5255 | FPR=0.97%
+  ciciot        | conformal | focal_none      | n=10 | F1=0.5287+-0.0103 | Rec=0.4811 | FPR=0.96%
+  ciciot        | conformal | logit_adj_tau1  | n=10 | F1=0.5464+-0.0091 | Rec=0.5584 | FPR=0.99%
+  ciciot        | conformal | none            | n=10 | F1=0.5362+-0.0072 | Rec=0.4862 | FPR=1.03%
+  edge          | R0        | focal_cb        | n=10 | F1=0.5089+-0.2576 | Rec=0.7086 | FPR=0.00%
+  edge          | R0        | focal_none      | n=10 | F1=0.6271+-0.2331 | Rec=0.6441 | FPR=0.00%
+  edge          | R0        | logit_adj_tau1  | n=10 | F1=0.4894+-0.2294 | Rec=0.7225 | FPR=0.00%
+  edge          | R0        | none            | n=10 | F1=0.6271+-0.2331 | Rec=0.6441 | FPR=0.00%
+  edge          | conformal | focal_cb        | n=10 | F1=0.5027+-0.2594 | Rec=0.7086 | FPR=0.72%
+  edge          | conformal | focal_none      | n=10 | F1=0.6139+-0.2365 | Rec=0.6441 | FPR=1.02%
+  edge          | conformal | logit_adj_tau1  | n=10 | F1=0.4807+-0.2215 | Rec=0.7225 | FPR=0.12%
+  edge          | conformal | none            | n=10 | F1=0.6271+-0.2331 | Rec=0.6441 | FPR=0.05%
+  unsw_official | R0        | focal_cb        | n=10 | F1=0.0902+-0.0092 | Rec=0.4398 | FPR=35.68%
+  unsw_official | R0        | focal_none      | n=10 | F1=0.1559+-0.0211 | Rec=0.1768 | FPR=25.68%
+  unsw_official | R0        | logit_adj_tau1  | n=10 | F1=0.0969+-0.0086 | Rec=0.6392 | FPR=41.63%
+  unsw_official | R0        | none            | n=10 | F1=0.1542+-0.0261 | Rec=0.1932 | FPR=24.56%
+  unsw_official | conformal | focal_cb        | n=10 | F1=0.1013+-0.0110 | Rec=0.4283 | FPR=3.53%
+  unsw_official | conformal | focal_none      | n=10 | F1=0.1579+-0.0213 | Rec=0.1752 | FPR=3.20%
+  unsw_official | conformal | logit_adj_tau1  | n=10 | F1=0.1151+-0.0126 | Rec=0.6263 | FPR=3.75%
+  unsw_official | conformal | none            | n=10 | F1=0.1679+-0.0278 | Rec=0.1854 | FPR=2.72%
+  unsw_random   | R0        | focal_cb        | n=10 | F1=0.2051+-0.0139 | Rec=0.4966 | FPR=13.16%
+  unsw_random   | R0        | focal_none      | n=10 | F1=0.2418+-0.0143 | Rec=0.1925 | FPR=5.98%
+  unsw_random   | R0        | logit_adj_tau1  | n=10 | F1=0.1794+-0.0112 | Rec=0.5951 | FPR=26.20%
+  unsw_random   | R0        | none            | n=10 | F1=0.2409+-0.0138 | Rec=0.1888 | FPR=5.99%
+  unsw_random   | conformal | focal_cb        | n=10 | F1=0.1908+-0.0172 | Rec=0.4281 | FPR=1.00%
+  unsw_random   | conformal | focal_none      | n=10 | F1=0.2340+-0.0132 | Rec=0.1871 | FPR=1.00%
+  unsw_random   | conformal | logit_adj_tau1  | n=10 | F1=0.1859+-0.0103 | Rec=0.5159 | FPR=1.01%
+  unsw_random   | conformal | none            | n=10 | F1=0.2266+-0.0150 | Rec=0.1701 | FPR=1.02%
+
+=== 6. R4/R12/R14: TABLE 5 COMPLETE (mean +- std [95% CI], n=10) ===
+  botiot        | A0 | 2tier_bin_l0        | F1=0.6178+-0.0760 [0.5634,0.6722] | FPR=1.88%+-3.94% | LostL0=0.68%+-0.43%
+  botiot        | A0 | 2tier_subw_l0       | F1=0.6820+-0.1123 [0.6016,0.7623] | FPR=2.76%+-4.95% | LostL0=0.51%+-0.27%
+  botiot        | A0 | 3tier_hard          | F1=0.6013+-0.0211 [0.5862,0.6164] | FPR=1.88%+-3.94% | LostL0=0.68%+-0.43%
+  botiot        | A0 | 3tier_soft_family   | F1=0.5968+-0.0273 [0.5773,0.6163] | FPR=1.88%+-3.94% | LostL0=0.68%+-0.43%
+  botiot        | A0 | flat                | F1=0.6604+-0.1007 [0.5884,0.7325] | FPR=3.03%+-4.96% | LostL0=2.42%+-2.61%
+  botiot        | A0 | hce_boost           | F1=0.6299+-0.0534 [0.5917,0.6681] | FPR=38.71%+-7.15% | LostL0=0.00%+-0.00%
+  botiot        | A0 | verkerken_ae_stage0 | F1=0.0140+-0.0297 [-0.0073,0.0353] | FPR=2.14%+-3.03% | LostL0=98.26%+-3.73%
+  botiot        | A1 | 2tier_bin_l0        | F1=0.5827+-0.0537 [0.5443,0.6211] | FPR=1.88%+-3.94% | LostL0=0.68%+-0.43%
+  botiot        | A1 | 2tier_subw_l0       | F1=0.6456+-0.1101 [0.5669,0.7243] | FPR=2.76%+-4.95% | LostL0=0.51%+-0.27%
+  botiot        | A1 | 3tier_soft_family   | F1=0.5994+-0.0272 [0.5799,0.6188] | FPR=1.88%+-3.94% | LostL0=0.68%+-0.43%
+  botiot        | A1 | flat                | F1=0.6293+-0.0912 [0.5641,0.6945] | FPR=3.03%+-4.96% | LostL0=2.42%+-2.61%
+  ciciot        | A0 | 2tier_bin_l0        | F1=0.5522+-0.0077 [0.5467,0.5577] | FPR=1.00%+-0.29% | LostL0=23.76%+-1.65%
+  ciciot        | A0 | 2tier_subw_l0       | F1=0.5642+-0.0049 [0.5607,0.5677] | FPR=1.00%+-0.21% | LostL0=23.81%+-1.28%
+  ciciot        | A0 | 3tier_hard          | F1=0.5460+-0.0067 [0.5412,0.5508] | FPR=1.00%+-0.29% | LostL0=23.76%+-1.65%
+  ciciot        | A0 | 3tier_soft_family   | F1=0.5466+-0.0070 [0.5416,0.5516] | FPR=1.00%+-0.29% | LostL0=23.76%+-1.65%
+  ciciot        | A0 | flat                | F1=0.6057+-0.0044 [0.6025,0.6089] | FPR=0.94%+-0.23% | LostL0=19.21%+-1.20%
+  ciciot        | A0 | hce_boost           | F1=0.6290+-0.0034 [0.6265,0.6314] | FPR=100.00%+-0.00% | LostL0=0.00%+-0.00%
+  ciciot        | A0 | verkerken_ae_stage0 | F1=0.1951+-0.0164 [0.1833,0.2068] | FPR=0.93%+-0.21% | LostL0=70.87%+-1.49%
+  ciciot        | A1 | 2tier_bin_l0        | F1=0.5205+-0.0055 [0.5165,0.5244] | FPR=1.00%+-0.29% | LostL0=23.76%+-1.65%
+  ciciot        | A1 | 2tier_subw_l0       | F1=0.5339+-0.0033 [0.5316,0.5363] | FPR=1.00%+-0.21% | LostL0=23.81%+-1.28%
+  ciciot        | A1 | 3tier_soft_family   | F1=0.5221+-0.0054 [0.5182,0.5260] | FPR=1.00%+-0.29% | LostL0=23.76%+-1.65%
+  ciciot        | A1 | flat                | F1=0.5719+-0.0030 [0.5698,0.5741] | FPR=0.94%+-0.23% | LostL0=19.21%+-1.20%
+  edge          | A0 | 2tier_bin_l0        | F1=0.7426+-0.2062 [0.5951,0.8901] | FPR=0.00%+-0.00% | LostL0=0.00%+-0.00%
+  edge          | A0 | 2tier_subw_l0       | F1=0.7426+-0.2062 [0.5951,0.8901] | FPR=0.00%+-0.00% | LostL0=0.00%+-0.00%
+  edge          | A0 | 3tier_hard          | F1=0.6826+-0.2367 [0.5133,0.8519] | FPR=0.00%+-0.00% | LostL0=0.00%+-0.00%
+  edge          | A0 | 3tier_soft_family   | F1=0.6826+-0.2367 [0.5133,0.8519] | FPR=0.00%+-0.00% | LostL0=0.00%+-0.00%
+  edge          | A0 | flat                | F1=0.4683+-0.3697 [0.2038,0.7328] | FPR=0.71%+-0.50% | LostL0=28.13%+-45.58%
+  edge          | A0 | hce_boost           | F1=0.7408+-0.2045 [0.5945,0.8871] | FPR=100.00%+-0.00% | LostL0=0.00%+-0.00%
+  edge          | A0 | verkerken_ae_stage0 | F1=0.7420+-0.2056 [0.5949,0.8891] | FPR=0.99%+-1.12% | LostL0=0.00%+-0.00%
+  edge          | A1 | 2tier_bin_l0        | F1=0.5975+-0.1803 [0.4685,0.7265] | FPR=0.00%+-0.00% | LostL0=0.00%+-0.00%
+  edge          | A1 | 2tier_subw_l0       | F1=0.5975+-0.1803 [0.4685,0.7265] | FPR=0.00%+-0.00% | LostL0=0.00%+-0.00%
+  edge          | A1 | 3tier_soft_family   | F1=0.5144+-0.2076 [0.3659,0.6629] | FPR=0.00%+-0.00% | LostL0=0.00%+-0.00%
+  edge          | A1 | flat                | F1=0.2750+-0.2480 [0.0976,0.4525] | FPR=0.71%+-0.50% | LostL0=28.13%+-45.58%
+  unsw_official | A0 | 2tier_bin_l0        | F1=0.2993+-0.0193 [0.2855,0.3131] | FPR=3.45%+-0.36% | LostL0=5.93%+-0.45%
+  unsw_official | A0 | 2tier_subw_l0       | F1=0.2844+-0.0180 [0.2716,0.2973] | FPR=3.70%+-0.47% | LostL0=4.66%+-0.66%
+  unsw_official | A0 | flat                | F1=0.2822+-0.0076 [0.2767,0.2876] | FPR=3.47%+-0.34% | LostL0=6.62%+-0.66%
+  unsw_official | A0 | hce_boost           | F1=0.2577+-0.0193 [0.2439,0.2714] | FPR=100.00%+-0.00% | LostL0=0.00%+-0.00%
+  unsw_official | A0 | verkerken_ae_stage0 | F1=0.0378+-0.0150 [0.0271,0.0485] | FPR=1.71%+-0.27% | LostL0=64.71%+-0.50%
+  unsw_official | A1 | 2tier_bin_l0        | F1=0.2327+-0.0471 [0.1990,0.2664] | FPR=3.45%+-0.36% | LostL0=5.93%+-0.45%
+  unsw_official | A1 | 2tier_subw_l0       | F1=0.2203+-0.0475 [0.1863,0.2543] | FPR=3.70%+-0.47% | LostL0=4.66%+-0.66%
+  unsw_official | A1 | flat                | F1=0.2110+-0.0217 [0.1954,0.2265] | FPR=3.47%+-0.34% | LostL0=6.62%+-0.66%
+  unsw_random   | A0 | 2tier_bin_l0        | F1=0.3856+-0.0203 [0.3710,0.4001] | FPR=0.98%+-0.10% | LostL0=12.73%+-1.34%
+  unsw_random   | A0 | 2tier_subw_l0       | F1=0.3850+-0.0174 [0.3725,0.3974] | FPR=1.00%+-0.08% | LostL0=11.23%+-1.35%
+  unsw_random   | A0 | flat                | F1=0.3803+-0.0156 [0.3692,0.3915] | FPR=0.98%+-0.10% | LostL0=12.72%+-1.40%
+  unsw_random   | A0 | hce_boost           | F1=0.3923+-0.0198 [0.3782,0.4064] | FPR=100.00%+-0.00% | LostL0=0.00%+-0.00%
+  unsw_random   | A0 | verkerken_ae_stage0 | F1=0.0768+-0.0251 [0.0588,0.0948] | FPR=0.98%+-0.24% | LostL0=71.18%+-1.86%
+  unsw_random   | A1 | 2tier_bin_l0        | F1=0.2734+-0.0315 [0.2508,0.2959] | FPR=0.98%+-0.10% | LostL0=12.73%+-1.34%
+  unsw_random   | A1 | 2tier_subw_l0       | F1=0.2773+-0.0303 [0.2557,0.2990] | FPR=1.00%+-0.08% | LostL0=11.23%+-1.35%
+  unsw_random   | A1 | flat                | F1=0.2710+-0.0233 [0.2544,0.2877] | FPR=0.98%+-0.10% | LostL0=12.72%+-1.40%
+
+=== 7. R7: EDGE BETA=0.9999 SUMMARY (conformal alpha=0.01 A0) ===
+  cb_b09999      | LightGBM     | 2tier | F1=0.6424+-0.1918 | FPR=0.00%
+  cb_b09999      | LightGBM     | 3tier | F1=0.7528+-0.1961 | FPR=0.00%
+  cb_b09999      | LightGBM     | flat  | F1=0.5892+-0.2113 | FPR=1.13%
+  cb_b09999      | MLP          | flat  | F1=0.4887+-0.2325 | FPR=0.25%
+  cb_b09999      | RandomForest | flat  | F1=0.8115+-0.1295 | FPR=0.23%
+  cb_b09999      | XGBoost      | flat  | F1=0.6079+-0.1781 | FPR=1.12%
+  cb_pow_b09999  | LightGBM     | 2tier | F1=0.5820+-0.2338 | FPR=0.00%
+  cb_pow_b09999  | LightGBM     | 3tier | F1=0.7365+-0.1934 | FPR=0.00%
+  cb_pow_b09999  | LightGBM     | flat  | F1=0.4671+-0.2192 | FPR=1.16%
+  cb_pow_b09999  | MLP          | flat  | F1=0.5014+-0.2329 | FPR=0.35%
+  cb_pow_b09999  | RandomForest | flat  | F1=0.6932+-0.2148 | FPR=0.42%
+  cb_pow_b09999  | XGBoost      | flat  | F1=0.5775+-0.2232 | FPR=0.97%
+
+=== 8. R9 & S5: CICIOT STAGE HPO & CIC_IAT 10 FOLDS ===
+  cic_iat cb (J=10): F1=0.7400+-0.0045, Rec=0.7024+-0.0065, Prec=0.7956+-0.0058, FPR=0.92%+-0.21%, AllF1=0.8314+-0.0026, MCC=0.9329+-0.0013
+  2tier_matched_l0_3740  | L0trees=3740 | L1trees=157 | F1=0.5921+-0.0048 | Rec=0.5435 | FPR=0.99% | LostL0=18.36%
+  2tier_stage_hpo        | L0trees= 274 | L1trees=157 | F1=0.5607+-0.0093 | Rec=0.5110 | FPR=0.89% | LostL0=22.29%
+  flat_frozen            | L0trees=3740 | L1trees=  0 | F1=0.6057+-0.0044 | Rec=0.5550 | FPR=0.94% | LostL0=19.21%
+
+=== 9. R17/R18: CHRONOLOGICAL DRIFT & MONDRIAN PER-PROTOCOL FPR ===
+  chronological_prefix  | m= 100 (n= 1) | FPR=0.05%+-0.00% | F1=0.2021 | Rec=0.1482
+  chronological_prefix  | m= 250 (n= 1) | FPR=0.47%+-0.00% | F1=0.3309 | Rec=0.4305
+  chronological_prefix  | m= 500 (n= 1) | FPR=1.13%+-0.00% | F1=0.3152 | Rec=0.4666
+  chronological_prefix  | m=1000 (n= 1) | FPR=2.52%+-0.00% | F1=0.2957 | Rec=0.4857
+  chronological_prefix  | m=2000 (n= 1) | FPR=6.03%+-0.00% | F1=0.2740 | Rec=0.4974
+  chronological_prefix  | m=5000 (n= 1) | FPR=14.43%+-0.00% | F1=0.2659 | Rec=0.5018
+  chronological_rolling | m= 100 (n= 5) | FPR=15.63%+-26.02% | F1=0.2228 | Rec=0.3026
+  chronological_rolling | m= 250 (n= 5) | FPR=12.70%+-26.61% | F1=0.3065 | Rec=0.4232
+  chronological_rolling | m= 500 (n= 5) | FPR=14.01%+-29.92% | F1=0.3095 | Rec=0.4304
+  chronological_rolling | m=1000 (n= 5) | FPR=12.69%+-26.35% | F1=0.3016 | Rec=0.4208
+  chronological_rolling | m=2000 (n= 5) | FPR=14.81%+-28.41% | F1=0.3010 | Rec=0.4607
+  chronological_rolling | m=5000 (n= 5) | FPR=17.08%+-28.91% | F1=0.2981 | Rec=0.4652
+  random_perm           | m= 100 (n=20) | FPR=0.93%+-1.05% | F1=0.2945 | Rec=0.3864
+  random_perm           | m= 250 (n=20) | FPR=0.73%+-0.70% | F1=0.3102 | Rec=0.4052
+  random_perm           | m= 500 (n=20) | FPR=0.94%+-0.38% | F1=0.3186 | Rec=0.4566
+  random_perm           | m=1000 (n=20) | FPR=1.09%+-0.29% | F1=0.3156 | Rec=0.4651
+  random_perm           | m=2000 (n=20) | FPR=0.98%+-0.24% | F1=0.3177 | Rec=0.4625
+  random_perm           | m=5000 (n=20) | FPR=1.00%+-0.16% | F1=0.3182 | Rec=0.4637
+  heartbeat_vs_stratified | protocol_stratified  | ovFPR=0.0084 | tcpFPR=0.0087 | nontcpFPR=0.0077 | F1=0.3205
+  heartbeat_vs_stratified | single_protocol_tcp  | ovFPR=0.0101 | tcpFPR=0.0107 | nontcpFPR=0.0085 | F1=0.3173
+  ood_filter_rejection    | 90pct_train_benign   | ovFPR=14.4865 | tcpFPR=nan | nontcpFPR=nan | F1=nan
+  ood_filter_rejection    | 95pct_train_benign   | ovFPR=6.0568 | tcpFPR=nan | nontcpFPR=nan | F1=nan
+  ood_filter_rejection    | 99pct_train_benign   | ovFPR=0.7351 | tcpFPR=nan | nontcpFPR=nan | F1=nan
+  MONDRIAN edge          | edge_protocol | ALL        (n_cal=28518, n_te=29342) | mondrian_conformal | FPR=1.65%
+  MONDRIAN edge          | edge_protocol | ALL        (n_cal=28518, n_te=29342) | pooled_conformal   | FPR=1.13%
+  MONDRIAN edge          | edge_protocol | ARP        (n_cal=0, n_te=247) | mondrian_conformal | FPR=100.00%
+  MONDRIAN edge          | edge_protocol | ARP        (n_cal=0, n_te=247) | pooled_conformal   | FPR=100.00%
+  MONDRIAN edge          | edge_protocol | MQTT       (n_cal=1424, n_te=1477) | mondrian_conformal | FPR=0.93%
+  MONDRIAN edge          | edge_protocol | MQTT       (n_cal=1424, n_te=1477) | pooled_conformal   | FPR=0.89%
+  MONDRIAN edge          | edge_protocol | Other      (n_cal=0, n_te=602) | mondrian_conformal | FPR=100.00%
+  MONDRIAN edge          | edge_protocol | Other      (n_cal=0, n_te=602) | pooled_conformal   | FPR=100.00%
+  MONDRIAN edge          | edge_protocol | TCP        (n_cal=26777, n_te=27643) | mondrian_conformal | FPR=0.94%
+  MONDRIAN edge          | edge_protocol | TCP        (n_cal=26777, n_te=27643) | pooled_conformal   | FPR=0.38%
+  MONDRIAN unsw_official | proto         | ALL        (n_cal=11200, n_te=37000) | mondrian_conformal | FPR=3.42%
+  MONDRIAN unsw_official | proto         | ALL        (n_cal=11200, n_te=37000) | pooled_conformal   | FPR=3.47%
+  MONDRIAN unsw_official | proto         | arp        (n_cal=572, n_te=987) | mondrian_conformal | FPR=1.08%
+  MONDRIAN unsw_official | proto         | arp        (n_cal=572, n_te=987) | pooled_conformal   | FPR=0.00%
+  MONDRIAN unsw_official | proto         | tcp        (n_cal=7824, n_te=27848) | mondrian_conformal | FPR=3.35%
+  MONDRIAN unsw_official | proto         | tcp        (n_cal=7824, n_te=27848) | pooled_conformal   | FPR=3.90%
+  MONDRIAN unsw_official | proto         | udp        (n_cal=2784, n_te=8097) | mondrian_conformal | FPR=3.83%
+  MONDRIAN unsw_official | proto         | udp        (n_cal=2784, n_te=8097) | pooled_conformal   | FPR=2.33%
+  MONDRIAN unsw_official | service       | -          (n_cal=7302, n_te=27375) | mondrian_conformal | FPR=2.95%
+  MONDRIAN unsw_official | service       | -          (n_cal=7302, n_te=27375) | pooled_conformal   | FPR=3.42%
+  MONDRIAN unsw_official | service       | ALL        (n_cal=11200, n_te=37000) | mondrian_conformal | FPR=2.66%
+  MONDRIAN unsw_official | service       | ALL        (n_cal=11200, n_te=37000) | pooled_conformal   | FPR=3.47%
+  MONDRIAN unsw_official | service       | dns        (n_cal=1499, n_te=3068) | mondrian_conformal | FPR=1.14%
+  MONDRIAN unsw_official | service       | dns        (n_cal=1499, n_te=3068) | pooled_conformal   | FPR=0.00%
+  MONDRIAN unsw_official | service       | ftp        (n_cal=244, n_te=758) | mondrian_conformal | FPR=0.30%
+  MONDRIAN unsw_official | service       | ftp        (n_cal=244, n_te=758) | pooled_conformal   | FPR=0.12%
+  MONDRIAN unsw_official | service       | ftp-data   (n_cal=510, n_te=949) | mondrian_conformal | FPR=1.77%
+  MONDRIAN unsw_official | service       | ftp-data   (n_cal=510, n_te=949) | pooled_conformal   | FPR=0.00%
+  MONDRIAN unsw_official | service       | http       (n_cal=1070, n_te=4013) | mondrian_conformal | FPR=2.89%
+  MONDRIAN unsw_official | service       | http       (n_cal=1070, n_te=4013) | pooled_conformal   | FPR=8.64%
+  MONDRIAN unsw_official | service       | smtp       (n_cal=316, n_te=635) | mondrian_conformal | FPR=0.61%
+  MONDRIAN unsw_official | service       | smtp       (n_cal=316, n_te=635) | pooled_conformal   | FPR=0.00%
+  MONDRIAN unsw_official | service       | ssh        (n_cal=258, n_te=200) | mondrian_conformal | FPR=1.60%
+  MONDRIAN unsw_official | service       | ssh        (n_cal=258, n_te=200) | pooled_conformal   | FPR=0.00%
+  MONDRIAN unsw_random   | proto         | ALL        (n_cal=16774, n_te=16730) | mondrian_conformal | FPR=1.24%
+  MONDRIAN unsw_random   | proto         | ALL        (n_cal=16774, n_te=16730) | pooled_conformal   | FPR=0.98%
+  MONDRIAN unsw_random   | proto         | arp        (n_cal=766, n_te=699) | mondrian_conformal | FPR=6.12%
+  MONDRIAN unsw_random   | proto         | arp        (n_cal=766, n_te=699) | pooled_conformal   | FPR=0.00%
+  MONDRIAN unsw_random   | proto         | tcp        (n_cal=12024, n_te=12042) | mondrian_conformal | FPR=0.98%
+  MONDRIAN unsw_random   | proto         | tcp        (n_cal=12024, n_te=12042) | pooled_conformal   | FPR=1.05%
+  MONDRIAN unsw_random   | proto         | udp        (n_cal=3953, n_te=3959) | mondrian_conformal | FPR=0.94%
+  MONDRIAN unsw_random   | proto         | udp        (n_cal=3953, n_te=3959) | pooled_conformal   | FPR=0.84%
+  MONDRIAN unsw_random   | service       | -          (n_cal=11512, n_te=11484) | mondrian_conformal | FPR=0.96%
+  MONDRIAN unsw_random   | service       | -          (n_cal=11512, n_te=11484) | pooled_conformal   | FPR=1.11%
+  MONDRIAN unsw_random   | service       | ALL        (n_cal=16774, n_te=16730) | mondrian_conformal | FPR=0.98%
+  MONDRIAN unsw_random   | service       | ALL        (n_cal=16774, n_te=16730) | pooled_conformal   | FPR=0.98%
+  MONDRIAN unsw_random   | service       | dns        (n_cal=1913, n_te=1903) | mondrian_conformal | FPR=0.97%
+  MONDRIAN unsw_random   | service       | dns        (n_cal=1913, n_te=1903) | pooled_conformal   | FPR=0.01%
+  MONDRIAN unsw_random   | service       | ftp        (n_cal=365, n_te=356) | mondrian_conformal | FPR=0.97%
+  MONDRIAN unsw_random   | service       | ftp        (n_cal=365, n_te=356) | pooled_conformal   | FPR=0.74%
+  MONDRIAN unsw_random   | service       | ftp-data   (n_cal=633, n_te=631) | mondrian_conformal | FPR=1.03%
+  MONDRIAN unsw_random   | service       | ftp-data   (n_cal=633, n_te=631) | pooled_conformal   | FPR=0.09%
+  MONDRIAN unsw_random   | service       | http       (n_cal=1683, n_te=1689) | mondrian_conformal | FPR=1.00%
+  MONDRIAN unsw_random   | service       | http       (n_cal=1683, n_te=1689) | pooled_conformal   | FPR=1.74%
+  MONDRIAN unsw_random   | service       | smtp       (n_cal=394, n_te=396) | mondrian_conformal | FPR=1.03%
+  MONDRIAN unsw_random   | service       | smtp       (n_cal=394, n_te=396) | pooled_conformal   | FPR=0.45%
+  MONDRIAN unsw_random   | service       | ssh        (n_cal=273, n_te=269) | mondrian_conformal | FPR=1.03%
+  MONDRIAN unsw_random   | service       | ssh        (n_cal=273, n_te=269) | pooled_conformal   | FPR=0.00%
+
+=== 10. S8: BOT-IOT COLLISIONS & EXTENDED UNSW-NOTTL ===
+  COLLISION: ('Reconnaissance-OS_Fingerprint', 'Reconnaissance-Service_Scan') -> 44710 rows
+  COLLISION: ('Benign', 'Reconnaissance-Service_Scan') -> 3744 rows
+  COLLISION: ('Reconnaissance-Service_Scan', 'Theft-Keylogging') -> 103 rows
+  COLLISION: ('DDoS-TCP', 'DoS-TCP') -> 13 rows
+  COLLISION: ('DoS-HTTP', 'Reconnaissance-Service_Scan') -> 4 rows
+  COLLISION: ('Reconnaissance-OS_Fingerprint', 'Reconnaissance-Service_Scan', 'Theft-Keylogging') -> 4 rows
+  BOTIOT_PURGED LightGBM     | 2tier | balanced | F1=0.6261+-0.0722 | FPR=2.99%
+  BOTIOT_PURGED LightGBM     | 2tier | cb       | F1=0.6955+-0.0981 | FPR=3.30%
+  BOTIOT_PURGED LightGBM     | 2tier | none     | F1=0.7070+-0.1034 | FPR=3.44%
+  BOTIOT_PURGED LightGBM     | flat  | balanced | F1=0.6341+-0.0858 | FPR=2.49%
+  BOTIOT_PURGED LightGBM     | flat  | cb       | F1=0.7283+-0.0852 | FPR=2.48%
+  BOTIOT_PURGED LightGBM     | flat  | none     | F1=0.7117+-0.1069 | FPR=5.73%
+  BOTIOT_PURGED RandomForest | flat  | cb       | F1=0.6403+-0.3486 | FPR=2.98%
+  BOTIOT_PURGED RandomForest | flat  | none     | F1=0.6317+-0.3458 | FPR=3.11%
+  BOTIOT_PURGED XGBoost      | flat  | cb       | F1=0.6604+-0.0978 | FPR=1.55%
+  BOTIOT_PURGED XGBoost      | flat  | none     | F1=0.6133+-0.1047 | FPR=2.99%
+  NOTTL unsw_official | LightGBM     | 2tier | cb    | F1=0.2744+-0.0114 | FPR=3.20%
+  NOTTL unsw_official | LightGBM     | 2tier | none  | F1=0.2145+-0.0239 | FPR=3.19%
+  NOTTL unsw_official | LightGBM     | flat  | cb    | F1=0.2615+-0.0080 | FPR=3.47%
+  NOTTL unsw_official | LightGBM     | flat  | none  | F1=0.2049+-0.0220 | FPR=3.50%
+  NOTTL unsw_official | RandomForest | flat  | cb    | F1=0.2281+-0.0056 | FPR=3.86%
+  NOTTL unsw_official | RandomForest | flat  | none  | F1=0.2063+-0.0281 | FPR=3.84%
+  NOTTL unsw_official | XGBoost      | flat  | cb    | F1=0.2918+-0.0084 | FPR=3.76%
+  NOTTL unsw_official | XGBoost      | flat  | none  | F1=0.2505+-0.0304 | FPR=4.21%
+  NOTTL unsw_random   | LightGBM     | 2tier | cb    | F1=0.3518+-0.0206 | FPR=0.99%
+  NOTTL unsw_random   | LightGBM     | 2tier | none  | F1=0.2762+-0.0176 | FPR=1.00%
+  NOTTL unsw_random   | LightGBM     | flat  | cb    | F1=0.3449+-0.0177 | FPR=0.98%
+  NOTTL unsw_random   | LightGBM     | flat  | none  | F1=0.2826+-0.0278 | FPR=0.98%
+  NOTTL unsw_random   | RandomForest | flat  | cb    | F1=0.3619+-0.0222 | FPR=1.01%
+  NOTTL unsw_random   | RandomForest | flat  | none  | F1=0.2304+-0.0281 | FPR=1.03%
+  NOTTL unsw_random   | XGBoost      | flat  | cb    | F1=0.3581+-0.0159 | FPR=1.02%
+  NOTTL unsw_random   | XGBoost      | flat  | none  | F1=0.3182+-0.0234 | FPR=1.01%
+
+=== 11. S10: ALPHA=0.001 RECALL & FPR + UNSW_RANDOM A0 PRECISION DETAILS ===
+  unsw_random   | alpha=0.001 | rare_macro_f1        = 0.3231 +- 0.0290 (n=10)
+  unsw_random   | alpha=0.001 | rare_macro_recall    = 0.2787 +- 0.0495 (n=10)
+  unsw_random   | alpha=0.001 | rare_macro_precision = 0.6049 +- 0.2332 (n=10)
+  unsw_random   | alpha=0.001 | benign_fpr           = 0.0008 +- 0.0003 (n=10)
+  unsw_official | alpha=0.001 | rare_macro_f1        = 0.2888 +- 0.0246 (n=10)
+  unsw_official | alpha=0.001 | rare_macro_recall    = 0.3035 +- 0.0513 (n=10)
+  unsw_official | alpha=0.001 | rare_macro_precision = 0.3140 +- 0.0125 (n=10)
+  unsw_official | alpha=0.001 | benign_fpr           = 0.0020 +- 0.0006 (n=10)
+  edge          | alpha=0.001 | rare_macro_f1        = 0.6404 +- 0.2993 (n=10)
+  edge          | alpha=0.001 | rare_macro_recall    = 0.6445 +- 0.3078 (n=10)
+  edge          | alpha=0.001 | rare_macro_precision = 0.7923 +- 0.3231 (n=10)
+  edge          | alpha=0.001 | benign_fpr           = 0.0007 +- 0.0007 (n=10)
+  ciciot        | alpha=0.001 | rare_macro_f1        = 0.5578 +- 0.0190 (n=10)
+  ciciot        | alpha=0.001 | rare_macro_recall    = 0.4912 +- 0.0200 (n=10)
+  ciciot        | alpha=0.001 | rare_macro_precision = 0.7849 +- 0.0293 (n=10)
+  ciciot        | alpha=0.001 | benign_fpr           = 0.0009 +- 0.0008 (n=10)
+  CICIOT_RULE_GRID | R0         | a=0.0 | A0 | F1=0.6316 | Rec=0.6270 | FPR=41.96%
+  CICIOT_RULE_GRID | conformal  | a=0.01 | A0 | F1=0.6057 | Rec=0.5550 | FPR=0.94%
+  CICIOT_RULE_GRID | conformal  | a=0.01 | A1 | F1=0.5719 | Rec=0.5782 | FPR=0.94%
+  CICIOT_RULE_GRID | conformal  | a=0.01 | A2 | F1=0.6057 | Rec=0.5550 | FPR=0.94%
+  CICIOT_RULE_GRID | pac        | a=0.01 | A0 | F1=0.6022 | Rec=0.5485 | FPR=0.75%
+  CICIOT_RULE_GRID | pac        | a=0.01 | A1 | F1=0.5706 | Rec=0.5695 | FPR=0.75%
+  CICIOT_RULE_GRID | pac        | a=0.01 | A2 | F1=0.6022 | Rec=0.5485 | FPR=0.75%
+  CICIOT_RULE_GRID | percentile | a=0.01 | A0 | F1=0.6063 | Rec=0.5560 | FPR=0.97%
+  CICIOT_RULE_GRID | percentile | a=0.01 | A1 | F1=0.5721 | Rec=0.5793 | FPR=0.97%
+  CICIOT_RULE_GRID | percentile | a=0.01 | A2 | F1=0.6063 | Rec=0.5560 | FPR=0.97%

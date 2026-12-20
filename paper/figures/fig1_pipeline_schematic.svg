@@ -1,0 +1,193 @@
+<svg viewBox="0 0 1260 620" width="1260" height="620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .title { font-family: 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .sub { font-family: 'Palatino Linotype', 'Book Antiqua', 'Georgia', serif; font-size: 12px; font-style: italic; fill: #475569; }
+      
+      .sec-title { font-family: 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif; font-size: 13.5px; font-weight: 700; fill: #0f172a; letter-spacing: 0.04em; text-transform: uppercase; }
+      .card-title { font-family: 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif; font-size: 14.5px; font-weight: 700; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+      .card-sub { font-family: 'Palatino Linotype', 'Book Antiqua', 'Georgia', serif; font-size: 11px; font-style: italic; fill: #475569; text-anchor: middle; dominant-baseline: central; }
+      
+      .box-title { font-family: 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif; font-size: 13.5px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .box-title-left { font-family: 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif; font-size: 13px; font-weight: 700; dominant-baseline: central; }
+      .box-math { font-family: 'Times New Roman', 'Palatino Linotype', serif; font-size: 12.5px; font-style: italic; text-anchor: middle; dominant-baseline: central; }
+      .box-math-left { font-family: 'Times New Roman', 'Palatino Linotype', serif; font-size: 12.5px; font-style: italic; fill: #0f172a; dominant-baseline: central; }
+      .box-desc { font-family: 'Palatino Linotype', 'Book Antiqua', 'Georgia', serif; font-size: 11px; text-anchor: middle; dominant-baseline: central; }
+      .box-desc-left { font-family: 'Palatino Linotype', 'Book Antiqua', 'Georgia', serif; font-size: 11px; fill: #475569; dominant-baseline: central; }
+      
+      .wire { fill: none; stroke: #475569; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-green { fill: none; stroke: #15803d; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-red { fill: none; stroke: #b91c1c; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-model { fill: none; stroke: #1d4ed8; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-calib { fill: none; stroke: #7e22ce; stroke-width: 1.6; stroke-dasharray: 5,4; stroke-linecap: round; stroke-linejoin: round; }
+      
+      .lbl-yes { font-family: 'Palatino Linotype', 'Book Antiqua', serif; font-size: 11.5px; font-weight: 700; fill: #15803d; text-anchor: middle; dominant-baseline: central; }
+      .lbl-no { font-family: 'Palatino Linotype', 'Book Antiqua', serif; font-size: 11.5px; font-weight: 700; fill: #991b1b; text-anchor: middle; dominant-baseline: central; }
+      .wire-pill { fill: #ffffff; stroke: #cbd5e1; stroke-width: 0.9; rx: 3px; }
+      .wire-lbl { font-family: 'Palatino Linotype', 'Book Antiqua', serif; font-size: 10px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      
+      .strip { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 0.9; rx: 4px; }
+    </style>
+    
+    <marker id="ar" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0 0.8, 5 3, 0 5.2" fill="#475569"/></marker>
+    <marker id="ar-green" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0 0.8, 5 3, 0 5.2" fill="#15803d"/></marker>
+    <marker id="ar-red" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0 0.8, 5 3, 0 5.2" fill="#b91c1c"/></marker>
+    <marker id="ar-model" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0 0.8, 5 3, 0 5.2" fill="#1d4ed8"/></marker>
+    <marker id="ar-calib" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0 0.8, 5 3, 0 5.2" fill="#7e22ce"/></marker>
+  </defs>
+
+  <rect width="1260" height="620" class="bg"/>
+
+  <!-- Top Title -->
+  <text class="title" x="40" y="30">Fig. 1. End-to-End Framework: Offline Protocol &amp; Online Calibrated Inference</text>
+  <text class="sub" x="40" y="48">Sequential line-rate packet inference (top) powered by four-way anti-leakage training and calibration (bottom).</text>
+
+  <!-- =================================================================== -->
+  <!-- TOP SECTION: THE FLOWCHART (REAL-TIME SEQUENTIAL INFERENCE)        -->
+  <!-- =================================================================== -->
+  <rect x="40" y="62" width="1180" height="175" fill="#fbfbfa" stroke="#1e293b" stroke-width="1.3" rx="6"/>
+  <text class="sec-title" x="60" y="84">Online Real-Time Inference Flowchart</text>
+
+  <!-- 1. New Ingress -->
+  <rect x="60" y="108" width="120" height="48" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text class="box-title" x="120" y="125" fill="#0f172a">New Ingress</text>
+  <text class="box-math" x="120" y="142" fill="#475569">Flow x ∈ ℝᵈ</text>
+
+  <path d="M 180,132 H 215" class="wire" marker-end="url(#ar)"/>
+
+  <!-- 2. Feature Extraction -->
+  <rect x="215" y="108" width="130" height="48" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text class="box-title" x="280" y="125" fill="#0f172a">Feature Extract</text>
+  <text class="box-desc" x="280" y="142" fill="#475569">Scale &amp; Deduplicate</text>
+
+  <path d="M 345,132 H 380" class="wire" marker-end="url(#ar)"/>
+
+  <!-- 3. Stage 1 Conformal Gate -->
+  <rect x="380" y="100" width="175" height="64" rx="4" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <text class="box-title" x="467.5" y="118" fill="#15803d">Stage 1: Conformal Gate</text>
+  <text class="box-math" x="467.5" y="136" fill="#0f172a">S(x) = 1 - P̂(Benign | x)</text>
+  <text class="box-desc" x="467.5" y="152" fill="#15803d">Bound: FPR ≤ α (0.01)</text>
+
+  <path d="M 555,132 H 585" class="wire" marker-end="url(#ar)"/>
+
+  <!-- 4. Decision Diamond 1: S(x) <= q_hat ? -->
+  <polygon points="635,107 685,132 635,157 585,132" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text class="box-math" x="635" y="127" fill="#15803d" font-size="13px">S(x) ≤ q̂?</text>
+  <text class="box-desc" x="635" y="142" fill="#15803d">(Normal)</text>
+
+  <!-- Branch YES (Downward) -> Declared Benign Exit -->
+  <path d="M 635,157 V 185" class="wire-green" marker-end="url(#ar-green)"/>
+  <text class="lbl-yes" x="650" y="171">yes</text>
+
+  <rect x="555" y="185" width="160" height="38" rx="4" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text class="box-title" x="635" y="198" fill="#15803d">Declared Benign</text>
+  <text class="box-desc" x="635" y="212" fill="#15803d">Line-Rate Pass (&lt; 400 µs)</text>
+
+  <!-- Branch NO (Rightward) -> Stage 2 -->
+  <path d="M 685,132 H 730" class="wire-red" marker-end="url(#ar-red)"/>
+  <text class="lbl-no" x="708" y="122">no</text>
+
+  <!-- 5. Stage 2 Attack Assignment -->
+  <rect x="730" y="100" width="175" height="64" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <text class="box-title" x="817.5" y="118" fill="#991b1b">Stage 2: Attack Assignment</text>
+  <text class="box-desc" x="817.5" y="136" fill="#991b1b">Flagged Intrusion Traffic</text>
+  <text class="box-math" x="817.5" y="152" fill="#991b1b">Rules: Argmax · τₖ · A₂</text>
+
+  <path d="M 905,132 H 935" class="wire-red" marker-end="url(#ar-red)"/>
+
+  <!-- 6. Decision Diamond 2: P_k > tau_k ? (Generous 116px width) -->
+  <polygon points="985,107 1043,132 985,157 927,132" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text class="box-math" x="985" y="127" fill="#991b1b" font-size="13px">P̂ₖ &gt; τₖ?</text>
+  <text class="box-desc" x="985" y="142" fill="#991b1b">(Confident)</text>
+
+  <!-- Branch 2 NO (Downward) -> Ambiguous -->
+  <path d="M 985,157 V 185" class="wire" marker-end="url(#ar)"/>
+  <text class="lbl-no" x="1000" y="171" fill="#92400e">no</text>
+
+  <rect x="910" y="185" width="150" height="38" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+  <text class="box-title" x="985" y="198" fill="#92400e">Ambiguous Flow</text>
+  <text class="box-desc" x="985" y="212" fill="#92400e">Tier-2 SOC Escalation</text>
+
+  <!-- Branch 2 YES (Rightward) -> Classified Attack -->
+  <path d="M 1043,132 H 1080" class="wire-red" marker-end="url(#ar-red)"/>
+  <text class="lbl-yes" x="1061" y="122">yes</text>
+
+  <rect x="1080" y="108" width="125" height="48" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text class="box-title" x="1142.5" y="125" fill="#991b1b">Attack Alert</text>
+  <text class="box-desc" x="1142.5" y="142" fill="#991b1b">Classified Attack Type</text>
+
+  <!-- =================================================================== -->
+  <!-- BOTTOM SECTION: SIMPLE 3-CARD OFFLINE FRAMEWORK                     -->
+  <!-- =================================================================== -->
+  <rect x="40" y="275" width="1180" height="325" fill="#fbfbfa" stroke="#1e293b" stroke-width="1.3" rx="6"/>
+  <text class="sec-title" x="60" y="297">Offline Training, Factorial Topologies &amp; Calibration</text>
+
+  <!-- Card 1: 4-Way Anti-Leakage Protocol -->
+  <rect x="60" y="312" width="345" height="270" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1" rx="5"/>
+  <text class="card-title" x="232.5" y="332">4-Way Anti-Leakage Split</text>
+  <text class="card-sub" x="232.5" y="348">Group-disjoint hash over network flows</text>
+
+  <rect x="75" y="365" width="315" height="44" class="strip"/>
+  <text class="box-title-left" x="90" y="380" fill="#92400e">10% Development Set</text>
+  <text class="box-desc-left" x="90" y="396">Quarantined Optuna HPO (Frozen offline)</text>
+
+  <rect x="75" y="417" width="315" height="44" class="strip"/>
+  <text class="box-title-left" x="90" y="432" fill="#1e40af">60% Training Partition</text>
+  <text class="box-desc-left" x="90" y="448">Model fitting under cost-sensitive weights W</text>
+
+  <rect x="75" y="469" width="315" height="44" class="strip"/>
+  <text class="box-title-left" x="90" y="484" fill="#6b21a8">20% Calibration Partition</text>
+  <text class="box-desc-left" x="90" y="500">Holdout estimation of q̂ and class thresholds τₖ</text>
+
+  <rect x="75" y="521" width="315" height="44" class="strip"/>
+  <text class="box-title-left" x="90" y="536" fill="#0f172a">20% Held-Out Test Set</text>
+  <text class="box-desc-left" x="90" y="552">Unseen flows: Audit FPR ≤ α and Macro-F1</text>
+
+  <!-- Card 2: Factorial Model Topologies -->
+  <rect x="425" y="312" width="430" height="270" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1" rx="5"/>
+  <text class="card-title" x="640" y="332">Factorial Model Topologies (60% Train)</text>
+  <text class="card-sub" x="640" y="348">Learners: LightGBM · XGBoost · CatBoost · RF · MLP</text>
+
+  <rect x="442" y="365" width="396" height="60" class="strip" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.4"/>
+  <text class="box-title-left" x="458" y="381" fill="#1e40af">Topology 1: Flat Multiclass (★ Hero Architecture)</text>
+  <text class="box-desc-left" x="458" y="398">Single unified model — Preserves joint inter-class geometry</text>
+  <text class="box-desc-left" x="458" y="413" fill="#1e40af">Preserves rare attack classes from early-stage filter errors</text>
+
+  <rect x="442" y="435" width="396" height="56" class="strip"/>
+  <text class="box-title-left" x="458" y="451" fill="#0f172a">Topology 2: Two-Tier Hard Cascade</text>
+  <text class="box-desc-left" x="458" y="468">Level 0: Binary (Traffic Filter) → Level 1: Subclasses</text>
+  <text class="box-desc-left" x="458" y="481" fill="#991b1b">Defect: Irreversible early routing loss on rare attacks</text>
+
+  <rect x="442" y="501" width="396" height="56" class="strip"/>
+  <text class="box-title-left" x="458" y="517" fill="#0f172a">Topology 3: Three-Tier Cascade</text>
+  <text class="box-desc-left" x="458" y="534">Level 0: Binary → Level 1: Family → Level 2: Fine-Grained</text>
+  <text class="box-desc-left" x="458" y="547" fill="#991b1b">Defect: Compounding multi-stage routing errors</text>
+
+  <!-- Card 3: Calibration & Guarantees -->
+  <rect x="875" y="312" width="325" height="270" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1" rx="5"/>
+  <text class="card-title" x="1037.5" y="332">Calibration &amp; Guarantees</text>
+  <text class="card-sub" x="1037.5" y="348">Post-hoc calibration with zero weight updates</text>
+
+  <rect x="892" y="365" width="291" height="92" class="strip"/>
+  <text class="box-title-left" x="908" y="382" fill="#15803d">Stage 1: Benign Conformal Gate</text>
+  <text class="box-math-left" x="908" y="401">k = ⌈(n_cal + 1)(1 - α)⌉  →  q̂₁₋ₐ</text>
+  <text class="box-desc-left" x="908" y="419">Guarantees false-alarm rate:</text>
+  <text class="box-math-left" x="908" y="437">P(S(X) &gt; q̂) ≤ α   (Nominal α = 0.01)</text>
+
+  <rect x="892" y="467" width="291" height="92" class="strip"/>
+  <text class="box-title-left" x="908" y="484" fill="#6b21a8">Stage 2: Post-Hoc Attack Tuning</text>
+  <text class="box-desc-left" x="908" y="503">• Threshold Tuning A₁: Class-specific τₖ for F1</text>
+  <text class="box-desc-left" x="908" y="521">• Logit Adjustment A₂: log P̂ₖ - τ log πₖ</text>
+  <text class="box-desc-left" x="908" y="539" fill="#6b21a8">Zero Retraining: Frozen operational model</text>
+
+  <!-- Upward Feeder Lines (Straight, clean vertical lines) -->
+  <path d="M 467,312 V 164" class="wire-model" marker-end="url(#ar-model)"/>
+  <rect x="405" y="244" width="125" height="20" class="wire-pill" stroke="#1d4ed8"/>
+  <text class="wire-lbl" x="467.5" y="254" fill="#1d4ed8">Trained Model P̂(Y|x)</text>
+
+  <path d="M 817,312 V 164" class="wire-calib" marker-end="url(#ar-calib)"/>
+  <rect x="742" y="244" width="150" height="20" class="wire-pill" stroke="#7e22ce"/>
+  <text class="wire-lbl" x="817" y="254" fill="#7e22ce">Calibrated Rules (q̂, τₖ, A₂)</text>
+
+</svg>

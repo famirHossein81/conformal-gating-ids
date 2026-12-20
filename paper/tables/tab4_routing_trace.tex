@@ -1,0 +1,109 @@
+{\tiny\setlength{\tabcolsep}{2.2pt}
+\begin{longtable}{lllrrrrr}
+\caption{\textbf{Routing-Error Propagation Trace Across Topologies for All Rare Attack Classes.} Pooled test-flow counts across 10 folds under Class-Balanced (\texttt{cb}) weighting at the primary conformal operating point ($\alpha=0.01$; $\alpha=0.02$ on Bot-IoT), comparing single-stage \texttt{flat} LightGBM (aggregated across \texttt{results/*/confusion/*\_\_lgbm\_\_flat\_\_cb\_\_main.npz} via \texttt{rev\_flat\_routing\_breakdown.csv}) against \texttt{2tier} and \texttt{3tier} cascades (pooled from \texttt{results/*/routing\_trace.csv}). Under \texttt{flat}, \textbf{Lost Gate/L0} counts true attacks evicted as benign by the conformal gate $S(\mathbf{x}) \le \hat{q}$, and \textbf{Wrong Leaf} counts misattributed attack subclasses. Under \texttt{2tier}, L1 is the leaf classifier (\textbf{Lost L1} $=0$); under \texttt{3tier}, L1 routes attack families and L2 is the leaf.}
+\label{tab:routing_trace}\\
+\toprule
+\textbf{Dataset} & \textbf{Topology} & \textbf{Rare Class} & \textbf{Total} & \textbf{Lost Gate/L0} & \textbf{Lost L1} & \textbf{Wrong Leaf} & \textbf{Correct} \\
+\midrule
+\endfirsthead
+\multicolumn{8}{c}{{\bfseries Table \thetable\ continued from previous page}} \\
+\toprule
+\textbf{Dataset} & \textbf{Topology} & \textbf{Rare Class} & \textbf{Total} & \textbf{Lost Gate/L0} & \textbf{Lost L1} & \textbf{Wrong Leaf} & \textbf{Correct} \\
+\midrule
+\endhead
+\midrule \multicolumn{8}{r}{{Continued on next page}} \\ \endfoot
+\bottomrule \endlastfoot
+botiot & flat & \textit{DDoS-HTTP} & 1792 & 20 & 0 & 99 & 1673 \\
+botiot & flat & \textit{DoS-HTTP} & 2760 & 69 & 0 & 68 & 2623 \\
+botiot & flat & \textit{Theft-Data\_Exfiltration} & 12 & 4 & 0 & 3 & 5 \\
+botiot & flat & \textit{Theft-Keylogging} & 144 & 21 & 0 & 21 & 102 \\
+botiot & 2tier & \textit{DDoS-HTTP} & 1792 & 3 & 0 & 116 & 1673 \\
+botiot & 2tier & \textit{DoS-HTTP} & 2760 & 12 & 0 & 101 & 2647 \\
+botiot & 2tier & \textit{Theft-Data\_Exfiltration} & 12 & 4 & 0 & 5 & 3 \\
+botiot & 2tier & \textit{Theft-Keylogging} & 144 & 13 & 0 & 22 & 109 \\
+botiot & 3tier & \textit{DDoS-HTTP} & 1792 & 3 & 86 & 0 & 1703 \\
+botiot & 3tier & \textit{DoS-HTTP} & 2760 & 12 & 55 & 0 & 2693 \\
+botiot & 3tier & \textit{Theft-Data\_Exfiltration} & 12 & 4 & 2 & 6 & 0 \\
+botiot & 3tier & \textit{Theft-Keylogging} & 144 & 13 & 25 & 0 & 106 \\
+\midrule
+ciciot & flat & \textit{Backdoor\_Malware} & 5770 & 2309 & 0 & 1802 & 1659 \\
+ciciot & flat & \textit{BrowserHijacking} & 10592 & 6169 & 0 & 1315 & 3108 \\
+ciciot & flat & \textit{CommandInjection} & 9722 & 3884 & 0 & 2838 & 3000 \\
+ciciot & flat & \textit{DDoS-ACK\_Fragmentation} & 10332 & 173 & 0 & 99 & 10060 \\
+ciciot & flat & \textit{DDoS-ICMP\_Fragmentation} & 16094 & 234 & 0 & 102 & 15758 \\
+ciciot & flat & \textit{DDoS-SlowLoris} & 42216 & 4849 & 0 & 813 & 36554 \\
+ciciot & flat & \textit{DDoS-UDP\_Fragmentation} & 10400 & 137 & 0 & 43 & 10220 \\
+ciciot & flat & \textit{DNS\_Spoofing} & 6294 & 3777 & 0 & 1242 & 1275 \\
+ciciot & flat & \textit{DictionaryBruteForce} & 23592 & 13112 & 0 & 3168 & 7312 \\
+ciciot & flat & \textit{MITM-ArpSpoofing} & 11208 & 4840 & 0 & 1042 & 5326 \\
+ciciot & flat & \textit{Mirai-greeth\_flood} & 36418 & 125 & 0 & 687 & 35606 \\
+ciciot & flat & \textit{Mirai-greip\_flood} & 27524 & 231 & 0 & 332 & 26961 \\
+ciciot & flat & \textit{Mirai-udpplain} & 32186 & 170 & 0 & 95 & 31921 \\
+ciciot & flat & \textit{Recon-HostDiscovery} & 4882 & 1380 & 0 & 1004 & 2498 \\
+ciciot & flat & \textit{Recon-PingSweep} & 4020 & 2394 & 0 & 720 & 906 \\
+ciciot & flat & \textit{SqlInjection} & 9476 & 3505 & 0 & 2923 & 3048 \\
+ciciot & flat & \textit{Uploading\_Attack} & 2272 & 1214 & 0 & 758 & 300 \\
+ciciot & flat & \textit{XSS} & 6884 & 3333 & 0 & 2358 & 1193 \\
+ciciot & 2tier & \textit{Backdoor\_Malware} & 5770 & 2791 & 0 & 1667 & 1312 \\
+ciciot & 2tier & \textit{BrowserHijacking} & 10592 & 8333 & 0 & 1185 & 1074 \\
+ciciot & 2tier & \textit{CommandInjection} & 9722 & 5616 & 0 & 2449 & 1657 \\
+ciciot & 2tier & \textit{DDoS-ACK\_Fragmentation} & 10332 & 80 & 0 & 176 & 10076 \\
+ciciot & 2tier & \textit{DDoS-ICMP\_Fragmentation} & 16094 & 97 & 0 & 252 & 15745 \\
+ciciot & 2tier & \textit{DDoS-SlowLoris} & 42216 & 7031 & 0 & 1048 & 34137 \\
+ciciot & 2tier & \textit{DDoS-UDP\_Fragmentation} & 10400 & 52 & 0 & 97 & 10251 \\
+ciciot & 2tier & \textit{DNS\_Spoofing} & 6294 & 4339 & 0 & 1081 & 874 \\
+ciciot & 2tier & \textit{DictionaryBruteForce} & 23592 & 15107 & 0 & 3246 & 5239 \\
+ciciot & 2tier & \textit{MITM-ArpSpoofing} & 11208 & 7197 & 0 & 907 & 3104 \\
+ciciot & 2tier & \textit{Mirai-greeth\_flood} & 36418 & 71 & 0 & 714 & 35633 \\
+ciciot & 2tier & \textit{Mirai-greip\_flood} & 27524 & 159 & 0 & 414 & 26951 \\
+ciciot & 2tier & \textit{Mirai-udpplain} & 32186 & 32 & 0 & 215 & 31939 \\
+ciciot & 2tier & \textit{Recon-HostDiscovery} & 4882 & 1518 & 0 & 985 & 2379 \\
+ciciot & 2tier & \textit{Recon-PingSweep} & 4020 & 2474 & 0 & 777 & 769 \\
+ciciot & 2tier & \textit{SqlInjection} & 9476 & 3686 & 0 & 2802 & 2988 \\
+ciciot & 2tier & \textit{Uploading\_Attack} & 2272 & 1434 & 0 & 611 & 227 \\
+ciciot & 2tier & \textit{XSS} & 6884 & 4075 & 0 & 2054 & 755 \\
+ciciot & 3tier & \textit{Backdoor\_Malware} & 5770 & 2791 & 795 & 837 & 1347 \\
+ciciot & 3tier & \textit{BrowserHijacking} & 10592 & 8333 & 924 & 464 & 871 \\
+ciciot & 3tier & \textit{CommandInjection} & 9722 & 5616 & 973 & 1503 & 1630 \\
+ciciot & 3tier & \textit{DDoS-ACK\_Fragmentation} & 10332 & 80 & 92 & 76 & 10084 \\
+ciciot & 3tier & \textit{DDoS-ICMP\_Fragmentation} & 16094 & 97 & 97 & 129 & 15771 \\
+ciciot & 3tier & \textit{DDoS-SlowLoris} & 42216 & 7031 & 1338 & 140 & 33707 \\
+ciciot & 3tier & \textit{DDoS-UDP\_Fragmentation} & 10400 & 52 & 54 & 48 & 10246 \\
+ciciot & 3tier & \textit{DNS\_Spoofing} & 6294 & 4339 & 911 & 195 & 849 \\
+ciciot & 3tier & \textit{DictionaryBruteForce} & 23592 & 15107 & 3964 & 0 & 4521 \\
+ciciot & 3tier & \textit{MITM-ArpSpoofing} & 11208 & 7197 & 609 & 258 & 3144 \\
+ciciot & 3tier & \textit{Mirai-greeth\_flood} & 36418 & 71 & 122 & 586 & 35639 \\
+ciciot & 3tier & \textit{Mirai-greip\_flood} & 27524 & 159 & 142 & 223 & 27000 \\
+ciciot & 3tier & \textit{Mirai-udpplain} & 32186 & 32 & 217 & 0 & 31937 \\
+ciciot & 3tier & \textit{Recon-HostDiscovery} & 4882 & 1518 & 299 & 691 & 2374 \\
+ciciot & 3tier & \textit{Recon-PingSweep} & 4020 & 2474 & 96 & 546 & 904 \\
+ciciot & 3tier & \textit{SqlInjection} & 9476 & 3686 & 3894 & 470 & 1426 \\
+ciciot & 3tier & \textit{Uploading\_Attack} & 2272 & 1434 & 261 & 306 & 271 \\
+ciciot & 3tier & \textit{XSS} & 6884 & 4075 & 731 & 1353 & 725 \\
+\midrule
+edge & flat & \textit{Fingerprinting} & 1750 & 112 & 0 & 630 & 1008 \\
+edge & flat & \textit{MITM} & 2354 & 71 & 0 & 1642 & 641 \\
+edge & 2tier & \textit{Fingerprinting} & 1750 & 0 & 0 & 679 & 1071 \\
+edge & 2tier & \textit{MITM} & 2354 & 0 & 0 & 1711 & 643 \\
+edge & 3tier & \textit{Fingerprinting} & 1750 & 0 & 449 & 240 & 1061 \\
+edge & 3tier & \textit{MITM} & 2354 & 0 & 1642 & 0 & 712 \\
+\midrule
+unsw\_official & flat & \textit{Analysis} & 6770 & 572 & 0 & 5355 & 843 \\
+unsw\_official & flat & \textit{Backdoor} & 5830 & 88 & 0 & 4225 & 1517 \\
+unsw\_official & flat & \textit{Shellcode} & 3780 & 394 & 0 & 91 & 3295 \\
+unsw\_official & flat & \textit{Worms} & 440 & 59 & 0 & 65 & 316 \\
+unsw\_official & 2tier & \textit{Analysis} & 6770 & 557 & 0 & 5482 & 731 \\
+unsw\_official & 2tier & \textit{Backdoor} & 5830 & 96 & 0 & 3928 & 1806 \\
+unsw\_official & 2tier & \textit{Shellcode} & 3780 & 327 & 0 & 95 & 3358 \\
+unsw\_official & 2tier & \textit{Worms} & 440 & 17 & 0 & 89 & 334 \\
+\midrule
+unsw\_random & flat & \textit{Analysis} & 4900 & 1002 & 0 & 3413 & 485 \\
+unsw\_random & flat & \textit{Backdoor} & 4212 & 102 & 0 & 3116 & 994 \\
+unsw\_random & flat & \textit{Shellcode} & 2708 & 404 & 0 & 134 & 2170 \\
+unsw\_random & flat & \textit{Worms} & 320 & 36 & 0 & 49 & 235 \\
+unsw\_random & 2tier & \textit{Analysis} & 4900 & 1011 & 0 & 3428 & 461 \\
+unsw\_random & 2tier & \textit{Backdoor} & 4212 & 78 & 0 & 3161 & 973 \\
+unsw\_random & 2tier & \textit{Shellcode} & 2708 & 439 & 0 & 115 & 2154 \\
+unsw\_random & 2tier & \textit{Worms} & 320 & 19 & 0 & 52 & 249 \\
+\end{longtable}
+}

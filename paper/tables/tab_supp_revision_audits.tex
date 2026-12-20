@@ -1,0 +1,63 @@
+\begin{table*}[t]
+\centering
+\caption{\textbf{Additional Revision Verification Experiments ($J=10$ Cross-Validation Runs).} Consolidated controls for (A) CICIoT2023 stage-specific HPO and L0 tree-count matching; (B) MLP Class-Balanced cross-entropy vs.\ Logit Adjustment ($\tau=1.0$) and Focal Loss ($\gamma=2.0$); (C) Edge-IIoTset non-saturating $\beta=0.9999$, leak-free UNSW-Official train-only HPO, Bot-IoT duplicate-collision purge, and extended \texttt{unsw\_nottl}; and (D) Mondrian subgroup conformal control and OOD benign screening under drift.}
+\label{tab:revision_audits}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{llrrrr}
+\toprule
+\textbf{Experiment / Protocol} & \textbf{Condition / Comparator} & \textbf{Rare Macro-F1} & \textbf{Rare Recall} & \textbf{Benign FPR (\%)} & \textbf{Notes / Outcome} \\
+\midrule
+Topology Capacity Control & CICIoT2023 Flat LightGBM-cb (3,740 trees) & 0.6057 $\pm$ 0.0044 & 0.5550 $\pm$ 0.0059 & 0.94 $\pm$ 0.23 & L0 loss: 19.21\% \\
+Topology Capacity Control & CICIoT2023 2-Tier Dedicated L0+L1 HPO & 0.5607 $\pm$ 0.0093 & 0.5110 $\pm$ 0.0092 & 0.89 $\pm$ 0.23 & L0 loss: 22.29\% \\
+Topology Capacity Control & CICIoT2023 2-Tier Matched L0 (3,740 trees) & 0.5921 $\pm$ 0.0048 & 0.5435 $\pm$ 0.0064 & 0.99 $\pm$ 0.32 & L0 loss: 18.36\% \\
+\midrule
+MLP Long-Tail Loss (ciciot) & \texttt{logit\_adj\_tau1} & 0.5464 $\pm$ 0.0091 & 0.5584 $\pm$ 0.0069 & 0.99 $\pm$ 0.24 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (ciciot) & \texttt{focal\_cb} & 0.5344 $\pm$ 0.0132 & 0.5255 $\pm$ 0.0119 & 0.97 $\pm$ 0.19 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (ciciot) & \texttt{focal\_none} & 0.5287 $\pm$ 0.0103 & 0.4811 $\pm$ 0.0100 & 0.96 $\pm$ 0.16 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (ciciot) & \texttt{none} & 0.5362 $\pm$ 0.0072 & 0.4862 $\pm$ 0.0075 & 1.03 $\pm$ 0.21 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (unsw\_random) & \texttt{logit\_adj\_tau1} & 0.1859 $\pm$ 0.0103 & 0.5159 $\pm$ 0.0220 & 1.01 $\pm$ 0.10 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (unsw\_random) & \texttt{focal\_cb} & 0.1908 $\pm$ 0.0172 & 0.4281 $\pm$ 0.0489 & 1.00 $\pm$ 0.12 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (unsw\_random) & \texttt{focal\_none} & 0.2340 $\pm$ 0.0132 & 0.1871 $\pm$ 0.0149 & 1.00 $\pm$ 0.06 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (unsw\_random) & \texttt{none} & 0.2266 $\pm$ 0.0150 & 0.1701 $\pm$ 0.0185 & 1.02 $\pm$ 0.08 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (unsw\_official) & \texttt{logit\_adj\_tau1} & 0.1151 $\pm$ 0.0126 & 0.6263 $\pm$ 0.0346 & 3.75 $\pm$ 0.49 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (unsw\_official) & \texttt{focal\_cb} & 0.1013 $\pm$ 0.0110 & 0.4283 $\pm$ 0.0518 & 3.53 $\pm$ 0.25 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (unsw\_official) & \texttt{focal\_none} & 0.1579 $\pm$ 0.0213 & 0.1752 $\pm$ 0.0232 & 3.20 $\pm$ 0.26 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (unsw\_official) & \texttt{none} & 0.1679 $\pm$ 0.0278 & 0.1854 $\pm$ 0.0195 & 2.72 $\pm$ 0.37 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (botiot) & \texttt{logit\_adj\_tau1} & 0.3218 $\pm$ 0.0578 & 0.4640 $\pm$ 0.2023 & 1.60 $\pm$ 1.73 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (botiot) & \texttt{focal\_cb} & 0.2917 $\pm$ 0.1469 & 0.3519 $\pm$ 0.2453 & 1.00 $\pm$ 1.11 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (botiot) & \texttt{focal\_none} & 0.3383 $\pm$ 0.0503 & 0.3317 $\pm$ 0.0497 & 0.88 $\pm$ 1.26 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (botiot) & \texttt{none} & 0.3232 $\pm$ 0.0624 & 0.3068 $\pm$ 0.0826 & 0.43 $\pm$ 0.75 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (edge) & \texttt{logit\_adj\_tau1} & 0.4807 $\pm$ 0.2215 & 0.7225 $\pm$ 0.2113 & 0.12 $\pm$ 0.20 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (edge) & \texttt{focal\_cb} & 0.5027 $\pm$ 0.2594 & 0.7086 $\pm$ 0.1782 & 0.72 $\pm$ 0.33 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (edge) & \texttt{focal\_none} & 0.6139 $\pm$ 0.2365 & 0.6441 $\pm$ 0.2135 & 1.02 $\pm$ 0.69 & Below GBDT-\texttt{cb} ($J=10$) \\
+MLP Long-Tail Loss (edge) & \texttt{none} & 0.6271 $\pm$ 0.2331 & 0.6441 $\pm$ 0.2135 & 0.05 $\pm$ 0.11 & Below GBDT-\texttt{cb} ($J=10$) \\
+\midrule
+Edge-IIoTset $\beta=0.9999$ & LightGBM-flat (\texttt{cb\_b09999}) & 0.5892 $\pm$ 0.2113 & 0.7739 $\pm$ 0.2194 & 1.13 $\pm$ 1.21 & Non-saturating $\beta$ check \\
+Edge-IIoTset $\beta=0.9999$ & LightGBM-flat (\texttt{cb\_pow\_b09999}) & 0.4671 $\pm$ 0.2192 & 0.8079 $\pm$ 0.2007 & 1.16 $\pm$ 1.17 & Non-saturating $\beta$ check \\
+Edge-IIoTset $\beta=0.9999$ & LightGBM-2tier (\texttt{cb\_b09999}) & 0.6424 $\pm$ 0.1918 & 0.7733 $\pm$ 0.2245 & 0.00 $\pm$ 0.00 & Non-saturating $\beta$ check \\
+Edge-IIoTset $\beta=0.9999$ & LightGBM-3tier (\texttt{cb\_b09999}) & 0.7528 $\pm$ 0.1961 & 0.7182 $\pm$ 0.2077 & 0.00 $\pm$ 0.00 & Non-saturating $\beta$ check \\
+UNSW-Official Train-HPO & LightGBM (\texttt{cb}) & 0.3082 $\pm$ 0.0068 & 0.5165 $\pm$ 0.0213 & 3.67 $\pm$ 0.43 & Zero test HPO overlap \\
+UNSW-Official Train-HPO & LightGBM (\texttt{none}) & 0.2379 $\pm$ 0.0328 & 0.2758 $\pm$ 0.0362 & 3.82 $\pm$ 0.26 & Zero test HPO overlap \\
+UNSW-Official Train-HPO & XGBoost (\texttt{cb}) & 0.3543 $\pm$ 0.0081 & 0.5611 $\pm$ 0.0120 & 4.67 $\pm$ 0.31 & Zero test HPO overlap \\
+UNSW-Official Train-HPO & RandomForest (\texttt{cb}) & 0.2085 $\pm$ 0.0094 & 0.4754 $\pm$ 0.0094 & 3.40 $\pm$ 0.31 & Zero test HPO overlap \\
+Bot-IoT Collision-Purged & Flat LightGBM (\texttt{cb}) & 0.7283 $\pm$ 0.0852 & 0.8237 $\pm$ 0.0871 & 2.48 $\pm$ 3.38 & Cross-class collisions dropped \\
+Bot-IoT Collision-Purged & Flat LightGBM (\texttt{none}) & 0.7117 $\pm$ 0.1069 & 0.6969 $\pm$ 0.1018 & 5.73 $\pm$ 5.96 & Cross-class collisions dropped \\
+UNSW-Random No-TTL & XGBoost-flat (\texttt{cb}) & 0.3581 $\pm$ 0.0159 & 0.4950 $\pm$ 0.0318 & 1.02 $\pm$ 0.10 & Weighting gain persists w/o TTL \\
+UNSW-Random No-TTL & XGBoost-flat (\texttt{none}) & 0.3182 $\pm$ 0.0234 & 0.2722 $\pm$ 0.0248 & 1.01 $\pm$ 0.11 & Weighting gain persists w/o TTL \\
+UNSW-Random No-TTL & RandomForest-flat (\texttt{cb}) & 0.3619 $\pm$ 0.0222 & 0.4302 $\pm$ 0.0324 & 1.01 $\pm$ 0.06 & Weighting gain persists w/o TTL \\
+UNSW-Random No-TTL & RandomForest-flat (\texttt{none}) & 0.2304 $\pm$ 0.0281 & 0.2005 $\pm$ 0.0212 & 1.03 $\pm$ 0.07 & Weighting gain persists w/o TTL \\
+UNSW-Random No-TTL & LightGBM-2tier (\texttt{cb}) & 0.3518 $\pm$ 0.0206 & 0.4587 $\pm$ 0.0301 & 0.99 $\pm$ 0.09 & Weighting gain persists w/o TTL \\
+\midrule
+Subgroup Conformal (unsw\_random) & \texttt{pooled\_conformal} (http) & 0.3803 $\pm$ 0.0156 & -- & 1.74 $\pm$ 0.48 & Subgroup FPR disparity vs. tcp=1.05\%, ssh=0.00\% \\
+Subgroup Conformal (unsw\_random) & \texttt{mondrian\_conformal} (http) & 0.3784 $\pm$ 0.0127 & -- & 1.00 $\pm$ 0.26 & Balanced across service (0.96\%--1.03\%) \\
+Subgroup Conformal (unsw\_official) & \texttt{pooled\_conformal} (http) & 0.2822 $\pm$ 0.0076 & -- & 8.64 $\pm$ 1.53 & Drifted HTTP false alarms inflate under pooled $\hat{q}$ \\
+Subgroup Conformal (unsw\_official) & \texttt{mondrian\_conformal} (http) & 0.2913 $\pm$ 0.0101 & -- & 2.89 $\pm$ 0.98 & Mondrian shrinks HTTP FPR by 66.5\% rel. \\
+Recalibration Protocol Audit (UNSW-Off.) & Single-Protocol Calibration (TCP only) & 0.3173 $\pm$ 0.0064 & 0.4631 $\pm$ 0.0078 & 1.01 $\pm$ 0.29 & TCP=1.07\%, non-TCP=0.85\% \\
+Recalibration Protocol Audit (UNSW-Off.) & Protocol-Stratified Benign Calibration & 0.3205 $\pm$ 0.0053 & 0.4556 $\pm$ 0.0146 & 0.84 $\pm$ 0.25 & TCP=0.87\%, non-TCP=0.77\% \\
+Recalibration OOD Audit (UNSW-Off.) & IsolationForest OOD Screen ($99$th pct) & -- & -- & 0.74\% & Clean drifted benign flows rejected \\
+Recalibration OOD Audit (UNSW-Off.) & IsolationForest OOD Screen ($95$th pct) & -- & -- & 6.06\% & Clean drifted benign flows rejected \\
+Recalibration OOD Audit (UNSW-Off.) & IsolationForest OOD Screen ($90$th pct) & -- & -- & 14.49\% & Clean drifted benign flows rejected \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

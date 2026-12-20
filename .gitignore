@@ -1,0 +1,22 @@
+# Large raw per-split/per-alpha logs (>100 MB GitHub limit; hosted on Kaggle/Zenodo)
+results/*/metrics_long.csv
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.log
+paper/*.toc
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.synctex.gz
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

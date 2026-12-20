@@ -1,0 +1,1092 @@
+[{"stream_name":"stderr","time":10.265332784,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.265390222,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.26539706,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.265402025,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.133825111,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.133864897,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.133871359,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.133875906,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.607535299,"data":"Top-level /kaggle/input: ['datasets', 'notebooks']\n"}
+,{"stream_name":"stdout","time":12.819117837,"data":"Found source in: /kaggle/input/datasets/amirhosseinthefathi/nids-src\n"}
+,{"stream_name":"stdout","time":16.190214251,"data":"Setup complete. CPU: x86_64 x86_64\n"}
+,{"stream_name":"stdout","time":30.486927864,"data":"[rev-edge-beta] Testing non-saturating beta=0.9999 on Edge-IIoTset across all learners/topologies...\n"}
+,{"stream_name":"stderr","time":54.279795737,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":54.279840278,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":54.279846953,"data":"\n"}
+,{"stream_name":"stderr","time":54.279852675,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":54.279865926,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":54.669346966,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":54.669388793,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":54.669395837,"data":"\n"}
+,{"stream_name":"stderr","time":54.669401682,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":54.669408259,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":827.447393632,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":827.447520909,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":827.447528279,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":827.447534728,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":827.447540276,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":827.447546149,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":827.447564768,"data":"\n"}
+,{"stream_name":"stderr","time":827.44756938,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":827.447574473,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":827.447578688,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":827.447583816,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":827.447588263,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":827.44759331,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.470255167,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.470352917,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.470362067,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.470367529,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.470372417,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.470377555,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.47038216,"data":"\n"}
+,{"stream_name":"stderr","time":833.47257662,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.472609258,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.472614837,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.472619725,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.472624347,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.472629433,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.779784928,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.779823358,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.779829524,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.779835096,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.779839691,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.779845054,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.779868306,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.779873608,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.779877756,"data":"\n"}
+,{"stream_name":"stderr","time":833.779881821,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.779886744,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.779891071,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.779896149,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.779900693,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.779905372,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":833.779909713,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":833.779914892,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":840.737644565,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":840.737688574,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":840.737694298,"data":"\n"}
+,{"stream_name":"stderr","time":840.737698772,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":840.737704007,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":841.13810995,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":841.138187515,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":841.138193734,"data":"\n"}
+,{"stream_name":"stderr","time":841.138198437,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":841.138204059,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1701.602215944,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1701.602310368,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1701.602320363,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1701.602326682,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1701.60233252,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1701.602373733,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1701.602378848,"data":"\n"}
+,{"stream_name":"stderr","time":1701.602383291,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1701.602388515,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1701.60239309,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1701.602398094,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1701.602402576,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1701.602407928,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.579500484,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.579548011,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.579553916,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.579559518,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.57956427,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.579569491,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.579573994,"data":"\n"}
+,{"stream_name":"stderr","time":1707.58250698,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.5825438,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.582549616,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.582554968,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.582559563,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.582564996,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.95232975,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.952369591,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.952375812,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.95237965,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.952383647,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.952408368,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.952413102,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.952417515,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.952421564,"data":"\n"}
+,{"stream_name":"stderr","time":1707.952425797,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.952430869,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.95243525,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.952440315,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.952444778,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.952449794,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1707.95245455,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1707.952459758,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1708.588972817,"data":"  [rev-edge-beta] Fold 0/9 done in 1676.5s\n"}
+,{"stream_name":"stderr","time":1730.364260056,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1730.364335803,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1730.364345215,"data":"\n"}
+,{"stream_name":"stderr","time":1730.36435003,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1730.364355494,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1730.797764153,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1730.797801971,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1730.797807934,"data":"\n"}
+,{"stream_name":"stderr","time":1730.797812091,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1730.797817526,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2331.263947034,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2331.263987917,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2331.263994916,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2331.26400221,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2331.264007576,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2331.264026003,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2331.264030291,"data":"\n"}
+,{"stream_name":"stderr","time":2331.264035186,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2331.264040246,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2331.26404457,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2331.264049364,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2331.264053622,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2331.264059177,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.372239669,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.372286143,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.372315969,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.372321581,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.372326338,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.372331676,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.372336142,"data":"\n"}
+,{"stream_name":"stderr","time":2337.372340563,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.372345673,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.37235008,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.37235517,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.372359665,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.372364858,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.752464419,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.752522085,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.752528445,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.752534016,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.752571661,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.752578278,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.752582788,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.752587591,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.752591735,"data":"\n"}
+,{"stream_name":"stderr","time":2337.752595954,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.752600767,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.752605315,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.75261048,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.75261497,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.752620166,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2337.752625273,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2337.752630487,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2344.848000347,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2344.848063673,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2344.848070328,"data":"\n"}
+,{"stream_name":"stderr","time":2344.850553298,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2344.85061401,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2345.299463249,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2345.29950358,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2345.299509006,"data":"\n"}
+,{"stream_name":"stderr","time":2345.302518659,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2345.302554977,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2923.678661648,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2923.678699102,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2923.678705949,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2923.678712143,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2923.678740312,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2923.678745619,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2923.678750072,"data":"\n"}
+,{"stream_name":"stderr","time":2923.678754568,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2923.67875988,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2923.67876448,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2923.678769667,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2923.678774372,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2923.678779645,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.506542024,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.506583949,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.506589834,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.506595677,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.506600666,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.506606184,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.506610815,"data":"\n"}
+,{"stream_name":"stderr","time":2929.509537282,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.50957767,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.509583414,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.509589152,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.509593577,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.509599052,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.755046579,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.755086651,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.755092973,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.75509849,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.755122894,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.755126904,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.755129885,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.755133139,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.755136087,"data":"\n"}
+,{"stream_name":"stderr","time":2929.755138995,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.755142351,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.755145211,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.7551484,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.755151315,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.75515445,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2929.755158524,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2929.755163634,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2930.493324601,"data":"  [rev-edge-beta] Fold 1/9 done in 1221.9s\n"}
+,{"stream_name":"stderr","time":2951.881556354,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2951.881614298,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2951.881620989,"data":"\n"}
+,{"stream_name":"stderr","time":2951.884532491,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2951.884640335,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2952.347354471,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2952.347415354,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2952.347422059,"data":"\n"}
+,{"stream_name":"stderr","time":2952.347565369,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2952.347573538,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3796.88374516,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3796.883793058,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3796.883800063,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3796.883821772,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3796.883826899,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3796.88383188,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3796.883836271,"data":"\n"}
+,{"stream_name":"stderr","time":3796.883840813,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3796.883845962,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3796.883850562,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3796.883855679,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3796.88386013,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3796.883865428,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3802.919132975,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3802.919176515,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3802.919182332,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3802.919187954,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3802.919192447,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3802.919197646,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3802.91920244,"data":"\n"}
+,{"stream_name":"stderr","time":3802.921513752,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3802.921575697,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3802.921580992,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3802.9215861,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3802.92159066,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3802.92159571,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3803.231724422,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3803.231764355,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3803.231770357,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3803.231794495,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3803.231799146,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3803.231804195,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3803.2318085,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3803.231813536,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3803.231817756,"data":"\n"}
+,{"stream_name":"stderr","time":3803.231822199,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3803.231827411,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3803.231831808,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3803.231836654,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3803.23184118,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3803.231846041,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3803.231850519,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3803.231855991,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3810.15148342,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3810.151554577,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3810.151561404,"data":"\n"}
+,{"stream_name":"stderr","time":3810.151565954,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3810.151571708,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3810.564852893,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3810.564906583,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3810.564913378,"data":"\n"}
+,{"stream_name":"stderr","time":3810.564918197,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":3810.564923655,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4655.882762202,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4655.882812208,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4655.882836956,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4655.882842569,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4655.882846897,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4655.882851844,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4655.882856175,"data":"\n"}
+,{"stream_name":"stderr","time":4655.882860979,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4655.882866023,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4655.882870434,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4655.882875398,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4655.882879788,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4655.88288486,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4661.728121672,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4661.728167073,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4661.728173049,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4661.728178566,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4661.728183178,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4661.728188213,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4661.728192664,"data":"\n"}
+,{"stream_name":"stderr","time":4661.72819708,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4661.728202116,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4661.728206429,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4661.728211615,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4661.72821591,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4661.728220865,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4662.096281795,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4662.096345343,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4662.096365427,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4662.09636949,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4662.096372507,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4662.09637584,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4662.09637872,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4662.096381937,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4662.096384854,"data":"\n"}
+,{"stream_name":"stderr","time":4662.096387653,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4662.09639092,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4662.09639373,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4662.096397004,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4662.09639982,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4662.096403079,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4662.09640593,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4662.09640925,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4662.807450708,"data":"  [rev-edge-beta] Fold 2/9 done in 1732.3s\n"}
+,{"stream_name":"stderr","time":4684.363389829,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4684.363434301,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4684.363439999,"data":"\n"}
+,{"stream_name":"stderr","time":4684.363444796,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4684.36345,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4684.770426734,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4684.770466521,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":4684.770472173,"data":"\n"}
+,{"stream_name":"stderr","time":4684.770476736,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":4684.770481917,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5376.048827871,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5376.048876637,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5376.048882784,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5376.048887885,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5376.048891894,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5376.048896654,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5376.048900937,"data":"\n"}
+,{"stream_name":"stderr","time":5376.049064276,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5376.049074839,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5376.049079139,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5376.04908372,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5376.049087714,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5376.049091842,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5381.903250349,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5381.903305447,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5381.903313566,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5381.903318989,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5381.903323399,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5381.903328375,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5381.90333256,"data":"\n"}
+,{"stream_name":"stderr","time":5381.903336637,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5381.903341524,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5381.903345479,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5381.903350187,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5381.90335464,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5381.903359379,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5382.194864069,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5382.194926948,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5382.194934128,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5382.194939358,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5382.194943601,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5382.194948309,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5382.194952583,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5382.194957759,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5382.194961947,"data":"\n"}
+,{"stream_name":"stderr","time":5382.194966336,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5382.194971496,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5382.194975909,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5382.194981139,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5382.194985499,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5382.19499073,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5382.194995144,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5382.195000127,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5389.068724766,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5389.068803241,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5389.068809345,"data":"\n"}
+,{"stream_name":"stderr","time":5389.070440691,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5389.070464598,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5389.474844719,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5389.474916222,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":5389.474922359,"data":"\n"}
+,{"stream_name":"stderr","time":5389.477474576,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":5389.477507662,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6089.543714688,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6089.543779026,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6089.543785088,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6089.543790228,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6089.543794669,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6089.543799444,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6089.543803733,"data":"\n"}
+,{"stream_name":"stderr","time":6089.543916185,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6089.543926384,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6089.543930323,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6089.543935209,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6089.543939081,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6089.543943599,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.429441649,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.429488659,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.429494605,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.429500229,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.429504999,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.429510528,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.429514971,"data":"\n"}
+,{"stream_name":"stderr","time":6095.429519199,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.429524214,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.429528754,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.429533961,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.429538407,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.42954364,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.777570161,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.777701868,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.777709564,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.7777148,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.777719025,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.777724105,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.777728557,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.777733678,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.77773786,"data":"\n"}
+,{"stream_name":"stderr","time":6095.777741932,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.777747282,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.777751526,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.777756747,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.777761121,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.777766922,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6095.777771445,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6095.777776682,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":6096.419343295,"data":"  [rev-edge-beta] Fold 3/9 done in 1433.6s\n"}
+,{"stream_name":"stderr","time":6117.639077417,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6117.639126784,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6117.639132767,"data":"\n"}
+,{"stream_name":"stderr","time":6117.6417454,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6117.643347564,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6118.049684332,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6118.049721107,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6118.049727118,"data":"\n"}
+,{"stream_name":"stderr","time":6118.052521007,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6118.052600202,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6845.015398212,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6845.015444044,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6845.015450703,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6845.015457187,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6845.015462912,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6845.015469054,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6845.015474329,"data":"\n"}
+,{"stream_name":"stderr","time":6845.017760509,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6845.017788807,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6845.017818912,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6845.017824635,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6845.017830096,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6845.017835827,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6850.918226478,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6850.918315491,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6850.91832483,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6850.91833154,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6850.918337432,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6850.918343911,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6850.91834981,"data":"\n"}
+,{"stream_name":"stderr","time":6850.920475135,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6850.920496348,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6850.92050212,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6850.920508156,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6850.920513782,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6850.92054334,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6851.164435575,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6851.164476666,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6851.164482237,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6851.164488092,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6851.164492623,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6851.16449789,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6851.164502299,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6851.164507925,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6851.16451242,"data":"\n"}
+,{"stream_name":"stderr","time":6851.164516776,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6851.164521926,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6851.164526362,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6851.164530935,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6851.164534702,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6851.164538909,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6851.164542774,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6851.164547023,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6858.102471477,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6858.102517053,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6858.102522546,"data":"\n"}
+,{"stream_name":"stderr","time":6858.104509826,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6858.104544841,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6858.501217609,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6858.501274703,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":6858.501281049,"data":"\n"}
+,{"stream_name":"stderr","time":6858.503484369,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":6858.503528601,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7605.026802499,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7605.026852451,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7605.026859887,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7605.026866126,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7605.026871951,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7605.02687803,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7605.026883571,"data":"\n"}
+,{"stream_name":"stderr","time":7605.026888997,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7605.026895346,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7605.02690081,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7605.026906783,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7605.02691195,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7605.026918124,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7610.967916572,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7610.967965261,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7610.967973032,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7610.967980207,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7610.967986253,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7610.967992652,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7610.967998219,"data":"\n"}
+,{"stream_name":"stderr","time":7610.970623623,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7610.970665919,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7610.970673262,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7610.970680223,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7610.970685985,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7610.970711693,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7611.234244529,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7611.234313724,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7611.234322353,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7611.234327109,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7611.234331167,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7611.234335897,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7611.234340026,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7611.234344567,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7611.234348604,"data":"\n"}
+,{"stream_name":"stderr","time":7611.234352677,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7611.234357147,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7611.234361143,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7611.234365956,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7611.234370424,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7611.23437556,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7611.234379724,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7611.234384152,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":7612.03292107,"data":"  [rev-edge-beta] Fold 4/9 done in 1515.6s\n"}
+,{"stream_name":"stderr","time":7633.674506261,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7633.674551391,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7633.674557383,"data":"\n"}
+,{"stream_name":"stderr","time":7633.674561831,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7633.674567226,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7634.100769791,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7634.100811594,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":7634.100834387,"data":"\n"}
+,{"stream_name":"stderr","time":7634.100839372,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":7634.100844718,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8440.913344294,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8440.913384681,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8440.913391864,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8440.913398252,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8440.913403983,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8440.913410325,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8440.913415697,"data":"\n"}
+,{"stream_name":"stderr","time":8440.913421022,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8440.913427241,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8440.913432772,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8440.913438944,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8440.913444507,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8440.913451382,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8446.824277837,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8446.824351563,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8446.824358939,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8446.824365751,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8446.824371357,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8446.824377435,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8446.824382562,"data":"\n"}
+,{"stream_name":"stderr","time":8446.824387591,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8446.824393544,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8446.824398596,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8446.824404518,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8446.824428298,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8446.824433651,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8447.182238504,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8447.182277236,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8447.182283557,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8447.182312455,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8447.182317674,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8447.182322919,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8447.182327817,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8447.182333098,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8447.182337522,"data":"\n"}
+,{"stream_name":"stderr","time":8447.182341857,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8447.182346882,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8447.18235127,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8447.182356114,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8447.182360781,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8447.182364154,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8447.182367118,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8447.182370504,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8454.223386511,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8454.223431348,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8454.223437584,"data":"\n"}
+,{"stream_name":"stderr","time":8454.223442267,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8454.223447888,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8454.641204758,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8454.641246206,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":8454.641271524,"data":"\n"}
+,{"stream_name":"stderr","time":8454.641276294,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":8454.641281552,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9301.099240079,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9301.099305331,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9301.099314649,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9301.099321198,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9301.099326921,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9301.099333106,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9301.099338359,"data":"\n"}
+,{"stream_name":"stderr","time":9301.102571589,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9301.102642089,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9301.102650555,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9301.102656641,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9301.102661926,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9301.102667876,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9306.969531731,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9306.96961309,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9306.969621638,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9306.969628416,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9306.969634286,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9306.969641609,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9306.969647263,"data":"\n"}
+,{"stream_name":"stderr","time":9306.969652878,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9306.969658996,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9306.969664576,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9306.969715485,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9306.969721207,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9306.96972686,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9307.216394534,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9307.216435743,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9307.216441903,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9307.216447458,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9307.216451939,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9307.21645713,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9307.216461436,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9307.21646604,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9307.216469238,"data":"\n"}
+,{"stream_name":"stderr","time":9307.216472118,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9307.216475352,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9307.216478191,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9307.216481417,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9307.216484404,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9307.216487615,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9307.21649094,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9307.216494211,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":9307.987464304,"data":"  [rev-edge-beta] Fold 5/9 done in 1696.0s\n"}
+,{"stream_name":"stderr","time":9329.365412661,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9329.365456825,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9329.365462715,"data":"\n"}
+,{"stream_name":"stderr","time":9329.365467287,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9329.36547274,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9329.779910099,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9329.780004595,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":9329.780010893,"data":"\n"}
+,{"stream_name":"stderr","time":9329.780015344,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":9329.780020496,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10158.021739366,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10158.021785971,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10158.021792732,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10158.021799202,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10158.021804686,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10158.021810991,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10158.021816484,"data":"\n"}
+,{"stream_name":"stderr","time":10158.021821909,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10158.021828186,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10158.021833532,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10158.021839634,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10158.021845106,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10158.021851304,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.081677798,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.081745512,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.081753756,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.081760557,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.081766398,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.081772836,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.08177843,"data":"\n"}
+,{"stream_name":"stderr","time":10164.08346437,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.083483423,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.083509759,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.083515096,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.08351967,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.083525063,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.330883615,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.330925246,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.330931041,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.330936498,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.330941322,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.33094655,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.330951079,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.330956318,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.330960795,"data":"\n"}
+,{"stream_name":"stderr","time":10164.330965218,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.330970347,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.330974935,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.330980096,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.330984474,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.330989644,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10164.330994134,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10164.330999365,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10171.180445044,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10171.180493576,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10171.180500173,"data":"\n"}
+,{"stream_name":"stderr","time":10171.182522416,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10171.182561395,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10171.590037032,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10171.590077318,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10171.59008288,"data":"\n"}
+,{"stream_name":"stderr","time":10171.590087717,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10171.590093088,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10958.844967064,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10958.845037511,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10958.845044582,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10958.845051166,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10958.845056664,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10958.845062529,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10958.845067958,"data":"\n"}
+,{"stream_name":"stderr","time":10958.845073399,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10958.845103082,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10958.845108874,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10958.845114919,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10958.845120563,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10958.845126765,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10964.844406492,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10964.844451831,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10964.844458923,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10964.844465282,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10964.844470658,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10964.844476873,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10964.844482388,"data":"\n"}
+,{"stream_name":"stderr","time":10964.844487915,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10964.844513401,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10964.844518286,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10964.844523192,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10964.844527173,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10964.844532136,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10965.200537731,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10965.200588158,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10965.200593816,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10965.200597496,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10965.2006004,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10965.200603699,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10965.200606538,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10965.200609718,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10965.200612604,"data":"\n"}
+,{"stream_name":"stderr","time":10965.20061551,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10965.200618968,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10965.200621848,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10965.200625008,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10965.200627871,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10965.200631065,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10965.200633908,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10965.200637121,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":10965.86140472,"data":"  [rev-edge-beta] Fold 6/9 done in 1657.9s\n"}
+,{"stream_name":"stderr","time":10987.124463736,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10987.124510931,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10987.124516692,"data":"\n"}
+,{"stream_name":"stderr","time":10987.126507367,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10987.129354981,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10987.517826077,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10987.5178656,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":10987.517871462,"data":"\n"}
+,{"stream_name":"stderr","time":10987.520511907,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":10987.520574824,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11839.805927593,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11839.80596626,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11839.805972926,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11839.805979609,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11839.805985171,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11839.805991063,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11839.80599694,"data":"\n"}
+,{"stream_name":"stderr","time":11839.806002511,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11839.806008644,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11839.806013895,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11839.806020045,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11839.806025544,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11839.806031615,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.669280901,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.669341428,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.669348263,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.669354868,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.669360524,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.669366889,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.669372274,"data":"\n"}
+,{"stream_name":"stderr","time":11845.671787687,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.671839069,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.671845476,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.671851224,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.671855998,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.671861275,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.928064529,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.928101816,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.928107635,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.928112696,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.928117375,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.928122706,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.928126765,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.928131688,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.928136236,"data":"\n"}
+,{"stream_name":"stderr","time":11845.928140849,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.928146228,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.928150674,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.928155915,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.928160784,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.928164248,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11845.928167148,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11845.92817054,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11852.980565928,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11852.980610202,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11852.98061622,"data":"\n"}
+,{"stream_name":"stderr","time":11852.983523758,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11852.983574142,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11853.386377005,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11853.386450194,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":11853.386456896,"data":"\n"}
+,{"stream_name":"stderr","time":11853.389469023,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":11853.38949826,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12708.634398018,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12708.634435671,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12708.634442681,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12708.634449125,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12708.634454743,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12708.634461281,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12708.634466818,"data":"\n"}
+,{"stream_name":"stderr","time":12708.635486198,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12708.635508457,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12708.635547928,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12708.635555005,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12708.635560378,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12708.635566815,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12714.633361439,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12714.633408765,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12714.633416101,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12714.633422989,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12714.63342887,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12714.633435333,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12714.633441105,"data":"\n"}
+,{"stream_name":"stderr","time":12714.635499867,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12714.635532113,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12714.635537988,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12714.635543421,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12714.635548415,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12714.635553732,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12715.003526582,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12715.003564221,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12715.003569791,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12715.003575518,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12715.003580146,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12715.003585101,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12715.003589464,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12715.00359446,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12715.003598776,"data":"\n"}
+,{"stream_name":"stderr","time":12715.003602875,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12715.003608151,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12715.003612597,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12715.003617768,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12715.003622132,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12715.003627173,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12715.003631547,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12715.003637059,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":12715.685339446,"data":"  [rev-edge-beta] Fold 7/9 done in 1749.8s\n"}
+,{"stream_name":"stderr","time":12736.987022039,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12736.987098414,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12736.987136154,"data":"\n"}
+,{"stream_name":"stderr","time":12736.988453952,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12736.988475557,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12737.390276111,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12737.390352825,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":12737.390358888,"data":"\n"}
+,{"stream_name":"stderr","time":12737.390363562,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":12737.390368882,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13595.529522041,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13595.529604396,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13595.529611379,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13595.529618343,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13595.529648471,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13595.529655317,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13595.529661059,"data":"\n"}
+,{"stream_name":"stderr","time":13595.530449707,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13595.530465947,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13595.530471845,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13595.530477899,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13595.530483062,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13595.530489087,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13601.984130655,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13601.984201087,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13601.984208398,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13601.98421466,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13601.984220206,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13601.984246149,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13601.984251137,"data":"\n"}
+,{"stream_name":"stderr","time":13601.989469656,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13601.989502866,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13601.989508097,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13601.989513417,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13601.989517544,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13601.9895226,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13602.374518992,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13602.374577718,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13602.37458443,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13602.374590535,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13602.374595135,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13602.374600516,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13602.374605009,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13602.374610033,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13602.374614652,"data":"\n"}
+,{"stream_name":"stderr","time":13602.374619152,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13602.374623865,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13602.374626842,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13602.374630108,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13602.374632952,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13602.37463618,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13602.374639058,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13602.374642343,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13609.438905244,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13609.439004394,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13609.43901131,"data":"\n"}
+,{"stream_name":"stderr","time":13609.441533567,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13609.441566672,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13609.860831514,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13609.860909877,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":13609.860916761,"data":"\n"}
+,{"stream_name":"stderr","time":13609.863493283,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":13609.863523719,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14466.743278947,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14466.743336251,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14466.743343305,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14466.743349803,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14466.743355226,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14466.74336142,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14466.743367126,"data":"\n"}
+,{"stream_name":"stderr","time":14466.746575586,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14466.746638516,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14466.746646199,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14466.746652106,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14466.746657385,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14466.74666311,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.72598829,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.726031892,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.726039025,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.726045197,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.726050582,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.726076362,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.726080847,"data":"\n"}
+,{"stream_name":"stderr","time":14472.728502092,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.728547484,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.728553228,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.72855873,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.72856336,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.728568592,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.99310703,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.993146092,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.993152879,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.993158037,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.99316249,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.993167587,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.993172273,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.993177414,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.993181394,"data":"\n"}
+,{"stream_name":"stderr","time":14472.993185359,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.993190113,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.993194403,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.993199037,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.993203706,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.993208676,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14472.993213131,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14472.993218268,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":14473.789579446,"data":"  [rev-edge-beta] Fold 8/9 done in 1758.1s\n"}
+,{"stream_name":"stderr","time":14495.076375619,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14495.076452146,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14495.076458904,"data":"\n"}
+,{"stream_name":"stderr","time":14495.077457871,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14495.07747578,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14495.483595545,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14495.483636024,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":14495.483641469,"data":"\n"}
+,{"stream_name":"stderr","time":14495.4864945,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":14495.486527179,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15299.110746616,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15299.110786507,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15299.110793362,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15299.110799885,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15299.11080552,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15299.110811778,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15299.110817249,"data":"\n"}
+,{"stream_name":"stderr","time":15299.110822691,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15299.110828462,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15299.110834142,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15299.110840015,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15299.110845712,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15299.110851905,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.070383722,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.070433843,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.070440878,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.070447361,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.07047402,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.070479152,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.070483526,"data":"\n"}
+,{"stream_name":"stderr","time":15305.070488082,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.070493204,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.070497743,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.070502652,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.0705071,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.070512369,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.333698618,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.333738982,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.333744953,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.333750397,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.333755441,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.333760682,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.333765206,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.333770205,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.333774614,"data":"\n"}
+,{"stream_name":"stderr","time":15305.333779271,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.333784408,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.333788745,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.333793792,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.333798112,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.333803143,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15305.333807559,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15305.333835332,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15312.260413132,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15312.260460141,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15312.260466805,"data":"\n"}
+,{"stream_name":"stderr","time":15312.261469735,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15312.261486623,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15312.67275168,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15312.672824809,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":15312.672831573,"data":"\n"}
+,{"stream_name":"stderr","time":15312.672836316,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":15312.67284187,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16157.22220197,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16157.222241662,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16157.222248347,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16157.222254792,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16157.222260887,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16157.22226698,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16157.222272356,"data":"\n"}
+,{"stream_name":"stderr","time":16157.225527077,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16157.225562384,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16157.225568714,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16157.225575322,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16157.225580426,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16157.225586375,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.239757361,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.239801256,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.239807865,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.239835306,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.239840655,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.239846136,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.239850953,"data":"\n"}
+,{"stream_name":"stderr","time":16163.242503019,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.242552287,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.242558048,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.242563381,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.242568079,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.242573108,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.596740142,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.596778924,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.596784633,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.596790026,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.596794724,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.596799812,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.596804135,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.596809195,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.596813481,"data":"\n"}
+,{"stream_name":"stderr","time":16163.59681806,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.596823312,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.59682768,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.596832937,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.596837457,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.596842369,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":16163.59684682,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":16163.596869866,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":16164.279798976,"data":"  [rev-edge-beta] Fold 9/9 done in 1690.5s\n"}
+,{"stream_name":"stdout","time":16164.280906032,"data":"[rev-edge-beta] COMPLETE!\n"}
+,{"stream_name":"stderr","time":16170.110044733,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":16170.110097339,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":16170.342278181,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":16170.342345916,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16171.362221928,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":16171.481504857,"data":"[NbConvertApp] Writing 69109 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":16175.063223411,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":16175.858344582,"data":"[NbConvertApp] Writing 388130 bytes to __results__.html\n"}
+]

@@ -1,0 +1,36 @@
+{
+  "lgbm": {
+    "num_leaves": 135,
+    "max_depth": -1,
+    "learning_rate": 0.03209515904778916,
+    "min_child_samples": 23,
+    "feature_fraction": 0.8586057719062766,
+    "bagging_fraction": 0.9608898949988133,
+    "lambda_l2": 0.015159681518192547,
+    "n_estimators": 70
+  },
+  "xgboost": {
+    "max_depth": 11,
+    "learning_rate": 0.02428727452083535,
+    "min_child_weight": 1.6638817574274554,
+    "subsample": 0.9879561810036287,
+    "colsample_bytree": 0.501198586418623,
+    "reg_lambda": 0.06771333176756524,
+    "n_estimators": 876
+  },
+  "random_forest": {
+    "n_estimators": 200,
+    "max_depth": 20,
+    "min_samples_leaf": 8,
+    "max_features": 0.5,
+    "max_samples": 0.5
+  },
+  "cb": {
+    "beta": 0.9999,
+    "s": 1.0
+  },
+  "mlp": {
+    "lr": 0.001,
+    "dropout": 0.1
+  }
+}

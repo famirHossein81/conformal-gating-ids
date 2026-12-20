@@ -1,0 +1,269 @@
+[{"stream_name":"stderr","time":8.134115599,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.134184978,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.134191816,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.134196024,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.777350203,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.777378402,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.777382212,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.777385216,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.952074711,"data":"Top-level /kaggle/input: ['datasets', 'notebooks']\n"}
+,{"stream_name":"stdout","time":10.074965622,"data":"Found source in: /kaggle/input/datasets/amirhosseinthefathi/nids-src\n"}
+,{"stream_name":"stdout","time":13.165675930999999,"data":"Setup complete. CPU: x86_64 x86_64\n"}
+,{"stream_name":"stdout","time":28.832725611,"data":"[rev-mlp-loss] Using device: cuda\n"}
+,{"stream_name":"stdout","time":28.833958153,"data":"\n"}
+,{"stream_name":"stdout","time":28.833975924,"data":"=== [MLP-Loss] Dataset: botiot ===\n"}
+,{"stream_name":"stderr","time":33.416099052,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":33.416141079,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":33.416146243,"data":"\n"}
+,{"stream_name":"stderr","time":33.416150414,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":33.416155135,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":129.979449021,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":129.979506574,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":129.979515164,"data":"\n"}
+,{"stream_name":"stderr","time":129.979520525,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":129.97952574,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":235.556293022,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":235.556346306,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":235.556378117,"data":"\n"}
+,{"stream_name":"stderr","time":235.556384112,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":235.556389862,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":340.734929856,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":340.734976076,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":340.734981491,"data":"\n"}
+,{"stream_name":"stderr","time":340.7349859,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":340.734990374,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":415.800828486,"data":"  [botiot] Fold 0/9 done\n"}
+,{"stream_name":"stderr","time":417.32841181,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":417.328453679,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":417.328457955,"data":"\n"}
+,{"stream_name":"stderr","time":417.32846238,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":417.328481713,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":523.042040078,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":523.042109853,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":523.042115248,"data":"\n"}
+,{"stream_name":"stderr","time":523.042118749,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":523.042122498,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":615.384578332,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":615.38461341,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":615.384619535,"data":"\n"}
+,{"stream_name":"stderr","time":615.384624455,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":615.384630956,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":716.009107013,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":716.009147533,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":716.009154486,"data":"\n"}
+,{"stream_name":"stderr","time":716.009160189,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":716.009165732,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":791.104933585,"data":"  [botiot] Fold 1/9 done\n"}
+,{"stream_name":"stderr","time":792.610530358,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":792.610567192,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":792.610591538,"data":"\n"}
+,{"stream_name":"stderr","time":792.610595726,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":792.610599636,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":897.453290187,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":897.453334684,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":897.453341473,"data":"\n"}
+,{"stream_name":"stderr","time":897.453346503,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":897.453352319,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1003.882939644,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1003.882981226,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1003.882988672,"data":"\n"}
+,{"stream_name":"stderr","time":1003.88299451,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1003.883000553,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1098.603696329,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1098.603737803,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1098.603744907,"data":"\n"}
+,{"stream_name":"stderr","time":1098.603750064,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1098.603756116,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1178.58366216,"data":"  [botiot] Fold 2/9 done\n"}
+,{"stream_name":"stderr","time":1180.107592402,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1180.107630959,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1180.107637744,"data":"\n"}
+,{"stream_name":"stderr","time":1180.107646672,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1180.107652115,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1272.194888787,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1272.194924834,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1272.194931423,"data":"\n"}
+,{"stream_name":"stderr","time":1272.194936073,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1272.194950622,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1382.816176429,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1382.816218839,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1382.816226338,"data":"\n"}
+,{"stream_name":"stderr","time":1382.816235631,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1382.816239697,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1493.601954877,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1493.601991951,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1493.601998276,"data":"\n"}
+,{"stream_name":"stderr","time":1493.602014652,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1493.602021067,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1577.53462668,"data":"  [botiot] Fold 3/9 done\n"}
+,{"stream_name":"stderr","time":1579.066706172,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1579.066746857,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1579.066753797,"data":"\n"}
+,{"stream_name":"stderr","time":1579.066759308,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1579.066765246,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1663.654706634,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1663.65474802,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1663.654755168,"data":"\n"}
+,{"stream_name":"stderr","time":1663.654760369,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1663.654766229,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1760.487024371,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1760.487061233,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1760.487068699,"data":"\n"}
+,{"stream_name":"stderr","time":1760.487077533,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1760.487096203,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1851.377368131,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1851.377432331,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1851.37743856,"data":"\n"}
+,{"stream_name":"stderr","time":1851.377442711,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1851.377446903,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1932.793138317,"data":"  [botiot] Fold 4/9 done\n"}
+,{"stream_name":"stderr","time":1934.348874763,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1934.348920509,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1934.348925627,"data":"\n"}
+,{"stream_name":"stderr","time":1934.348928975,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":1934.348932768,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2037.940820239,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2037.940874482,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2037.940880977,"data":"\n"}
+,{"stream_name":"stderr","time":2037.940886168,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2037.940891965,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2138.071161083,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2138.071198156,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2138.071202239,"data":"\n"}
+,{"stream_name":"stderr","time":2138.071205551,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2138.071232502,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2235.920383875,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2235.920425181,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2235.920432353,"data":"\n"}
+,{"stream_name":"stderr","time":2235.920438408,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2235.920445013,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2314.285041268,"data":"  [botiot] Fold 5/9 done\n"}
+,{"stream_name":"stderr","time":2315.81663266,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2315.816671832,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2315.816675909,"data":"\n"}
+,{"stream_name":"stderr","time":2315.816679036,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2315.816712261,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2420.476558969,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2420.476596062,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2420.476600407,"data":"\n"}
+,{"stream_name":"stderr","time":2420.476603533,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2420.476607121,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2527.207627434,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2527.207669969,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2527.207676847,"data":"\n"}
+,{"stream_name":"stderr","time":2527.207682013,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2527.207687787,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2633.28385306,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2633.283894432,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2633.283899556,"data":"\n"}
+,{"stream_name":"stderr","time":2633.28391755,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2633.283923619,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2709.34403027,"data":"  [botiot] Fold 6/9 done\n"}
+,{"stream_name":"stderr","time":2710.834665675,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2710.834735536,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2710.834756713,"data":"\n"}
+,{"stream_name":"stderr","time":2710.834762785,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2710.834769008,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2822.729990768,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2822.730031582,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2822.730040223,"data":"\n"}
+,{"stream_name":"stderr","time":2822.730045841,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2822.730052058,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2933.536409641,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2933.536460815,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2933.536479434,"data":"\n"}
+,{"stream_name":"stderr","time":2933.536483755,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":2933.536488431,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3031.216138474,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3031.21618087,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3031.216188147,"data":"\n"}
+,{"stream_name":"stderr","time":3031.216202705,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3031.216208804,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":3118.720700933,"data":"  [botiot] Fold 7/9 done\n"}
+,{"stream_name":"stderr","time":3120.301014012,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3120.30105059,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3120.301060396,"data":"\n"}
+,{"stream_name":"stderr","time":3120.301069544,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3120.301073257,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3198.350371877,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3198.350408835,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3198.350425205,"data":"\n"}
+,{"stream_name":"stderr","time":3198.350430396,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3198.350435597,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3276.300665383,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3276.300723359,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3276.300730613,"data":"\n"}
+,{"stream_name":"stderr","time":3276.300735552,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3276.300741586,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3353.937475271,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3353.937541138,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3353.937558079,"data":"\n"}
+,{"stream_name":"stderr","time":3353.937562278,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3353.937566684,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":3429.099740494,"data":"  [botiot] Fold 8/9 done\n"}
+,{"stream_name":"stderr","time":3430.613147286,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 5 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3430.61318591,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3430.61318992,"data":"\n"}
+,{"stream_name":"stderr","time":3430.613193135,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 5 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3430.613196538,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3506.151077394,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 5 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3506.151116156,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3506.151122753,"data":"\n"}
+,{"stream_name":"stderr","time":3506.151127893,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 5 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3506.151133727,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3580.917298675,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 5 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3580.9173373,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3580.91734487,"data":"\n"}
+,{"stream_name":"stderr","time":3580.917350549,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 5 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3580.917356645,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3655.851251768,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 5 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3655.851315777,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":3655.851322337,"data":"\n"}
+,{"stream_name":"stderr","time":3655.851327315,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 5 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":3655.85133307,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":3725.08056976,"data":"  [botiot] Fold 9/9 done\n"}
+,{"stream_name":"stdout","time":3725.08192295,"data":"\n"}
+,{"stream_name":"stdout","time":3725.081946094,"data":"=== [MLP-Loss] Dataset: unsw_random ===\n"}
+,{"stream_name":"stdout","time":4176.845177958,"data":"  [unsw_random] Fold 0/9 done\n"}
+,{"stream_name":"stdout","time":4602.176036078,"data":"  [unsw_random] Fold 1/9 done\n"}
+,{"stream_name":"stdout","time":5072.076558708,"data":"  [unsw_random] Fold 2/9 done\n"}
+,{"stream_name":"stdout","time":5522.448183577,"data":"  [unsw_random] Fold 3/9 done\n"}
+,{"stream_name":"stdout","time":5952.998012805,"data":"  [unsw_random] Fold 4/9 done\n"}
+,{"stream_name":"stdout","time":6367.328900318,"data":"  [unsw_random] Fold 5/9 done\n"}
+,{"stream_name":"stdout","time":6821.263643897,"data":"  [unsw_random] Fold 6/9 done\n"}
+,{"stream_name":"stdout","time":7227.762871768,"data":"  [unsw_random] Fold 7/9 done\n"}
+,{"stream_name":"stdout","time":7648.205539504,"data":"  [unsw_random] Fold 8/9 done\n"}
+,{"stream_name":"stdout","time":8060.877376336,"data":"  [unsw_random] Fold 9/9 done\n"}
+,{"stream_name":"stdout","time":8060.878757487,"data":"\n"}
+,{"stream_name":"stdout","time":8060.878778196,"data":"=== [MLP-Loss] Dataset: unsw_official ===\n"}
+,{"stream_name":"stdout","time":8483.358557641,"data":"  [unsw_official] Fold 0/9 done\n"}
+,{"stream_name":"stdout","time":8923.401165899,"data":"  [unsw_official] Fold 1/9 done\n"}
+,{"stream_name":"stdout","time":9327.336036726,"data":"  [unsw_official] Fold 2/9 done\n"}
+,{"stream_name":"stdout","time":9755.366109434,"data":"  [unsw_official] Fold 3/9 done\n"}
+,{"stream_name":"stdout","time":10176.017909684,"data":"  [unsw_official] Fold 4/9 done\n"}
+,{"stream_name":"stdout","time":10569.901548559,"data":"  [unsw_official] Fold 5/9 done\n"}
+,{"stream_name":"stdout","time":10983.669691899,"data":"  [unsw_official] Fold 6/9 done\n"}
+,{"stream_name":"stdout","time":11373.275253296,"data":"  [unsw_official] Fold 7/9 done\n"}
+,{"stream_name":"stdout","time":11789.984848964,"data":"  [unsw_official] Fold 8/9 done\n"}
+,{"stream_name":"stdout","time":12217.30555658,"data":"  [unsw_official] Fold 9/9 done\n"}
+,{"stream_name":"stdout","time":12217.306938488,"data":"\n"}
+,{"stream_name":"stdout","time":12217.306971624,"data":"=== [MLP-Loss] Dataset: edge ===\n"}
+,{"stream_name":"stdout","time":13548.353588814,"data":"  [edge] Fold 0/9 done\n"}
+,{"stream_name":"stdout","time":14555.642242837,"data":"  [edge] Fold 1/9 done\n"}
+,{"stream_name":"stdout","time":15849.585795237,"data":"  [edge] Fold 2/9 done\n"}
+,{"stream_name":"stdout","time":16944.885799855,"data":"  [edge] Fold 3/9 done\n"}
+,{"stream_name":"stdout","time":18048.394206388,"data":"  [edge] Fold 4/9 done\n"}
+,{"stream_name":"stdout","time":19305.726018635,"data":"  [edge] Fold 5/9 done\n"}
+,{"stream_name":"stdout","time":20551.028003918,"data":"  [edge] Fold 6/9 done\n"}
+,{"stream_name":"stdout","time":21765.876358746,"data":"  [edge] Fold 7/9 done\n"}
+,{"stream_name":"stdout","time":23074.700593318,"data":"  [edge] Fold 8/9 done\n"}
+,{"stream_name":"stdout","time":24265.93057658,"data":"  [edge] Fold 9/9 done\n"}
+,{"stream_name":"stdout","time":24265.931863215,"data":"\n"}
+,{"stream_name":"stdout","time":24265.931925911,"data":"=== [MLP-Loss] Dataset: ciciot ===\n"}
+,{"stream_name":"stdout","time":27280.876506167,"data":"  [ciciot] Fold 0/9 done\n"}
+,{"stream_name":"stdout","time":30228.333434748,"data":"  [ciciot] Fold 1/9 done\n"}
+,{"stream_name":"stdout","time":33154.098372467,"data":"  [ciciot] Fold 2/9 done\n"}
+,{"stream_name":"stdout","time":36163.498412333,"data":"  [ciciot] Fold 3/9 done\n"}
+,{"stream_name":"stdout","time":39153.219557675,"data":"  [ciciot] Fold 4/9 done\n"}
+,{"stream_name":"stdout","time":42105.510424566,"data":"  [ciciot] Fold 5/9 done\n"}
+]

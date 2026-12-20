@@ -1,0 +1,56 @@
+{
+  "unsw_official_domain_auc": 0.9162367060810812,
+  "unsw_random_control_domain_auc": 0.5371435665152184,
+  "top10_ks_features": [
+    {
+      "feature": "sttl",
+      "ks_statistic": 0.276272177696228,
+      "p_value": 0.0
+    },
+    {
+      "feature": "ct_state_ttl",
+      "ks_statistic": 0.25594934821128845,
+      "p_value": 0.0
+    },
+    {
+      "feature": "ackdat",
+      "ks_statistic": 0.23834264278411865,
+      "p_value": 0.0
+    },
+    {
+      "feature": "dload",
+      "ks_statistic": 0.23482000827789307,
+      "p_value": 0.0
+    },
+    {
+      "feature": "dttl",
+      "ks_statistic": 0.20550435781478882,
+      "p_value": 0.0
+    },
+    {
+      "feature": "tcprtt",
+      "ks_statistic": 0.20231080055236816,
+      "p_value": 0.0
+    },
+    {
+      "feature": "dmean",
+      "ks_statistic": 0.20179346203804016,
+      "p_value": 0.0
+    },
+    {
+      "feature": "synack",
+      "ks_statistic": 0.20138901472091675,
+      "p_value": 0.0
+    },
+    {
+      "feature": "dbytes",
+      "ks_statistic": 0.1774647831916809,
+      "p_value": 0.0
+    },
+    {
+      "feature": "sjit",
+      "ks_statistic": 0.1589595079421997,
+      "p_value": 0.0
+    }
+  ]
+}
