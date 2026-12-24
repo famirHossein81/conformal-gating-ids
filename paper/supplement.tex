@@ -11,12 +11,14 @@
 \begin{document}
 \maketitle
 
-\section*{Supplementary Note S1: Pre-Registered Plan Deviations, Suppressed Metrics, and Raw-Rare Flips}
+\section*{Supplementary Note S1: Analysis-Plan Deviations, Reconciliation Notes, and Raw-Rare Flips}
 \begin{enumerate}
     \item \textbf{Bot-IoT Primary Operating Point ($\alpha = 0.02$ vs.\ planned $\alpha = 0.01$):} Only $2/10$ Bot-IoT folds meet $n_{\mathrm{cal,0}} \ge 99$ at $\alpha = 0.01$; $\alpha = 0.02$ ($n_{\mathrm{cal,0}} \ge 49$) yields $10/10$ feasible folds (with $8/10$ reducing to the sample-maximum $k = n_{\mathrm{cal,0}}$).
     \item \textbf{CICIoT2023 \texttt{cb\_pow} Omission:} Optuna selected $s^* = 1.0$, making \texttt{cb\_pow} identical to \texttt{cb}.
     \item \textbf{Holm Multiplicity Scope:} Per-hypothesis families ($m=1$--$5$) in Table~3 are paired with global 52-test Holm ($p_{\mathrm{Holm,52}}$) and Dietterich $5\times2$ ($p_{5\times2}$) columns.
-    \item \textbf{Raw-Rare vs.\ Sampled-Rare Membership Flips:} Under raw attack counts ($<2\%$), eight classes shift status relative to post-sampling sets: Bot-IoT \textit{Reconnaissance-OS\_Fingerprint} ($0.49\%$ raw $\to 7.6\%$ sampled) and \textit{Reconnaissance-Service\_Scan} ($1.995\% \to 30.9\%$); CICIoT2023 \textit{Recon-OSScan} ($0.22\%$), \textit{Recon-PortScan} ($0.18\%$), \textit{DoS-HTTP\_Flood} ($0.16\%$), \textit{VulnerabilityScan} ($0.08\%$), \textit{DDoS-HTTP\_Flood} ($0.06\%$), and \textit{Mirai-greeth\_flood} ($2.18\%$ raw $\to 1.56\%$ sampled); and Edge-IIoTset \textit{Ransomware} ($1.81\% \to 2.81\%$). Raw-rare macro-F1 results appear in Table~S7.
+    \item \textbf{Raw-Rare vs.\ Sampled-Rare Membership Flips:} Under raw attack counts ($<2\%$), nine classes shift status relative to post-sampling sets: Bot-IoT \textit{Reconnaissance-OS\_Fingerprint} ($0.49\%$ raw $\to 7.6\%$ sampled) and \textit{Reconnaissance-Service\_Scan} ($1.995\% \to 30.9\%$); CICIoT2023 \textit{Recon-OSScan} ($0.22\%$), \textit{Recon-PortScan} ($0.18\%$), \textit{DoS-HTTP\_Flood} ($0.16\%$), \textit{VulnerabilityScan} ($0.08\%$), \textit{DDoS-HTTP\_Flood} ($0.06\%$), and \textit{Mirai-greeth\_flood} ($2.18\%$ raw $\to 1.56\%$ sampled); and Edge-IIoTset \textit{Ransomware} ($1.81\% \to 2.81\%$). Raw-rare macro-F1 results appear in Table~S8.
+    \item \textbf{UNSW-Official Clean-HPO Reconciliation (Table~S7 vs.\ Table~S8):} The earlier train-only HPO run (\texttt{rev-unsw-official-clean}, Table~S7) tuned LightGBM with \texttt{max\_depth=-1}, \texttt{num\_leaves=135}, stopping early at \texttt{n\_estimators=70} ($0.3082$ \texttt{cb} vs.\ $0.2379$ \texttt{none}). The subsequent run (\texttt{rev2\_unsw\_official\_clean\_full.csv}, Table~S8) bounded \texttt{max\_depth}$\in[4,12]$ and \texttt{num\_leaves}$\in[15,127]$ ($25$ trials), yielding $0.3337$ vs.\ $0.2852$ (full) and $0.3719$ vs.\ $0.3118$ (overlap-purged). A unified train-only HPO rerun with train-only $\beta^*=0.9999$ selection (\texttt{rev3-fair-and-clean}, Table~S10) provides an additional reference point ($0.3095$ vs.\ $0.1798$ full; $0.3484$ vs.\ $0.2014$ overlap-purged), though differing early-stopping tree counts shift the magnitude of the \texttt{cb}--\texttt{none} gap.
+    \item \textbf{Recalibration Split Reconciliation:} \texttt{rev\_recal\_chronological.csv} (Fig.~5c) evaluates full-pool random permutations across the entire benign test set (restoring FPR to $0.94\%$--$1.09\%$ at $m=500$--$5{,}000$), whereas \texttt{rev2\_recal\_common\_holdout.csv} calibrates on the first $5{,}000$ benign CSV rows and evaluates on rows $>5{,}000$ (random permutations still yield $11.8\%$--$14.4\%$ FPR). Because no timestamps are included, both reflect CSV row-order/subpopulation sensitivity rather than verified chronological drift.
     \item \textbf{Logged Secondary Metrics:} \texttt{balanced\_accuracy}, \texttt{detection\_rate}, \texttt{nonrare\_attack\_macro\_f1}, \texttt{pr\_auc} (flat $R_0$ + routed-train controls), and \texttt{fit\_seconds} are archived in \texttt{results/*/metrics\_long.csv} and \texttt{train\_log.csv}.
 \end{enumerate}
 
@@ -24,11 +26,11 @@
 \begin{itemize}
     \item \textbf{Bot-IoT (4 families):} DoS (3), DDoS (3), Reconnaissance (2), Theft (2).
     \item \textbf{Edge-IIoTset (5 families):} DDoS (4), InfoGathering (3), Injection (3), Malware (3), \textbf{MITM (1 singleton)}.
-    \item \textbf{CICIoT2023 (6 families):} DDoS (12), DoS (4), Mirai (3), Recon (5), Spoofing (2), Web (6), \textbf{BruteForce (1 singleton: \textit{DictionaryBruteForce})}.
+    \item \textbf{CICIoT2023 (7 families):} DDoS (12), DoS (4), Mirai (3), Recon (5), Spoofing (2), Web (6), \textbf{BruteForce (1 singleton: \textit{DictionaryBruteForce})}.
 \end{itemize}
 
 \section*{Supplementary Note S3: Code-Version Manifest and Parquet SHA-256 Checksums}
-Canonical logs in \texttt{results/*/metrics\_long.csv} combine \texttt{b853dba4} and \texttt{v4-1793705203}. All H1 (weighting) and H2 (topology) comparisons are $100\%$ version-consistent within every paired run ($0/10$ cross-version pairs); only H5 cross-learner comparisons span versions on Bot-IoT, UNSW, and CICIoT2023 (Edge-IIoTset is single-version throughout). Missing \texttt{7\_\_run7\_\_lgbm\_\_flat\_\_cb\_\_cic\_iat.npz} was restored from \texttt{rev2-core-controls}.
+Canonical logs in \texttt{results/*/metrics\_long.csv} combine \texttt{b853dba4} and \texttt{v4-1793705203}. All H1 (weighting) and H2 (topology) comparisons are $100\%$ version-consistent within every paired run ($0/10$ cross-version pairs); only H5 cross-learner comparisons span versions on Bot-IoT, UNSW, and CICIoT2023 (Edge-IIoTset is single-version throughout). Missing \texttt{7\_\_run7\_\_lgbm\_\_flat\_\_cb\_\_cic\_iat.npz} was restored from \texttt{rev2-core-controls}. Among later audits, \texttt{rev3-cost-isolated} and \texttt{rev4-drift-purged} executed against \texttt{b853dba4}, while \texttt{rev3-fair-and-clean} executed against \texttt{v4-1793705203} (full snapshots archived under \texttt{results/revision\_klogs/*/src/}).
 
 \begin{algorithm}[h]
 \caption{Split-Conformal and PAC False-Alarm Gating Engine}\label{alg:conformal_gate}
@@ -45,6 +47,7 @@ Canonical logs in \texttt{results/*/metrics\_long.csv} combine \texttt{b853dba4}
 \EndIf
 \State \Return $\text{Benign}$ if $1.0 - \hat{P}(Y=0 \mid \mathbf{x}_{\mathrm{test}}) \le \hat{q}$, else $\text{Anomalous}$ (to $A_0/A_1/A_2$).
 \end{algorithmic}
+\vspace{2pt}{\footnotesize\textit{Note:} Deterministic strict inequality $S > \hat{q}$ is used by default (conservative under score ties); randomized tie-breaking is evaluated separately as a sensitivity check in Table~S8.}
 \end{algorithm}
 
 \input{tables/tab_supp_hashes.tex}
@@ -66,6 +69,8 @@ Canonical logs in \texttt{results/*/metrics\_long.csv} combine \texttt{b853dba4}
 \input{tables/tab_supp_rev2_controls.tex}
 \clearpage
 \input{tables/tab_supp_all_operating_points.tex}
+\clearpage
+\input{tables/tab_supp_rev3.tex}
 
 \bibliographystyle{plain}
 \bibliography{references}

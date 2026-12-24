@@ -1,6 +1,6 @@
 \begin{table*}[t]
 \centering
-\caption{\textbf{Pre-Registered Feature-Hygiene Sensitivity Analysis (Complete $J=10$ Folds Across All Conditions).} Flat LightGBM performance at the primary conformal operating point ($\alpha=0.01$, $A_0$; Bot-IoT at $\alpha=0.02$) comparing sanitized baseline feature sets (\texttt{main}) against retaining 14 capture-wide per-IP aggregate features on Bot-IoT (\texttt{botiot\_agg}), ablating the 3 TTL state features on UNSW-NB15 (\texttt{unsw\_nottl}), and retaining capture-time \texttt{IAT} on CICIoT2023 (\texttt{cic\_iat}, complete across all $J=10$ folds in \texttt{ciciot/metrics\_long.csv}). All values denote cross-validation mean $\pm$ standard deviation ($J=10$).}
+\caption{\textbf{Feature-Hygiene Sensitivity Analysis ($J=10$ Folds Across Listed Conditions).} Flat LightGBM performance at the primary conformal operating point ($\alpha=0.01$, $A_0$; Bot-IoT at $\alpha=0.02$) comparing sanitized baseline feature sets (\texttt{main}) against retaining 14 capture-wide per-IP aggregate features on Bot-IoT (\texttt{botiot\_agg}), ablating the 3 TTL state features on UNSW-NB15 (\texttt{unsw\_nottl}), and retaining capture-time \texttt{IAT} on CICIoT2023 (\texttt{cic\_iat}, complete across all $J=10$ folds in \texttt{ciciot/metrics\_long.csv}). All values denote cross-validation mean $\pm$ standard deviation ($J=10$).}
 \label{tab:sensitivity}
 \resizebox{\textwidth}{!}{
 \begin{tabular}{lllrrrrrr}

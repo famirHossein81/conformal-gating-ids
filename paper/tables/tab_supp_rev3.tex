@@ -1,0 +1,55 @@
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lll rrr l}
+\caption{\textbf{Consolidated Train-Only HPO, Consistent-Protocol, Diagnostic, and Matched-Protocol Learner Controls (\texttt{rev3-fair-and-clean}).} (A) Train-only HPO and train-only $\beta^*$ on \texttt{unsw\_official} (5 splits $\times$ 2 seeds, full and 10.4\%-overlap-purged, with split/seed SD decomposition and conditional run-0 1,000-resample paired test-set bootstrap CIs; \texttt{none} inherits $T=50$ early stopping); (B) Edge-IIoTset single consistent protocol (\texttt{max\_delta\_step=2.0} across all topologies); (C) Bot-IoT sensitivity excluding the 6-row \textit{Theft-Data\_Exfiltration} class; and (D) matched-split (identical 90/10 nested early stopping), matched-OHE, 20-trial Optuna learner comparison on \texttt{unsw\_random} and \texttt{ciciot} ($J=5$ paired folds).}\\
+\label{tab:supp_rev3}\\
+\toprule
+\textbf{Audit Block} & \textbf{Protocol / Variant} & \textbf{Model / Contrast} & \textbf{Mean / Diff} & \textbf{SD / CI$_{95}$} & \textbf{Seed / FPR / $p$} & \textbf{Notes} \\
+\midrule
+\endfirsthead
+\multicolumn{7}{c}{{\bfseries Table \thetable\ continued}} \\\toprule
+\textbf{Audit Block} & \textbf{Protocol / Variant} & \textbf{Model / Contrast} & \textbf{Mean / Diff} & \textbf{SD / CI$_{95}$} & \textbf{Seed / FPR / $p$} & \textbf{Notes} \\\midrule\endhead
+\bottomrule\endlastfoot
+A: UNSW-Off. Clean & full & 2tier-LightGBM (\texttt{cb}) & 0.3220 & 0.0111 & spl=0.0091, sd=0.0071 & Train-only HPO+$\beta^*$ \\
+A: UNSW-Off. Clean & purged\_no\_overlap & 2tier-LightGBM (\texttt{cb}) & 0.3628 & 0.0107 & spl=0.0087, sd=0.0066 & Train-only HPO+$\beta^*$ \\
+A: UNSW-Off. Clean & full & flat-LightGBM (\texttt{balanced}) & 0.2984 & 0.0115 & spl=0.0109, sd=0.0057 & Train-only HPO+$\beta^*$ \\
+A: UNSW-Off. Clean & purged\_no\_overlap & flat-LightGBM (\texttt{balanced}) & 0.3359 & 0.0124 & spl=0.0122, sd=0.0054 & Train-only HPO+$\beta^*$ \\
+A: UNSW-Off. Clean & full & flat-LightGBM (\texttt{cb}) & 0.3095 & 0.0134 & spl=0.0084, sd=0.0122 & Train-only HPO+$\beta^*$ \\
+A: UNSW-Off. Clean & purged\_no\_overlap & flat-LightGBM (\texttt{cb}) & 0.3484 & 0.0145 & spl=0.0097, sd=0.0124 & Train-only HPO+$\beta^*$ \\
+A: UNSW-Off. Clean & full & flat-LightGBM (\texttt{cb\_pow}) & 0.3095 & 0.0134 & spl=0.0084, sd=0.0122 & Train-only HPO+$\beta^*$ \\
+A: UNSW-Off. Clean & purged\_no\_overlap & flat-LightGBM (\texttt{cb\_pow}) & 0.3484 & 0.0145 & spl=0.0097, sd=0.0124 & Train-only HPO+$\beta^*$ \\
+A: UNSW-Off. Clean & full & flat-LightGBM (\texttt{none}) & 0.1798 & 0.0158 & spl=0.0105, sd=0.0132 & Train-only HPO+$\beta^*$ \\
+A: UNSW-Off. Clean & purged\_no\_overlap & flat-LightGBM (\texttt{none}) & 0.2014 & 0.0182 & spl=0.0128, sd=0.0144 & Train-only HPO+$\beta^*$ \\
+A: UNSW-Off. Clean & full & flat-XGBoost (\texttt{cb}) & 0.3438 & 0.0090 & spl=0.0069, sd=0.0069 & Train-only HPO+$\beta^*$ \\
+A: UNSW-Off. Clean & purged\_no\_overlap & flat-XGBoost (\texttt{cb}) & 0.3823 & 0.0096 & spl=0.0072, sd=0.0072 & Train-only HPO+$\beta^*$ \\
+\midrule
+A: Test Bootstrap & full & LGBM cb vs none & +0.1414 & [+0.1118, +0.1667] & $p=0.0000$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & full & LGBM balanced vs none & +0.1104 & [+0.0813, +0.1365] & $p=0.0000$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & full & LGBM cb\_pow vs none & +0.1414 & [+0.1138, +0.1691] & $p=0.0000$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & full & 2tier cb vs flat cb & +0.0038 & [-0.0190, +0.0268] & $p=0.7480$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & full & XGB cb vs LGBM cb & +0.0448 & [+0.0234, +0.0670] & $p=0.0000$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & purged\_no\_overlap & LGBM cb vs none & +0.1599 & [+0.1315, +0.1888] & $p=0.0000$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & purged\_no\_overlap & LGBM balanced vs none & +0.1270 & [+0.0996, +0.1524] & $p=0.0000$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & purged\_no\_overlap & LGBM cb\_pow vs none & +0.1599 & [+0.1308, +0.1865] & $p=0.0000$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & purged\_no\_overlap & 2tier cb vs flat cb & +0.0052 & [-0.0200, +0.0296] & $p=0.6760$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & purged\_no\_overlap & XGB cb vs LGBM cb & +0.0450 & [+0.0215, +0.0701] & $p=0.0000$ & 1,000 resamples (run 0) \\
+\midrule
+B: Edge Consistent & $\beta=0.9999$ & 2tier-LGBM (\texttt{cb}) & 0.6371 & 0.1914 & FPR=0.00\% & \texttt{max\_delta\_step=2.0} \\
+B: Edge Consistent & $\beta=0.9999$ & 3tier-LGBM (\texttt{cb}) & 0.7529 & 0.1965 & FPR=0.00\% & \texttt{max\_delta\_step=2.0} \\
+B: Edge Consistent & $\beta=--$ & flat-LGBM (\texttt{balanced}) & 0.5590 & 0.2111 & FPR=1.11\% & \texttt{max\_delta\_step=2.0} \\
+B: Edge Consistent & $\beta=0.99$ & flat-LGBM (\texttt{cb}) & 0.4889 & 0.3810 & FPR=0.96\% & \texttt{max\_delta\_step=2.0} \\
+B: Edge Consistent & $\beta=0.9999$ & flat-LGBM (\texttt{cb}) & 0.6056 & 0.1968 & FPR=1.02\% & \texttt{max\_delta\_step=2.0} \\
+B: Edge Consistent & $\beta=0.9999$ & flat-LGBM (\texttt{cb\_pow}) & 0.6056 & 0.1968 & FPR=1.02\% & \texttt{max\_delta\_step=2.0} \\
+B: Edge Consistent & $\beta=--$ & flat-LGBM (\texttt{none}) & 0.5066 & 0.3597 & FPR=1.01\% & \texttt{max\_delta\_step=2.0} \\
+\midrule
+C: Bot-IoT Ex-Exfil & 4 cls vs.\ 3 cls & flat-LGBM (\texttt{balanced}) & 0.6964 & 0.0308 & 4cls=0.5719 & $n_{\mathrm{cal,0}}=88.8$ (8/10 max) \\
+C: Bot-IoT Ex-Exfil & 4 cls vs.\ 3 cls & flat-LGBM (\texttt{cb}) & 0.7797 & 0.0331 & 4cls=0.6639 & $n_{\mathrm{cal,0}}=88.8$ (8/10 max) \\
+C: Bot-IoT Ex-Exfil & 4 cls vs.\ 3 cls & flat-LGBM (\texttt{none}) & 0.7763 & 0.0513 & 4cls=0.5822 & $n_{\mathrm{cal,0}}=88.8$ (8/10 max) \\
+\midrule
+D: Fair Learners & ciciot & \texttt{LightGBM\_OHE\_20t} & 0.6178 & 0.0032 & FPR=1.02\% & Same 90/10 + OHE + 20t \\
+D: Fair Learners & ciciot & \texttt{MLP\_OHE\_20t} & 0.5415 & 0.0051 & FPR=0.84\% & Same 90/10 + OHE + 20t \\
+D: Fair Learners & ciciot & \texttt{XGBoost\_OHE\_20t} & 0.6209 & 0.0037 & FPR=1.08\% & Same 90/10 + OHE + 20t \\
+D: Fair Learners & unsw\_random & \texttt{LightGBM\_OHE\_20t} & 0.4175 & 0.0218 & FPR=1.00\% & Same 90/10 + OHE + 20t \\
+D: Fair Learners & unsw\_random & \texttt{MLP\_OHE\_20t} & 0.1783 & 0.0112 & FPR=0.99\% & Same 90/10 + OHE + 20t \\
+D: Fair Learners & unsw\_random & \texttt{XGBoost\_OHE\_20t} & 0.4156 & 0.0175 & FPR=1.00\% & Same 90/10 + OHE + 20t \\
+\end{longtable}
+}

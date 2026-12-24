@@ -1,40 +1,67 @@
-\begin{table*}[t]
-\centering
-\caption{\textbf{Pinned x86\_64 Xeon CPU Latency, End-to-End Preprocessing, Batch Throughput, and Footprint.} Measured on Kaggle CPU (\texttt{Intel Xeon @ 2.20\,GHz}) across all five protocols using the unified profiler. \textbf{Model (1T/4T)} reports post-encoding model+gate median single-flow latency ($\mu$s); \textbf{E2E (1T/4T)} includes feature preprocessing (\texttt{TabularPreprocessor\_Tree} or \texttt{TabularPreprocessor\_MLP} quantile+one-hot) plus conformal gating; \textbf{RSS} reports peak process memory (MB) alongside serialized \textbf{Disk} size. Note that \texttt{prep\_mlp} adds $8.3$--$17.4$\,ms single-flow overhead, reversing the post-encoding MLP latency advantage end-to-end.}
-\label{tab:cpu_cost}
-\resizebox{\textwidth}{!}{
-\begin{tabular}{llrrrrrrr}
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llr rrr rrr}
+\caption{\textbf{Isolated-Subprocess CPU Cost, Memory Footprint, and End-to-End Latency/Throughput (RQ6, \texttt{rev3-cost-isolated}).} Every row runs in a fresh Python subprocess (\texttt{Intel(R) Xeon(R) CPU @ 2.20GHz}) on \texttt{run0} models and raw test DataFrames ($3\times 200$ single-flow E2E timings; $10$-rep batch throughput on $10{,}000$ flows with 95\% percentile CI). No preprocessing times are approximated and all 1T/4T cells are measured directly. Memory reports true per-process loaded-model RSS delta (\texttt{rss\_after\_load - rss\_baseline}) and end-of-process RSS (\texttt{rss\_end}); Linux \texttt{ru\_maxrss} is omitted because \texttt{fork+exec} inherits parent high-water marks.}\\
+\label{tab:cost}\\
 \toprule
-\textbf{Dataset} & \textbf{Learner} & \textbf{Model 1T ($\mu$s)} & \textbf{E2E 1T ($\mu$s)} & \textbf{E2E 4T ($\mu$s)} & \textbf{Batch E2E 1T (f/s)} & \textbf{Batch E2E 4T (f/s)} & \textbf{Disk (MB)} & \textbf{Peak RSS (MB)} \\
+\textbf{Dataset} & \textbf{Learner} & \textbf{T} & \textbf{Disk Size} & \textbf{Load $\Delta$RSS} & \textbf{End RSS} & \textbf{Mod Lat.} & \textbf{E2E Lat. (IQR)} & \textbf{E2E Batch f/s [95\% CI]} \\
 \midrule
-Bot-IoT & LightGBM & 1,783.3 & 4,606.6 & 5,157.1 & 2,990 & 13,117 & 6.40 & 4,724 \\
-Bot-IoT & MLP & 151.1 & 8,898.6 & 9,861.7 & 135,364 & 161,635 & 0.21 & 4,724 \\
-Bot-IoT & XGBoost$^*$ & 437.9 & 3,053.7 & -- & 83,306 & 158,202 & 1.02 & 0.5 \\
-Bot-IoT & RandomForest$^*$ & 22,309.2 & 24,925.0 & -- & 48,031 & 62,040 & 152.12 & 4.6 \\
-Bot-IoT & 2tier-LightGBM$^*$ & 2,350.1 & 4,965.9 & -- & 4,042 & 12,047 & 6.49 & 1.6 \\
+\endfirsthead
+\multicolumn{9}{c}{{\bfseries Table \thetable\ continued}} \\\toprule
+\textbf{Dataset} & \textbf{Learner} & \textbf{T} & \textbf{Disk Size} & \textbf{Load $\Delta$RSS} & \textbf{End RSS} & \textbf{Mod Lat.} & \textbf{E2E Lat. (IQR)} & \textbf{E2E Batch f/s [95\% CI]} \\\midrule\endhead
+\bottomrule\endlastfoot
+botiot & LightGBM & 1 & 6.10\,MB & 193.0\,MB & 481.1\,MB & 1.27\,ms & 3.75\,ms (0.15) & 4.0k [3.9k, 4.1k] \\
+botiot & LightGBM & 4 & 6.10\,MB & 194.1\,MB & 483.3\,MB & 1.67\,ms & 4.53\,ms (0.22) & 12.9k [12.4k, 13.4k] \\
+botiot & LightGBM-2tier & 1 & 6.24\,MB & 193.5\,MB & 482.9\,MB & 2.08\,ms & 4.59\,ms (0.18) & 4.6k [4.5k, 4.6k] \\
+botiot & LightGBM-2tier & 4 & 6.24\,MB & 194.2\,MB & 483.2\,MB & 2.52\,ms & 5.34\,ms (0.23) & 13.6k [13.3k, 14.0k] \\
+botiot & XGBoost & 1 & 0.98\,MB & 189.7\,MB & 480.0\,MB & 1.45\,ms & 3.97\,ms (0.23) & 84.4k [81.4k, 85.3k] \\
+botiot & XGBoost & 4 & 0.98\,MB & 190.5\,MB & 479.9\,MB & 1.78\,ms & 4.66\,ms (0.55) & 148.0k [146.7k, 150.4k] \\
+botiot & RandomForest & 1 & 145.20\,MB & 473.8\,MB & 766.6\,MB & 18.27\,ms & 21.54\,ms (0.62) & 49.4k [47.0k, 51.2k] \\
+botiot & RandomForest & 4 & 145.20\,MB & 473.9\,MB & 771.5\,MB & 79.56\,ms & 83.20\,ms (2.59) & 63.4k [60.8k, 66.1k] \\
+botiot & MLP & 1 & 0.20\,MB & 184.2\,MB & 490.8\,MB & 444\,$\mu$s & 10.10\,ms (0.46) & 102.9k [97.0k, 110.0k] \\
+botiot & MLP & 4 & 0.20\,MB & 184.7\,MB & 489.5\,MB & 497\,$\mu$s & 12.60\,ms (0.41) & 126.0k [117.1k, 129.3k] \\
 \midrule
-CICIoT2023 & LightGBM & 2,357.7 & 3,071.9 & 1,853.6 & 1,362 & 6,820 & 61.74 & 5,062 \\
-CICIoT2023 & MLP & 159.5 & 14,554.0 & 15,430.3 & 103,746 & 118,866 & 0.22 & 5,062 \\
-CICIoT2023 & XGBoost$^*$ & 3,416.0 & 3,822.0 & -- & 3,604 & 9,904 & 87.20 & 1.3 \\
-CICIoT2023 & RandomForest$^*$ & 15,036.8 & 15,442.8 & -- & 10,220 & 28,811 & 3224.67 & 13.3 \\
-CICIoT2023 & 2tier-LightGBM$^*$ & 2,885.5 & 3,291.5 & -- & 2,025 & 6,765 & 61.68 & 3.9 \\
+unsw\_random & LightGBM & 1 & 2.39\,MB & 188.2\,MB & 488.5\,MB & 953\,$\mu$s & 3.65\,ms (0.12) & 63.4k [54.9k, 64.3k] \\
+unsw\_random & LightGBM & 4 & 2.39\,MB & 189.4\,MB & 489.8\,MB & 1.21\,ms & 4.31\,ms (0.21) & 108.8k [92.9k, 111.3k] \\
+unsw\_random & LightGBM-2tier & 1 & 2.39\,MB & 188.0\,MB & 488.1\,MB & 2.00\,ms & 4.81\,ms (0.22) & 46.7k [46.2k, 47.4k] \\
+unsw\_random & LightGBM-2tier & 4 & 2.39\,MB & 188.7\,MB & 488.9\,MB & 2.20\,ms & 5.36\,ms (0.41) & 103.2k [94.1k, 103.8k] \\
+unsw\_random & XGBoost & 1 & 8.91\,MB & 209.3\,MB & 501.6\,MB & 2.06\,ms & 4.78\,ms (0.37) & 21.7k [20.2k, 21.9k] \\
+unsw\_random & XGBoost & 4 & 8.91\,MB & 209.4\,MB & 502.0\,MB & 3.16\,ms & 6.51\,ms (0.55) & 47.1k [44.3k, 47.6k] \\
+unsw\_random & RandomForest & 1 & 190.23\,MB & 564.8\,MB & 868.7\,MB & 18.61\,ms & 22.18\,ms (0.70) & 33.4k [32.3k, 34.6k] \\
+unsw\_random & RandomForest & 4 & 190.23\,MB & 564.9\,MB & 873.0\,MB & 81.32\,ms & 85.38\,ms (5.13) & 59.1k [56.3k, 61.5k] \\
+unsw\_random & MLP & 1 & 0.26\,MB & 185.5\,MB & 523.0\,MB & 419\,$\mu$s & 20.12\,ms (0.58) & 54.6k [47.7k, 57.1k] \\
+unsw\_random & MLP & 4 & 0.26\,MB & 185.7\,MB & 512.7\,MB & 561\,$\mu$s & 25.31\,ms (0.60) & 60.9k [58.8k, 62.3k] \\
 \midrule
-Edge-IIoTset & LightGBM & 814.5 & 5,752.2 & 6,759.3 & 37,777 & 65,705 & 2.36 & 5,062 \\
-Edge-IIoTset & MLP & 154.4 & 17,983.8 & 19,206.6 & 78,048 & 86,732 & 0.27 & 5,062 \\
-Edge-IIoTset & XGBoost$^*$ & 983.2 & 7,590.5 & -- & 11,714 & 26,243 & 12.24 & 0.6 \\
-Edge-IIoTset & RandomForest$^*$ & 22,455.4 & 29,062.7 & -- & 86,695 & 58,651 & 158.91 & 6.0 \\
-Edge-IIoTset & 2tier-LightGBM$^*$ & 880.3 & 7,487.6 & -- & 920,032 & 1,890,142 & 2.26 & 1.8 \\
+unsw\_official & LightGBM & 1 & 2.40\,MB & 188.8\,MB & 498.3\,MB & 988\,$\mu$s & 3.85\,ms (0.32) & 39.6k [39.6k, 40.0k] \\
+unsw\_official & LightGBM & 4 & 2.40\,MB & 189.1\,MB & 496.3\,MB & 1.17\,ms & 4.39\,ms (0.16) & 92.9k [90.4k, 93.9k] \\
+unsw\_official & LightGBM-2tier & 1 & 2.39\,MB & 188.9\,MB & 492.4\,MB & 1.91\,ms & 4.83\,ms (0.21) & 40.8k [39.3k, 41.1k] \\
+unsw\_official & LightGBM-2tier & 4 & 2.39\,MB & 188.6\,MB & 492.4\,MB & 2.16\,ms & 5.40\,ms (0.22) & 95.2k [91.8k, 97.6k] \\
+unsw\_official & XGBoost & 1 & 8.74\,MB & 208.5\,MB & 507.8\,MB & 2.18\,ms & 5.10\,ms (0.31) & 18.1k [17.0k, 18.4k] \\
+unsw\_official & XGBoost & 4 & 8.74\,MB & 209.1\,MB & 506.9\,MB & 2.99\,ms & 6.31\,ms (0.37) & 43.4k [36.3k, 44.0k] \\
+unsw\_official & RandomForest & 1 & 190.31\,MB & 564.6\,MB & 877.0\,MB & 18.19\,ms & 21.93\,ms (0.55) & 18.3k [16.9k, 18.8k] \\
+unsw\_official & RandomForest & 4 & 190.31\,MB & 565.2\,MB & 878.4\,MB & 80.11\,ms & 84.27\,ms (3.11) & 40.6k [35.4k, 42.1k] \\
+unsw\_official & MLP & 1 & 0.26\,MB & 185.2\,MB & 520.5\,MB & 420\,$\mu$s & 20.09\,ms (0.64) & 55.6k [52.7k, 57.4k] \\
+unsw\_official & MLP & 4 & 0.26\,MB & 185.5\,MB & 534.1\,MB & 581\,$\mu$s & 24.60\,ms (0.61) & 63.0k [60.7k, 63.6k] \\
 \midrule
-UNSW-Random & LightGBM & 811.7 & 3,305.5 & 3,692.1 & 45,946 & 78,990 & 2.51 & 5,062 \\
-UNSW-Random & MLP & 151.6 & 16,792.0 & 17,873.6 & 68,591 & 75,334 & 0.27 & 5,062 \\
-UNSW-Random & XGBoost$^*$ & 767.6 & 3,728.2 & -- & 18,648 & 43,270 & 9.36 & 0.4 \\
-UNSW-Random & RandomForest$^*$ & 22,975.4 & 25,935.9 & -- & 31,370 & 57,076 & 199.32 & 4.1 \\
-UNSW-Random & 2tier-LightGBM$^*$ & 896.9 & 3,857.4 & -- & 239,237 & 496,617 & 2.50 & 1.7 \\
+edge & LightGBM & 1 & 1.93\,MB & 186.9\,MB & 500.0\,MB & 1.11\,ms & 6.73\,ms (0.21) & 110.2k [89.6k, 112.1k] \\
+edge & LightGBM & 4 & 1.93\,MB & 187.8\,MB & 501.0\,MB & 1.32\,ms & 7.75\,ms (0.22) & 135.8k [131.0k, 140.6k] \\
+edge & LightGBM-2tier & 1 & 1.93\,MB & 187.1\,MB & 503.1\,MB & 1.88\,ms & 7.54\,ms (0.30) & 65.5k [63.1k, 67.2k] \\
+edge & LightGBM-2tier & 4 & 1.93\,MB & 187.7\,MB & 503.4\,MB & 2.32\,ms & 8.75\,ms (0.30) & 104.1k [97.0k, 108.3k] \\
+edge & XGBoost & 1 & 9.63\,MB & 215.4\,MB & 519.2\,MB & 2.52\,ms & 8.30\,ms (0.31) & 14.6k [14.0k, 15.0k] \\
+edge & XGBoost & 4 & 9.63\,MB & 215.2\,MB & 519.2\,MB & 3.38\,ms & 9.92\,ms (0.43) & 29.8k [27.4k, 30.0k] \\
+edge & RandomForest & 1 & 153.26\,MB & 490.7\,MB & 806.4\,MB & 18.06\,ms & 24.51\,ms (0.61) & 65.5k [63.2k, 67.5k] \\
+edge & RandomForest & 4 & 153.26\,MB & 491.1\,MB & 811.1\,MB & 79.99\,ms & 87.16\,ms (2.83) & 53.5k [49.6k, 54.2k] \\
+edge & MLP & 1 & 0.25\,MB & 185.1\,MB & 533.7\,MB & 430\,$\mu$s & 22.09\,ms (1.02) & 59.2k [51.8k, 61.8k] \\
+edge & MLP & 4 & 0.25\,MB & 185.5\,MB & 534.6\,MB & 603\,$\mu$s & 27.35\,ms (1.73) & 70.0k [68.4k, 71.6k] \\
 \midrule
-UNSW-Official & LightGBM & 831.6 & 3,470.7 & 4,055.2 & 32,266 & 69,878 & 2.51 & 5,062 \\
-UNSW-Official & MLP & 152.9 & 16,898.4 & 17,813.7 & 68,647 & 76,398 & 0.27 & 5,062 \\
-\bottomrule
-\end{tabular}
+ciciot & LightGBM & 1 & 58.88\,MB & 221.9\,MB & 526.3\,MB & 1.73\,ms & 2.25\,ms (0.38) & 1.9k [1.7k, 1.9k] \\
+ciciot & LightGBM & 4 & 58.88\,MB & 222.7\,MB & 527.0\,MB & 2.74\,ms & 3.51\,ms (0.37) & 6.0k [5.6k, 6.3k] \\
+ciciot & LightGBM-2tier & 1 & 58.87\,MB & 224.5\,MB & 528.0\,MB & 3.30\,ms & 3.95\,ms (0.38) & 1.7k [1.6k, 1.8k] \\
+ciciot & LightGBM-2tier & 4 & 58.87\,MB & 224.7\,MB & 528.3\,MB & 3.73\,ms & 4.45\,ms (0.30) & 6.0k [5.7k, 6.3k] \\
+ciciot & XGBoost & 1 & 83.33\,MB & 407.6\,MB & 693.0\,MB & 5.57\,ms & 6.27\,ms (0.37) & 3.5k [3.4k, 3.5k] \\
+ciciot & XGBoost & 4 & 83.33\,MB & 407.8\,MB & 693.6\,MB & 7.14\,ms & 7.94\,ms (0.35) & 10.9k [9.5k, 11.1k] \\
+ciciot & RandomForest & 1 & 3.01\,GB & 3848.8\,MB & 4133.6\,MB & 17.59\,ms & 19.15\,ms (8.68) & 9.3k [8.7k, 9.6k] \\
+ciciot & RandomForest & 4 & 3.01\,GB & 3848.5\,MB & 4152.7\,MB & 76.07\,ms & 77.60\,ms (11.16) & 25.6k [23.7k, 26.6k] \\
+ciciot & MLP & 1 & 0.21\,MB & 185.3\,MB & 510.4\,MB & 510\,$\mu$s & 18.18\,ms (1.42) & 75.6k [71.4k, 80.8k] \\
+ciciot & MLP & 4 & 0.21\,MB & 185.1\,MB & 504.6\,MB & 737\,$\mu$s & 24.11\,ms (2.11) & 80.1k [74.7k, 83.5k] \\
+\end{longtable}
 }
-\begin{flushleft}\footnotesize $^*$XGBoost, RandomForest, and 2-tier LightGBM rows report post-encoding model latencies from the unified multi-learner run with tree preprocessing median added for E2E 1T approximation.\end{flushleft}
-\end{table*}
