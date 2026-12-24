@@ -1,0 +1,222 @@
+{
+  "global_holm_examples": {
+    "unsw_random_cb_p_glob": 0.01995031130082081,
+    "unsw_random_bal_p_glob": 0.5791576237736551,
+    "unsw_official_cb_p_glob": 0.0028314305562116004,
+    "ciciot_cb_p_glob": 1.2730601952615217e-05,
+    "botiot_cb_p_5x2": 0.031484373197762094
+  },
+  "conditional_exceedance": {
+    "botiot": {
+      "alpha": 0.02,
+      "n_folds": 10,
+      "n_exceed": 4,
+      "max_fpr": 0.125,
+      "p95_fpr": 0.1214095744680851
+    },
+    "ciciot": {
+      "alpha": 0.01,
+      "n_folds": 10,
+      "n_exceed": 5,
+      "max_fpr": 0.01264516129032258,
+      "p95_fpr": 0.012298446592446494
+    },
+    "edge": {
+      "alpha": 0.01,
+      "n_folds": 10,
+      "n_exceed": 4,
+      "max_fpr": 0.01191486352708245,
+      "p95_fpr": 0.011490125135567153
+    },
+    "unsw_random": {
+      "alpha": 0.01,
+      "n_folds": 10,
+      "n_exceed": 3,
+      "max_fpr": 0.011799410029498525,
+      "p95_fpr": 0.011339910733278913
+    },
+    "unsw_official": {
+      "alpha": 0.01,
+      "n_folds": 10,
+      "n_exceed": 10,
+      "max_fpr": 0.04010810810810811,
+      "p95_fpr": 0.039609459459459456
+    }
+  },
+  "enterprise_precision_alpha001": {
+    "ciciot": {
+      "tpr_001": 0.8628164588403227,
+      "fpr_001": 0.0009168328795172501,
+      "enterprise_prec_1e4": 0.08602161612016748
+    },
+    "edge": {
+      "tpr_001": 0.9,
+      "fpr_001": 0.0006916228779732383,
+      "enterprise_prec_1e4": 0.11515523270344623
+    },
+    "unsw_random": {
+      "tpr_001": 0.5262738412956489,
+      "fpr_001": 0.0008252873114087403,
+      "enterprise_prec_1e4": 0.059951533014539996
+    },
+    "unsw_official": {
+      "tpr_001": 0.6284699549986764,
+      "fpr_001": 0.001991891891891892,
+      "enterprise_prec_1e4": 0.030589331301239794
+    }
+  },
+  "suppressed_metrics": [
+    {
+      "dataset": "botiot",
+      "weighting": "none",
+      "detection_rate": 0.9987460026455661,
+      "balanced_accuracy": 0.7616017844005354,
+      "nonrare_attack_macro_f1": 0.8505136555620858,
+      "fit_seconds_lgbm": 19.616021466255187
+    },
+    {
+      "dataset": "botiot",
+      "weighting": "cb",
+      "detection_rate": 0.9945935425912076,
+      "balanced_accuracy": 0.8193561371675463,
+      "nonrare_attack_macro_f1": 0.8389186246458076,
+      "fit_seconds_lgbm": 18.94745807647705
+    },
+    {
+      "dataset": "ciciot",
+      "weighting": "none",
+      "detection_rate": 0.9027567932941387,
+      "balanced_accuracy": 0.6502860058304305,
+      "nonrare_attack_macro_f1": 0.8196702452871196,
+      "fit_seconds_lgbm": 233.3418274641037
+    },
+    {
+      "dataset": "ciciot",
+      "weighting": "cb",
+      "detection_rate": 0.9012651192095593,
+      "balanced_accuracy": 0.6728744422635163,
+      "nonrare_attack_macro_f1": 0.8163520053584042,
+      "fit_seconds_lgbm": 234.0401699066162
+    },
+    {
+      "dataset": "edge",
+      "weighting": "none",
+      "detection_rate": 0.9998219996816256,
+      "balanced_accuracy": 0.8778628584469701,
+      "nonrare_attack_macro_f1": 0.9080014650280667,
+      "fit_seconds_lgbm": 4.698384952545166
+    },
+    {
+      "dataset": "edge",
+      "weighting": "cb",
+      "detection_rate": 0.9935022648007988,
+      "balanced_accuracy": 0.8746766552251775,
+      "nonrare_attack_macro_f1": 0.9042164434765245,
+      "fit_seconds_lgbm": 4.6709373712539675
+    },
+    {
+      "dataset": "unsw_random",
+      "weighting": "none",
+      "detection_rate": 0.8855503812439973,
+      "balanced_accuracy": 0.5110568948946773,
+      "nonrare_attack_macro_f1": 0.6221110627432457,
+      "fit_seconds_lgbm": 4.359177112579346
+    },
+    {
+      "dataset": "unsw_random",
+      "weighting": "cb",
+      "detection_rate": 0.8767307794241856,
+      "balanced_accuracy": 0.6077758878299286,
+      "nonrare_attack_macro_f1": 0.6650148615030276,
+      "fit_seconds_lgbm": 4.252873015403748
+    },
+    {
+      "dataset": "unsw_official",
+      "weighting": "none",
+      "detection_rate": 0.9010897379334688,
+      "balanced_accuracy": 0.4984046044845332,
+      "nonrare_attack_macro_f1": 0.5928573354673844,
+      "fit_seconds_lgbm": 4.704079174995423
+    },
+    {
+      "dataset": "unsw_official",
+      "weighting": "cb",
+      "detection_rate": 0.8961682696549899,
+      "balanced_accuracy": 0.5802737730813186,
+      "nonrare_attack_macro_f1": 0.6224926640449759,
+      "fit_seconds_lgbm": 4.472089409828186
+    }
+  ],
+  "raw_rare_comparison": [
+    {
+      "dataset": "botiot",
+      "weighting": "none",
+      "n_raw_rare": 6,
+      "n_samp_rare": 4,
+      "raw_rare_f1_mean": 0.5862461226447546,
+      "raw_rare_f1_sd": 0.04381554730782047
+    },
+    {
+      "dataset": "botiot",
+      "weighting": "cb",
+      "n_raw_rare": 6,
+      "n_samp_rare": 4,
+      "raw_rare_f1_mean": 0.615764320920086,
+      "raw_rare_f1_sd": 0.06408313964993738
+    },
+    {
+      "dataset": "ciciot",
+      "weighting": "none",
+      "n_raw_rare": 22,
+      "n_samp_rare": 18,
+      "raw_rare_f1_mean": 0.5937459618213989,
+      "raw_rare_f1_sd": 0.003491206126560446
+    },
+    {
+      "dataset": "ciciot",
+      "weighting": "cb",
+      "n_raw_rare": 22,
+      "n_samp_rare": 18,
+      "raw_rare_f1_mean": 0.6174199093180699,
+      "raw_rare_f1_sd": 0.004287175652074424
+    },
+    {
+      "dataset": "edge",
+      "weighting": "none",
+      "n_raw_rare": 3,
+      "n_samp_rare": 2,
+      "raw_rare_f1_mean": 0.7203296916185705,
+      "raw_rare_f1_sd": 0.20267504199131045
+    },
+    {
+      "dataset": "edge",
+      "weighting": "cb",
+      "n_raw_rare": 3,
+      "n_samp_rare": 2,
+      "raw_rare_f1_mean": 0.7219604939983132,
+      "raw_rare_f1_sd": 0.20176979170448628
+    }
+  ],
+  "parquet_sha256": {
+    "data/processed/botiot/X.parquet": {
+      "bytes": 6530357,
+      "sha256": "ec793c099d20054bd5174e91dcadd39fc6763e82b82cb6993bb219b62eb2aad1"
+    },
+    "data/processed/botiot/X_agg.parquet": {
+      "bytes": 10057846,
+      "sha256": "3c55a78ec5b7e1275f9cbdf984982a81fa4e646987195118a764d468c2fe775c"
+    },
+    "data/processed/ciciot/X.parquet": {
+      "bytes": 67185256,
+      "sha256": "ffe48bde0624efd46d26c2f91d6baa6de1bfb8d7643469778322fc0e272dc142"
+    },
+    "data/processed/ciciot/X_iat.parquet": {
+      "bytes": 70208899,
+      "sha256": "66cd785f3d0ffa897314e7e4675606bbb0a183b3b2ec65319be005c621b84c63"
+    },
+    "data/processed/edge/X.parquet": {
+      "bytes": 6701223,
+      "sha256": "8315eada64ea5eb2d0e07b3801733898a6018dda3cdafc9e080c1bbba17445f0"
+    }
+  }
+}

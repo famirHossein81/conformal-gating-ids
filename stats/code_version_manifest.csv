@@ -1,0 +1,117 @@
+dataset,learner,topology,weighting,n_runs,code_versions
+botiot,BalancedRandomForest,flat,none,10,{'v4-1793705203': 10}
+botiot,LightGBM,2tier,balanced,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,LightGBM,2tier,cb,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,LightGBM,2tier,cb_pow,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,LightGBM,2tier,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,LightGBM,3tier,balanced,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,LightGBM,3tier,cb,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,LightGBM,3tier,cb_pow,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,LightGBM,3tier,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,LightGBM,flat,balanced,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,LightGBM,flat,cb,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,LightGBM,flat,cb_pow,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,LightGBM,flat,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,MLP,flat,balanced,10,{'v4-1793705203': 10}
+botiot,MLP,flat,cb,10,{'v4-1793705203': 10}
+botiot,MLP,flat,cb_pow,10,{'v4-1793705203': 10}
+botiot,MLP,flat,none,10,{'v4-1793705203': 10}
+botiot,RandomForest,flat,balanced,10,{'v4-1793705203': 10}
+botiot,RandomForest,flat,cb,10,{'v4-1793705203': 10}
+botiot,RandomForest,flat,cb_pow,10,{'v4-1793705203': 10}
+botiot,RandomForest,flat,none,10,{'v4-1793705203': 10}
+botiot,SMOTE-LightGBM,flat,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+botiot,XGBoost,flat,balanced,10,{'v4-1793705203': 10}
+botiot,XGBoost,flat,cb,10,{'v4-1793705203': 10}
+botiot,XGBoost,flat,cb_pow,10,{'v4-1793705203': 10}
+botiot,XGBoost,flat,none,10,{'v4-1793705203': 10}
+ciciot,BalancedRandomForest,flat,none,10,{'v4-1793705203': 10}
+ciciot,LightGBM,2tier,balanced,10,"{'v4-1793705203': 8, 'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 2}"
+ciciot,LightGBM,2tier,cb,10,"{'v4-1793705203': 8, 'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 2}"
+ciciot,LightGBM,2tier,none,10,"{'v4-1793705203': 8, 'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 2}"
+ciciot,LightGBM,3tier,balanced,10,"{'v4-1793705203': 8, 'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 2}"
+ciciot,LightGBM,3tier,cb,10,"{'v4-1793705203': 8, 'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 2}"
+ciciot,LightGBM,3tier,none,10,"{'v4-1793705203': 8, 'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 2}"
+ciciot,LightGBM,flat,balanced,10,"{'v4-1793705203': 8, 'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 2}"
+ciciot,LightGBM,flat,cb,10,"{'v4-1793705203': 8, 'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 2}"
+ciciot,LightGBM,flat,none,10,"{'v4-1793705203': 8, 'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 2}"
+ciciot,MLP,flat,balanced,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+ciciot,MLP,flat,cb,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+ciciot,MLP,flat,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+ciciot,RandomForest,flat,balanced,10,{'v4-1793705203': 10}
+ciciot,RandomForest,flat,cb,10,{'v4-1793705203': 10}
+ciciot,RandomForest,flat,none,10,{'v4-1793705203': 10}
+ciciot,SMOTE-LightGBM,flat,none,10,{'v4-1793705203': 10}
+ciciot,XGBoost,flat,balanced,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+ciciot,XGBoost,flat,cb,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+ciciot,XGBoost,flat,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+edge,BalancedRandomForest,flat,none,10,{'v4-1793705203': 10}
+edge,LightGBM,2tier,balanced,10,{'v4-1793705203': 10}
+edge,LightGBM,2tier,cb,10,{'v4-1793705203': 10}
+edge,LightGBM,2tier,cb_pow,10,{'v4-1793705203': 10}
+edge,LightGBM,2tier,none,10,{'v4-1793705203': 10}
+edge,LightGBM,3tier,balanced,10,{'v4-1793705203': 10}
+edge,LightGBM,3tier,cb,10,{'v4-1793705203': 10}
+edge,LightGBM,3tier,cb_pow,10,{'v4-1793705203': 10}
+edge,LightGBM,3tier,none,10,{'v4-1793705203': 10}
+edge,LightGBM,flat,balanced,10,{'v4-1793705203': 10}
+edge,LightGBM,flat,cb,10,{'v4-1793705203': 10}
+edge,LightGBM,flat,cb_pow,10,{'v4-1793705203': 10}
+edge,LightGBM,flat,none,10,{'v4-1793705203': 10}
+edge,MLP,flat,balanced,10,{'v4-1793705203': 10}
+edge,MLP,flat,cb,10,{'v4-1793705203': 10}
+edge,MLP,flat,cb_pow,10,{'v4-1793705203': 10}
+edge,MLP,flat,none,10,{'v4-1793705203': 10}
+edge,RandomForest,flat,balanced,10,{'v4-1793705203': 10}
+edge,RandomForest,flat,cb,10,{'v4-1793705203': 10}
+edge,RandomForest,flat,cb_pow,10,{'v4-1793705203': 10}
+edge,RandomForest,flat,none,10,{'v4-1793705203': 10}
+edge,SMOTE-LightGBM,flat,none,10,{'v4-1793705203': 10}
+edge,XGBoost,flat,balanced,10,{'v4-1793705203': 10}
+edge,XGBoost,flat,cb,10,{'v4-1793705203': 10}
+edge,XGBoost,flat,cb_pow,10,{'v4-1793705203': 10}
+edge,XGBoost,flat,none,10,{'v4-1793705203': 10}
+unsw_random,BalancedRandomForest,flat,none,10,{'v4-1793705203': 10}
+unsw_random,LightGBM,2tier,balanced,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,LightGBM,2tier,cb,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,LightGBM,2tier,cb_pow,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,LightGBM,2tier,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,LightGBM,flat,balanced,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,LightGBM,flat,cb,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,LightGBM,flat,cb_pow,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,LightGBM,flat,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,MLP,flat,balanced,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,MLP,flat,cb,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,MLP,flat,cb_pow,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,MLP,flat,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,RandomForest,flat,balanced,10,{'v4-1793705203': 10}
+unsw_random,RandomForest,flat,cb,10,{'v4-1793705203': 10}
+unsw_random,RandomForest,flat,cb_pow,10,{'v4-1793705203': 10}
+unsw_random,RandomForest,flat,none,10,{'v4-1793705203': 10}
+unsw_random,SMOTE-LightGBM,flat,none,10,{'v4-1793705203': 10}
+unsw_random,XGBoost,flat,balanced,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,XGBoost,flat,cb,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,XGBoost,flat,cb_pow,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_random,XGBoost,flat,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_official,BalancedRandomForest,flat,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_official,LightGBM,2tier,balanced,10,{'v4-1793705203': 10}
+unsw_official,LightGBM,2tier,cb,10,{'v4-1793705203': 10}
+unsw_official,LightGBM,2tier,cb_pow,10,{'v4-1793705203': 10}
+unsw_official,LightGBM,2tier,none,10,{'v4-1793705203': 10}
+unsw_official,LightGBM,flat,balanced,10,{'v4-1793705203': 10}
+unsw_official,LightGBM,flat,cb,10,{'v4-1793705203': 10}
+unsw_official,LightGBM,flat,cb_pow,10,{'v4-1793705203': 10}
+unsw_official,LightGBM,flat,none,10,{'v4-1793705203': 10}
+unsw_official,MLP,flat,balanced,10,{'v4-1793705203': 10}
+unsw_official,MLP,flat,cb,10,{'v4-1793705203': 10}
+unsw_official,MLP,flat,cb_pow,10,{'v4-1793705203': 10}
+unsw_official,MLP,flat,none,10,{'v4-1793705203': 10}
+unsw_official,RandomForest,flat,balanced,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_official,RandomForest,flat,cb,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_official,RandomForest,flat,cb_pow,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_official,RandomForest,flat,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_official,SMOTE-LightGBM,flat,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_official,XGBoost,flat,balanced,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_official,XGBoost,flat,cb,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_official,XGBoost,flat,cb_pow,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}
+unsw_official,XGBoost,flat,none,10,{'b853dba46adf3d3a2e9f31c6292e430d71fa3a1a': 10}

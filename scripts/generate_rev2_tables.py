@@ -4,10 +4,11 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-TAB_DIR = Path("final_paper_2/main_paper/tables")
-K1 = Path("scratch/klogs/rev2-core-controls")
-K2 = Path("scratch/klogs/rev2-hygiene-conformal")
-K3 = Path("scratch/klogs/rev2-ablation-alloc-cost")
+ROOT = Path(__file__).resolve().parent.parent
+TAB_DIR = ROOT / "paper" / "tables"
+K1 = ROOT / "results" / "revision_klogs" / "rev2-core-controls"
+K2 = ROOT / "results" / "revision_klogs" / "rev2-hygiene-conformal"
+K3 = ROOT / "results" / "revision_klogs" / "rev2-ablation-alloc-cost"
 
 
 def tex_esc(s: str) -> str:
@@ -100,7 +101,7 @@ def write_tab3_with_global_and_5x2():
 
 def write_tab_cost_e2e():
     df_e2e = pd.read_csv(K3 / "rev2_cost_unified_e2e.csv")
-    df_old = pd.read_csv("scratch/klogs/rev-cost-cpu/rev_cost_unified.csv")
+    df_old = pd.read_csv("results/revision_klogs/rev-cost-cpu/rev_cost_unified.csv")
     piv_old = df_old.pivot_table(index=["dataset", "learner"], columns="metric", values="value")
 
     ds_map = {"botiot": "Bot-IoT", "ciciot": "CICIoT2023", "edge": "Edge-IIoTset", "unsw_random": "UNSW-Random", "unsw_official": "UNSW-Official"}
@@ -172,7 +173,7 @@ def write_tab_hpo_complete():
             f"lr={ml['lr']}, drop={ml['dropout']} & "
             f"$\\beta^*={cb['beta']}$, $\\beta^{{**}}={cbp['beta']}$, $s^*={cbp['s']}$ \\\\"
         )
-    uc = json.loads(Path("scratch/klogs/rev-unsw-official-clean/unsw_official_clean_hpo.json").read_text(encoding="utf-8"))
+    uc = json.loads(Path("results/revision_klogs/rev-unsw-official-clean/unsw_official_clean_hpo.json").read_text(encoding="utf-8"))
     lines.append(
         r"UNSW-Official (Train-only, Supp.) & "
         f"leaves={uc['lgbm']['num_leaves']}, d={uc['lgbm']['max_depth']}, T={uc['lgbm']['n_estimators']}, lr={uc['lgbm']['learning_rate']:.3f}, mcs={uc['lgbm']['min_child_samples']}, ff={uc['lgbm']['feature_fraction']:.2f}, bf={uc['lgbm']['bagging_fraction']:.2f}, $\\lambda_2$={uc['lgbm']['lambda_l2']:.3f} & "
@@ -185,7 +186,7 @@ def write_tab_hpo_complete():
 
 
 def write_tab_supp_rev2_controls():
-    post = json.loads(Path("scratch/posthoc_audits.json").read_text(encoding="utf-8"))
+    post = json.loads(Path("stats/posthoc_audits.json").read_text(encoding="utf-8"))
     rows = []
 
     # 1. Per-scheme HPO

@@ -1,0 +1,11 @@
+run_id,n_cal_benign,n_test_benign,rank_k_alpha002,sample_max_collapse,test_exfiltration_count,test_keylogging_count
+0,86,75,86,True,1,12
+1,82,75,82,True,2,13
+2,72,98,72,True,1,15
+3,94,91,94,True,1,13
+4,92,94,92,True,1,19
+5,114,77,113,False,1,14
+6,104,79,103,False,1,15
+7,72,96,72,True,1,14
+8,97,88,97,True,2,13
+9,75,93,75,True,1,16

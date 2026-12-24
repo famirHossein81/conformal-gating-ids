@@ -18,9 +18,10 @@ plt.rcParams.update({
     "ps.fonttype": 42,
 })
 
-OUT_DIR = Path("final_paper_2/main_paper/figures")
+ROOT = Path(__file__).resolve().parent.parent
+OUT_DIR = ROOT / "paper" / "figures"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
-PREVIEW_DIR = Path("scratch/fig_previews")
+PREVIEW_DIR = Path("results/fig_previews")
 PREVIEW_DIR.mkdir(parents=True, exist_ok=True)
 
 
@@ -230,7 +231,7 @@ def regen_figure_4():
     axes[1].grid(axis="y", ls="--", alpha=0.45)
 
     # Panel (c): Target Recalibration — Exchangeable vs Chronological Non-Stationarity (R17)
-    df_ch = pd.read_csv("scratch/klogs/rev-drift-mondrian/rev_recal_chronological.csv")
+    df_ch = pd.read_csv("results/revision_klogs/rev-drift-mondrian/rev_recal_chronological.csv")
     rp_meta = {
         0.01: ("#1f77b4", "o", r"Rand. Perm. ($\alpha=1\%$)"),
         0.02: ("#ff7f0e", "s", r"Rand. Perm. ($\alpha=2\%$)"),
@@ -282,7 +283,7 @@ def regen_figure_5():
     ].copy()
     g2 = df_2t.groupby(["dataset", "class"])[["n_test", "lost_L0", "wrong_last", "correct"]].sum().reset_index()
 
-    df_fl = pd.read_csv("scratch/rev_flat_routing_breakdown.csv")
+    df_fl = pd.read_csv("results/revision_klogs/rev_flat_routing_breakdown.csv")
     df_fl = df_fl[df_fl["dataset"].isin(["botiot", "unsw_random", "edge", "ciciot"])].copy()
 
     ds_prefix = {"botiot": "Bot", "unsw_random": "UNSW", "edge": "Edge", "ciciot": "CIC"}

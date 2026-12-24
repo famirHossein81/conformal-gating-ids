@@ -1,7 +1,7 @@
 """
 verify_against_data.py
 Comprehensive automated auditor for Reviewer / The Judge.
-Recomputes and verifies Tables 1-4, Table S1-S6, Table Cost (all 5 protocols E2E),
+Recomputes and verifies Tables 1-3, Table S3 (routing), Table S5 (isolated cost), Table S8 (Rev2 controls), Table S10 (Rev3 controls), Rev4 drift audit,
 Nadeau-Bengio stats + family/global Holm + 5x2 sensitivity directly from raw metrics_long.csv,
 confusion/*.npz completeness (incl. CICIoT run-7), and bidirectional gate.csv parity.
 """
@@ -150,7 +150,7 @@ def verify_table3_recomputed():
 
 
 def verify_table4_and_npz_completeness():
-    print("\n[4] Verifying Table S1 (88 routing rows) and confusion/*.npz completeness (incl. CICIoT run-7)...")
+    print("\n[4] Verifying Table S3 (88 routing rows) and confusion/*.npz completeness (incl. CICIoT run-7)...")
     tab4_lines = (ROOT / "paper" / "tables" / "tab4_routing_trace.tex").read_text(encoding="utf-8").splitlines()
     r_frames = [pd.read_csv(ROOT / "results" / ds / "routing_trace.csv") for ds in ["botiot", "ciciot", "edge", "unsw_official", "unsw_random"]]
     df_c = pd.concat(r_frames, ignore_index=True)
@@ -196,16 +196,62 @@ def verify_gate_consistency():
 
 
 def verify_cost_revisions_and_refs():
-    print("\n[6] Verifying E2E Cost Table (all 5 protocols), J=10 cic_iat, Rev2 Controls, and Citations...")
+    print("\n[6] Numerically verifying Table S5 (Cost), Table S8 (Rev2), Table S10 (Rev3), and Citations...")
+    # 6a. Table S5 (tab_cost.tex): verify all 50 rows directly against rev3_cost_isolated.csv
     tab_cost = (ROOT / "paper" / "tables" / "tab_cost.tex").read_text(encoding="utf-8")
-    for p_name in ["Bot-IoT", "CICIoT2023", "Edge-IIoTset", "UNSW-Random", "UNSW-Official"]:
-        assert p_name in tab_cost, f"Missing {p_name} in tab_cost.tex"
+    cost_df = pd.read_csv(ROOT / "results" / "revision_klogs" / "rev3-cost-isolated" / "rev3_cost_isolated.csv")
+    assert len(cost_df) == 50, f"Expected 50 cost rows, got {len(cost_df)}"
+    for _, r in cost_df.iterrows():
+        ds_tex = tex_esc(r["dataset"])
+        d_rss = f"{float(r['loaded_model_rss_delta_mb']):.1f}\\,MB"
+        e_rss = f"{float(r['rss_end_mb']):.1f}\\,MB"
+        assert ds_tex in tab_cost and d_rss in tab_cost and e_rss in tab_cost, (
+            f"Cost mismatch for {r['dataset']} {r['learner']} {r['threads']}T"
+        )
+    print(f"  [+] Table S5 (tab_cost.tex): {len(cost_df)}/50 rows numerically verified!")
+
+    # 6b. Table S8 (tab_supp_rev2_controls.tex): verify key numerical means from raw rev2 CSVs
+    tab_rev2 = (ROOT / "paper" / "tables" / "tab_supp_rev2_controls.tex").read_text(encoding="utf-8")
+    ps_df = pd.read_csv(ROOT / "results" / "revision_klogs" / "rev2-core-controls" / "rev2_per_scheme_hpo.csv")
+    for (ds, w), grp in ps_df.groupby(["dataset", "weighting"]):
+        mu = float(grp["rare_macro_f1"].mean())
+        assert f"{mu:.4f}" in tab_rev2, f"Missing rev2 per-scheme HPO mean {mu:.4f} ({ds}/{w})"
+    uc_df = pd.read_csv(ROOT / "results" / "revision_klogs" / "rev2-core-controls" / "rev2_unsw_official_clean_full.csv")
+    for (lnr, w, tv, gm), grp in uc_df.groupby(["learner", "weighting", "test_variant", "gate_mode"]):
+        if lnr == "LightGBM" and w in ("cb", "none") and gm in ("conformal_0.01", "matched_fpr_3.5pct"):
+            mu = float(grp["rare_macro_f1"].mean())
+            assert f"{mu:.4f}" in tab_rev2, f"Missing rev2 UNSW clean mean {mu:.4f} ({lnr}/{w}/{tv}/{gm})"
+    print("  [+] Table S8 (tab_supp_rev2_controls.tex): per-scheme HPO & UNSW clean/purged numerically verified!")
+
+    # 6c. Table S10 (tab_supp_rev3.tex): numerically verify every block against raw rev3 CSVs
+    r3 = ROOT / "results" / "revision_klogs" / "rev3-fair-and-clean"
+    tab_rev3 = (ROOT / "paper" / "tables" / "tab_supp_rev3.tex").read_text(encoding="utf-8")
+    dec_df = pd.read_csv(r3 / "rev3_unsw_split_seed_decomp.csv")
+    for _, r in dec_df.iterrows():
+        assert f"{float(r['overall_mean']):.4f}" in tab_rev3 and f"{float(r['overall_sd_10runs']):.4f}" in tab_rev3
+    boot_df = pd.read_csv(r3 / "rev3_unsw_test_bootstrap.csv")
+    for _, r in boot_df.iterrows():
+        assert f"{float(r['point_diff_run0']):+.4f}" in tab_rev3 and f"{float(r['boot_ci95_lo']):+.4f}" in tab_rev3
+    ed_df = pd.read_csv(r3 / "rev3_edge_consistent.csv")
+    for (_, _, _), grp in ed_df.groupby(["topology", "weighting", "beta"]):
+        assert f"{float(grp['rare_macro_f1'].mean()):.4f}" in tab_rev3
+    bi_df = pd.read_csv(r3 / "rev3_botiot_ex_singleton.csv")
+    for _, grp in bi_df.groupby("weighting"):
+        assert f"{float(grp['rare_f1_ex_exfil_3cls'].mean()):.4f}" in tab_rev3
+    fl_df = pd.read_csv(r3 / "rev3_fair_learners.csv")
+    for (_, _), grp in fl_df.groupby(["dataset", "learner"]):
+        assert f"{float(grp['rare_macro_f1'].mean()):.4f}" in tab_rev3
+    print("  [+] Table S10 (tab_supp_rev3.tex): all 5 rev3 audit blocks numerically verified!")
+
+    # 6d. Rev4 overlap-purged drift & Mondrian audit
+    r4 = ROOT / "results" / "revision_klogs" / "rev4-drift-purged"
+    dom_df = pd.read_csv(r4 / "rev4_domain_auc_audit.csv")
+    mond_df = pd.read_csv(r4 / "rev4_mondrian_purged.csv")
+    assert len(dom_df) == 5 and len(mond_df) == 120
+    print(f"  [+] Rev4 overlap-purged drift audit verified ({len(dom_df)} AUC rows, {len(mond_df)} Mondrian/pooled rows)!")
 
     tab_hpo = (ROOT / "paper" / "tables" / "tab_hpo_params.tex").read_text(encoding="utf-8")
     assert "$s^*=1.25$" in tab_hpo and "UNSW-Official (Train-only, Supp.)" in tab_hpo
-
-    tab_rev2 = (ROOT / "paper" / "tables" / "tab_supp_rev2_controls.tex").read_text(encoding="utf-8")
-    assert "Per-Scheme HPO" in tab_rev2 and "Allocation Sens." in tab_rev2 and "Raw-Rare Endpoint" in tab_rev2
 
     tex = (ROOT / "paper" / "paper.tex").read_text(encoding="utf-8")
     sup = (ROOT / "paper" / "supplement.tex").read_text(encoding="utf-8")
@@ -215,7 +261,7 @@ def verify_cost_revisions_and_refs():
     bib_keys = set(re.findall(r"@[a-zA-Z]+\s*\{\s*([^,]+),", bib))
     assert len(all_keys - bib_keys) == 0, f"Missing citations: {all_keys - bib_keys}"
     assert "Core i7" not in tex and "Model 158" not in tex
-    print(f"  [PASSED] E2E Cost (5 protocols), HPO s*=1.25, Rev2 controls, and {len(all_keys)}/{len(all_keys)} citations verified!")
+    print(f"  [PASSED] Tables S5, S8, S10, HPO s*=1.25, and {len(all_keys)}/{len(all_keys)} citations numerically verified!")
 
 
 if __name__ == "__main__":

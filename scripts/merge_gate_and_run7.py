@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-KLOGS = ROOT / "scratch" / "klogs"
+KLOGS = ROOT / "results" / "revision_klogs"
 RES = ROOT / "results"
 JUDGE_RES = ROOT / "judge_need" / "results"
 

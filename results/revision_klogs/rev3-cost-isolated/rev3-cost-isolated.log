@@ -1,0 +1,154 @@
+[{"stream_name":"stderr","time":9.627478993,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.627597816,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.627604393,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.627628705,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.401152666,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.401201563,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.401208072,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.401213455,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.851615331,"data":"Setup complete. CPU: x86_64\n"}
+,{"stream_name":"stdout","time":25.835855508,"data":"=== Profiling botiot (isolated subprocesses) ===\n"}
+,{"stream_name":"stdout","time":29.64260494,"data":"  Training botiot | LightGBM...\n"}
+,{"stream_name":"stderr","time":48.395812588,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":48.39584968,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":48.395857536,"data":"\n"}
+,{"stream_name":"stderr","time":48.395862822,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":48.395868794,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":109.701813772,"data":"    botiot        LightGBM        1T | E2E=3750us TP=3986fps PeakRSS=730.7MB LoadDelta=193.0MB Disk=6.40MB\n"}
+,{"stream_name":"stdout","time":133.540015755,"data":"    botiot        LightGBM        4T | E2E=4534us TP=12939fps PeakRSS=730.7MB LoadDelta=194.1MB Disk=6.40MB\n"}
+,{"stream_name":"stdout","time":133.549434498,"data":"  Training botiot | LightGBM-2tier...\n"}
+,{"stream_name":"stderr","time":152.85696206,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":152.857009848,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":152.857016417,"data":"\n"}
+,{"stream_name":"stderr","time":152.857021522,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":152.857027983,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":206.018379894,"data":"    botiot        LightGBM-2tier  1T | E2E=4587us TP=4552fps PeakRSS=749.3MB LoadDelta=193.5MB Disk=6.54MB\n"}
+,{"stream_name":"stdout","time":229.849907434,"data":"    botiot        LightGBM-2tier  4T | E2E=5342us TP=13572fps PeakRSS=749.3MB LoadDelta=194.2MB Disk=6.54MB\n"}
+,{"stream_name":"stdout","time":229.868774307,"data":"  Training botiot | XGBoost...\n"}
+,{"stream_name":"stdout","time":244.962149711,"data":"    botiot        XGBoost         1T | E2E=3968us TP=84401fps PeakRSS=754.7MB LoadDelta=189.7MB Disk=1.02MB\n"}
+,{"stream_name":"stdout","time":254.674918919,"data":"    botiot        XGBoost         4T | E2E=4660us TP=148041fps PeakRSS=754.7MB LoadDelta=190.5MB Disk=1.02MB\n"}
+,{"stream_name":"stdout","time":254.697130722,"data":"  Training botiot | RandomForest...\n"}
+,{"stream_name":"stdout","time":297.2460849,"data":"    botiot        RandomForest    1T | E2E=21539us TP=49428fps PeakRSS=1169.9MB LoadDelta=473.8MB Disk=152.25MB\n"}
+,{"stream_name":"stdout","time":360.221373531,"data":"    botiot        RandomForest    4T | E2E=83197us TP=63382fps PeakRSS=1169.9MB LoadDelta=473.9MB Disk=152.25MB\n"}
+,{"stream_name":"stdout","time":360.233309969,"data":"  Training botiot | MLP...\n"}
+,{"stream_name":"stderr","time":360.471612646,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":360.471653965,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":360.471664809,"data":"\n"}
+,{"stream_name":"stderr","time":360.471668636,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=10.\n"}
+,{"stream_name":"stderr","time":360.471672484,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":488.213378821,"data":"    botiot        MLP             1T | E2E=10097us TP=102883fps PeakRSS=1245.3MB LoadDelta=184.2MB Disk=0.21MB\n"}
+,{"stream_name":"stdout","time":502.580690584,"data":"    botiot        MLP             4T | E2E=12605us TP=125956fps PeakRSS=1245.3MB LoadDelta=184.7MB Disk=0.21MB\n"}
+,{"stream_name":"stdout","time":502.585280673,"data":"=== Profiling unsw_random (isolated subprocesses) ===\n"}
+,{"stream_name":"stdout","time":507.479923589,"data":"  Training unsw_random | LightGBM...\n"}
+,{"stream_name":"stderr","time":512.237265636,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":512.237309632,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":512.237316754,"data":"\n"}
+,{"stream_name":"stderr","time":512.239711822,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":512.239739373,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":523.536118562,"data":"    unsw_random   LightGBM        1T | E2E=3649us TP=63364fps PeakRSS=1384.5MB LoadDelta=188.2MB Disk=2.51MB\n"}
+,{"stream_name":"stdout","time":533.456542504,"data":"    unsw_random   LightGBM        4T | E2E=4312us TP=108841fps PeakRSS=1384.5MB LoadDelta=189.4MB Disk=2.51MB\n"}
+,{"stream_name":"stdout","time":533.463193167,"data":"  Training unsw_random | LightGBM-2tier...\n"}
+,{"stream_name":"stderr","time":537.904954579,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":537.904997808,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":537.905004463,"data":"\n"}
+,{"stream_name":"stderr","time":537.905009583,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":537.905015149,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":550.620616093,"data":"    unsw_random   LightGBM-2tier  1T | E2E=4815us TP=46737fps PeakRSS=1384.5MB LoadDelta=188.0MB Disk=2.50MB\n"}
+,{"stream_name":"stdout","time":561.373166034,"data":"    unsw_random   LightGBM-2tier  4T | E2E=5359us TP=103206fps PeakRSS=1384.5MB LoadDelta=188.7MB Disk=2.50MB\n"}
+,{"stream_name":"stdout","time":561.391459368,"data":"  Training unsw_random | XGBoost...\n"}
+,{"stream_name":"stdout","time":605.074529234,"data":"    unsw_random   XGBoost         1T | E2E=4780us TP=21655fps PeakRSS=1384.5MB LoadDelta=209.3MB Disk=9.34MB\n"}
+,{"stream_name":"stdout","time":619.000992337,"data":"    unsw_random   XGBoost         4T | E2E=6508us TP=47120fps PeakRSS=1384.5MB LoadDelta=209.4MB Disk=9.34MB\n"}
+,{"stream_name":"stdout","time":619.010596514,"data":"  Training unsw_random | RandomForest...\n"}
+,{"stream_name":"stdout","time":717.455521793,"data":"    unsw_random   RandomForest    1T | E2E=22180us TP=33435fps PeakRSS=1670.5MB LoadDelta=564.8MB Disk=199.47MB\n"}
+,{"stream_name":"stdout","time":783.04551406,"data":"    unsw_random   RandomForest    4T | E2E=85376us TP=59106fps PeakRSS=1670.5MB LoadDelta=564.9MB Disk=199.47MB\n"}
+,{"stream_name":"stdout","time":783.061041417,"data":"  Training unsw_random | MLP...\n"}
+,{"stream_name":"stdout","time":962.855689142,"data":"    unsw_random   MLP             1T | E2E=20122us TP=54602fps PeakRSS=1670.5MB LoadDelta=185.5MB Disk=0.27MB\n"}
+,{"stream_name":"stdout","time":985.784643196,"data":"    unsw_random   MLP             4T | E2E=25306us TP=60897fps PeakRSS=1670.5MB LoadDelta=185.7MB Disk=0.27MB\n"}
+,{"stream_name":"stdout","time":985.789132634,"data":"=== Profiling unsw_official (isolated subprocesses) ===\n"}
+,{"stream_name":"stdout","time":990.808934972,"data":"  Training unsw_official | LightGBM...\n"}
+,{"stream_name":"stderr","time":995.543070621,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":995.543110896,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":995.543118176,"data":"\n"}
+,{"stream_name":"stderr","time":995.54312337,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":995.543129163,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1008.751988205,"data":"    unsw_official LightGBM        1T | E2E=3848us TP=39636fps PeakRSS=1670.5MB LoadDelta=188.8MB Disk=2.51MB\n"}
+,{"stream_name":"stdout","time":1018.964218078,"data":"    unsw_official LightGBM        4T | E2E=4390us TP=92929fps PeakRSS=1670.5MB LoadDelta=189.1MB Disk=2.51MB\n"}
+,{"stream_name":"stdout","time":1018.970979201,"data":"  Training unsw_official | LightGBM-2tier...\n"}
+,{"stream_name":"stderr","time":1023.582613503,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1023.582651459,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1023.582658274,"data":"\n"}
+,{"stream_name":"stderr","time":1023.58266377,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1023.582669535,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1036.849159284,"data":"    unsw_official LightGBM-2tier  1T | E2E=4828us TP=40803fps PeakRSS=1670.5MB LoadDelta=188.9MB Disk=2.50MB\n"}
+,{"stream_name":"stdout","time":1047.676091603,"data":"    unsw_official LightGBM-2tier  4T | E2E=5399us TP=95222fps PeakRSS=1670.5MB LoadDelta=188.6MB Disk=2.50MB\n"}
+,{"stream_name":"stdout","time":1047.697610951,"data":"  Training unsw_official | XGBoost...\n"}
+,{"stream_name":"stdout","time":1092.939849447,"data":"    unsw_official XGBoost         1T | E2E=5104us TP=18063fps PeakRSS=1670.5MB LoadDelta=208.5MB Disk=9.17MB\n"}
+,{"stream_name":"stdout","time":1106.888890516,"data":"    unsw_official XGBoost         4T | E2E=6306us TP=43408fps PeakRSS=1670.5MB LoadDelta=209.1MB Disk=9.17MB\n"}
+,{"stream_name":"stdout","time":1106.904197302,"data":"  Training unsw_official | RandomForest...\n"}
+,{"stream_name":"stdout","time":1207.533947964,"data":"    unsw_official RandomForest    1T | E2E=21927us TP=18267fps PeakRSS=1747.4MB LoadDelta=564.6MB Disk=199.56MB\n"}
+,{"stream_name":"stdout","time":1273.401926847,"data":"    unsw_official RandomForest    4T | E2E=84269us TP=40565fps PeakRSS=1747.4MB LoadDelta=565.2MB Disk=199.56MB\n"}
+,{"stream_name":"stdout","time":1273.415268054,"data":"  Training unsw_official | MLP...\n"}
+,{"stream_name":"stdout","time":1449.822260943,"data":"    unsw_official MLP             1T | E2E=20090us TP=55554fps PeakRSS=1747.4MB LoadDelta=185.2MB Disk=0.27MB\n"}
+,{"stream_name":"stdout","time":1472.364600223,"data":"    unsw_official MLP             4T | E2E=24603us TP=62971fps PeakRSS=1747.4MB LoadDelta=185.5MB Disk=0.27MB\n"}
+,{"stream_name":"stdout","time":1472.369205532,"data":"=== Profiling edge (isolated subprocesses) ===\n"}
+,{"stream_name":"stdout","time":1485.86053625,"data":"  Training edge | LightGBM...\n"}
+,{"stream_name":"stderr","time":1491.026753236,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1491.026798194,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1491.026805739,"data":"\n"}
+,{"stream_name":"stderr","time":1491.029701217,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1491.029753816,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1503.013656074,"data":"    edge          LightGBM        1T | E2E=6731us TP=110237fps PeakRSS=2421.4MB LoadDelta=186.9MB Disk=2.03MB\n"}
+,{"stream_name":"stdout","time":1514.457602125,"data":"    edge          LightGBM        4T | E2E=7749us TP=135848fps PeakRSS=2421.4MB LoadDelta=187.8MB Disk=2.03MB\n"}
+,{"stream_name":"stdout","time":1514.467417231,"data":"  Training edge | LightGBM-2tier...\n"}
+,{"stream_name":"stderr","time":1519.215847059,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1519.215879113,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1519.215885775,"data":"\n"}
+,{"stream_name":"stderr","time":1519.215890924,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":1519.215896302,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1532.129373061,"data":"    edge          LightGBM-2tier  1T | E2E=7542us TP=65532fps PeakRSS=2421.4MB LoadDelta=187.1MB Disk=2.02MB\n"}
+,{"stream_name":"stdout","time":1544.66711895,"data":"    edge          LightGBM-2tier  4T | E2E=8751us TP=104120fps PeakRSS=2421.4MB LoadDelta=187.7MB Disk=2.02MB\n"}
+,{"stream_name":"stdout","time":1544.671359085,"data":"  Training edge | XGBoost...\n"}
+,{"stream_name":"stdout","time":1655.249895585,"data":"    edge          XGBoost         1T | E2E=8300us TP=14599fps PeakRSS=2421.4MB LoadDelta=215.4MB Disk=10.10MB\n"}
+,{"stream_name":"stdout","time":1673.507736961,"data":"    edge          XGBoost         4T | E2E=9922us TP=29827fps PeakRSS=2421.4MB LoadDelta=215.2MB Disk=10.10MB\n"}
+,{"stream_name":"stdout","time":1673.54517282,"data":"  Training edge | RandomForest...\n"}
+,{"stream_name":"stdout","time":1731.914460445,"data":"    edge          RandomForest    1T | E2E=24509us TP=65503fps PeakRSS=2421.4MB LoadDelta=490.7MB Disk=160.70MB\n"}
+,{"stream_name":"stdout","time":1798.059885843,"data":"    edge          RandomForest    4T | E2E=87159us TP=53526fps PeakRSS=2421.4MB LoadDelta=491.1MB Disk=160.70MB\n"}
+,{"stream_name":"stdout","time":1798.072209633,"data":"  Training edge | MLP...\n"}
+,{"stream_name":"stdout","time":2224.20614321,"data":"    edge          MLP             1T | E2E=22094us TP=59176fps PeakRSS=2421.4MB LoadDelta=185.1MB Disk=0.27MB\n"}
+,{"stream_name":"stdout","time":2248.50479217,"data":"    edge          MLP             4T | E2E=27345us TP=69996fps PeakRSS=2421.4MB LoadDelta=185.5MB Disk=0.27MB\n"}
+,{"stream_name":"stdout","time":2248.5103843,"data":"=== Profiling ciciot (isolated subprocesses) ===\n"}
+,{"stream_name":"stdout","time":2267.363594857,"data":"  Training ciciot | LightGBM...\n"}
+,{"stream_name":"stderr","time":2487.830248611,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2487.830299206,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2487.830305737,"data":"\n"}
+,{"stream_name":"stderr","time":2487.83031048,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2487.8303161,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2648.067146848,"data":"    ciciot        LightGBM        1T | E2E=2252us TP=1852fps PeakRSS=3212.8MB LoadDelta=221.9MB Disk=61.74MB\n"}
+,{"stream_name":"stdout","time":2689.895860909,"data":"    ciciot        LightGBM        4T | E2E=3514us TP=6044fps PeakRSS=3212.8MB LoadDelta=222.7MB Disk=61.74MB\n"}
+,{"stream_name":"stdout","time":2689.910306795,"data":"  Training ciciot | LightGBM-2tier...\n"}
+,{"stream_name":"stderr","time":2925.520316866,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2925.520357984,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2925.52036541,"data":"\n"}
+,{"stream_name":"stderr","time":2925.522727988,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names\n"}
+,{"stream_name":"stderr","time":2925.522787572,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":3056.8526359,"data":"    ciciot        LightGBM-2tier  1T | E2E=3952us TP=1702fps PeakRSS=3240.2MB LoadDelta=224.5MB Disk=61.73MB\n"}
+,{"stream_name":"stdout","time":3099.728306829,"data":"    ciciot        LightGBM-2tier  4T | E2E=4455us TP=6000fps PeakRSS=3240.2MB LoadDelta=224.7MB Disk=61.73MB\n"}
+,{"stream_name":"stdout","time":3099.737469287,"data":"  Training ciciot | XGBoost...\n"}
+,{"stream_name":"stdout","time":3674.794082034,"data":"    ciciot        XGBoost         1T | E2E=6273us TP=3473fps PeakRSS=3386.7MB LoadDelta=407.6MB Disk=87.38MB\n"}
+,{"stream_name":"stdout","time":3705.241255273,"data":"    ciciot        XGBoost         4T | E2E=7937us TP=10929fps PeakRSS=3386.7MB LoadDelta=407.8MB Disk=87.38MB\n"}
+,{"stream_name":"stdout","time":3705.277442865,"data":"  Training ciciot | RandomForest...\n"}
+,{"stream_name":"stdout","time":4120.778768161,"data":"    ciciot        RandomForest    1T | E2E=19147us TP=9267fps PeakRSS=11951.9MB LoadDelta=3848.8MB Disk=3227.69MB\n"}
+,{"stream_name":"stdout","time":4202.931143828,"data":"    ciciot        RandomForest    4T | E2E=77596us TP=25636fps PeakRSS=11951.9MB LoadDelta=3848.5MB Disk=3227.69MB\n"}
+,{"stream_name":"stdout","time":4202.980225518,"data":"  Training ciciot | MLP...\n"}
+,{"stream_name":"stdout","time":5348.525655389,"data":"    ciciot        MLP             1T | E2E=18180us TP=75625fps PeakRSS=11951.9MB LoadDelta=185.3MB Disk=0.22MB\n"}
+,{"stream_name":"stdout","time":5371.215801805,"data":"    ciciot        MLP             4T | E2E=24111us TP=80081fps PeakRSS=11951.9MB LoadDelta=185.1MB Disk=0.22MB\n"}
+,{"stream_name":"stdout","time":5371.225277165,"data":"DONE. Saved rev3_cost_isolated.csv (50 rows)\n"}
+,{"stream_name":"stderr","time":5378.107244383,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5378.107293994,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5378.392029463,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5378.392151584,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5379.557139074,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5379.678329357,"data":"[NbConvertApp] Writing 32030 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5383.537434666,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5384.516522576,"data":"[NbConvertApp] Writing 346148 bytes to __results__.html\n"}
+]

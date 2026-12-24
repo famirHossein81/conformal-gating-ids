@@ -22,16 +22,16 @@ A: UNSW-Off. Clean & purged\_no\_overlap & flat-LightGBM (\texttt{none}) & 0.201
 A: UNSW-Off. Clean & full & flat-XGBoost (\texttt{cb}) & 0.3438 & 0.0090 & spl=0.0069, sd=0.0069 & Train-only HPO+$\beta^*$ \\
 A: UNSW-Off. Clean & purged\_no\_overlap & flat-XGBoost (\texttt{cb}) & 0.3823 & 0.0096 & spl=0.0072, sd=0.0072 & Train-only HPO+$\beta^*$ \\
 \midrule
-A: Test Bootstrap & full & LGBM cb vs none & +0.1414 & [+0.1118, +0.1667] & $p=0.0000$ & 1,000 resamples (run 0) \\
-A: Test Bootstrap & full & LGBM balanced vs none & +0.1104 & [+0.0813, +0.1365] & $p=0.0000$ & 1,000 resamples (run 0) \\
-A: Test Bootstrap & full & LGBM cb\_pow vs none & +0.1414 & [+0.1138, +0.1691] & $p=0.0000$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & full & LGBM cb vs none & +0.1414 & [+0.1118, +0.1667] & $p < 0.001$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & full & LGBM balanced vs none & +0.1104 & [+0.0813, +0.1365] & $p < 0.001$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & full & LGBM cb\_pow vs none & +0.1414 & [+0.1138, +0.1691] & $p < 0.001$ & 1,000 resamples (run 0) \\
 A: Test Bootstrap & full & 2tier cb vs flat cb & +0.0038 & [-0.0190, +0.0268] & $p=0.7480$ & 1,000 resamples (run 0) \\
-A: Test Bootstrap & full & XGB cb vs LGBM cb & +0.0448 & [+0.0234, +0.0670] & $p=0.0000$ & 1,000 resamples (run 0) \\
-A: Test Bootstrap & purged\_no\_overlap & LGBM cb vs none & +0.1599 & [+0.1315, +0.1888] & $p=0.0000$ & 1,000 resamples (run 0) \\
-A: Test Bootstrap & purged\_no\_overlap & LGBM balanced vs none & +0.1270 & [+0.0996, +0.1524] & $p=0.0000$ & 1,000 resamples (run 0) \\
-A: Test Bootstrap & purged\_no\_overlap & LGBM cb\_pow vs none & +0.1599 & [+0.1308, +0.1865] & $p=0.0000$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & full & XGB cb vs LGBM cb & +0.0448 & [+0.0234, +0.0670] & $p < 0.001$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & purged\_no\_overlap & LGBM cb vs none & +0.1599 & [+0.1315, +0.1888] & $p < 0.001$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & purged\_no\_overlap & LGBM balanced vs none & +0.1270 & [+0.0996, +0.1524] & $p < 0.001$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & purged\_no\_overlap & LGBM cb\_pow vs none & +0.1599 & [+0.1308, +0.1865] & $p < 0.001$ & 1,000 resamples (run 0) \\
 A: Test Bootstrap & purged\_no\_overlap & 2tier cb vs flat cb & +0.0052 & [-0.0200, +0.0296] & $p=0.6760$ & 1,000 resamples (run 0) \\
-A: Test Bootstrap & purged\_no\_overlap & XGB cb vs LGBM cb & +0.0450 & [+0.0215, +0.0701] & $p=0.0000$ & 1,000 resamples (run 0) \\
+A: Test Bootstrap & purged\_no\_overlap & XGB cb vs LGBM cb & +0.0450 & [+0.0215, +0.0701] & $p < 0.001$ & 1,000 resamples (run 0) \\
 \midrule
 B: Edge Consistent & $\beta=0.9999$ & 2tier-LGBM (\texttt{cb}) & 0.6371 & 0.1914 & FPR=0.00\% & \texttt{max\_delta\_step=2.0} \\
 B: Edge Consistent & $\beta=0.9999$ & 3tier-LGBM (\texttt{cb}) & 0.7529 & 0.1965 & FPR=0.00\% & \texttt{max\_delta\_step=2.0} \\

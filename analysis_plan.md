@@ -1,7 +1,9 @@
-# Pre-Registered Analysis Plan: On the Roles of Cost-Sensitive Loss Weighting and Conformal False-Alarm Gating in Imbalanced IoT Intrusion Detection
+> **Note:** This document is an **internally documented analysis plan** (dated 2026-11-03); it was **not externally pre-registered** with a public registry or DOI. See Supplementary Note S1 for all subsequent deviations and revision audits.
+
+# Analysis Plan: On the Roles of Cost-Sensitive Loss Weighting and Conformal False-Alarm Gating in Imbalanced IoT Intrusion Detection
 
 **Date Frozen:** 2026-11-03  
-**Status:** Pre-registered, locked prior to full experiment execution.
+**Status:** Internally documented prior to full experiment execution (not externally pre-registered).
 
 ---
 

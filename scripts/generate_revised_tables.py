@@ -4,7 +4,8 @@ import json
 import numpy as np
 import pandas as pd
 
-TAB_DIR = Path("final_paper_2/main_paper/tables")
+ROOT = Path(__file__).resolve().parent.parent
+TAB_DIR = ROOT / "paper" / "tables"
 TAB_DIR.mkdir(parents=True, exist_ok=True)
 
 
@@ -136,7 +137,7 @@ def write_tab2_primary_operating_point():
 
 
 def write_tab_cost():
-    df = pd.read_csv("scratch/klogs/rev-cost-cpu/rev_cost_unified.csv")
+    df = pd.read_csv("results/revision_klogs/rev-cost-cpu/rev_cost_unified.csv")
     piv = df.pivot_table(index=["dataset", "learner"], columns="metric", values="value").reset_index()
 
     pre = piv[piv["learner"] == "TabularPreprocessor_Tree"].set_index("dataset")
@@ -242,7 +243,7 @@ def write_tab4_routing_trace():
     df_c = df_c[(df_c["rule"] == "conformal") & alpha_mask & (df_c["weighting"] == "cb")].copy()
     g_c = df_c.groupby(["dataset", "topology", "class"])[["n_test", "lost_L0", "lost_L1", "wrong_last", "correct"]].sum().reset_index()
 
-    df_fl = pd.read_csv("scratch/rev_flat_routing_breakdown.csv")
+    df_fl = pd.read_csv("results/revision_klogs/rev_flat_routing_breakdown.csv")
     df_fl["topology"] = "flat"
     df_fl = df_fl.rename(columns={"lost_gate": "lost_L0", "wrong_attack": "wrong_last"})
     df_fl["lost_L1"] = 0
@@ -290,7 +291,7 @@ def write_tab4_routing_trace():
 
 
 def write_tab5_ablation():
-    df = pd.read_csv("scratch/klogs/rev-ablation-all/rev_ablation_all.csv")
+    df = pd.read_csv("results/revision_klogs/rev-ablation-all/rev_ablation_all.csv")
 
     # Helper to format mean +/- std [ci95]
     def stats_row(sub):
@@ -438,7 +439,7 @@ def write_tab_hpo_and_audits():
             f"lr={ml['lr']}, drop={ml['dropout']}",
             f"$\\beta^*={cb['beta']},\\, s={cb['s']}$",
         ))
-    uc = json.loads(Path("scratch/klogs/rev-unsw-official-clean/unsw_official_clean_hpo.json").read_text(encoding="utf-8"))
+    uc = json.loads(Path("results/revision_klogs/rev-unsw-official-clean/unsw_official_clean_hpo.json").read_text(encoding="utf-8"))
     hpo_rows.append((
         r"UNSW-Official (Train-only, R11)",
         f"leaves={uc['lgbm']['num_leaves']}, T={uc['lgbm']['n_estimators']}, lr={uc['lgbm']['learning_rate']:.3f}, mcs={uc['lgbm']['min_child_samples']}",
@@ -479,7 +480,7 @@ def write_tab_hpo_and_audits():
     ]
 
     # Panel A: R9
-    df_r9 = pd.read_csv("scratch/klogs/rev-ciciot-capacity-hpo/rev_ciciot_r9_stage_hpo.csv")
+    df_r9 = pd.read_csv("results/revision_klogs/rev-ciciot-capacity-hpo/rev_ciciot_r9_stage_hpo.csv")
     r9_labels = {
         "flat_frozen": "CICIoT2023 Flat LightGBM-cb (3,740 trees)",
         "2tier_stage_hpo": "CICIoT2023 2-Tier Dedicated L0+L1 HPO",
@@ -497,7 +498,7 @@ def write_tab_hpo_and_audits():
     lines.append(r"\midrule")
 
     # Panel B: R13 MLP advanced losses (alpha=0.02 botiot, 0.01 rest)
-    df_mlp = pd.read_csv("scratch/rev_mlp_all5_10folds.csv")
+    df_mlp = pd.read_csv("results/revision_klogs/rev_mlp_all5_10folds.csv")
     alpha_m = ((df_mlp["dataset"] == "botiot") & np.isclose(df_mlp["alpha"], 0.02)) | ((df_mlp["dataset"] != "botiot") & np.isclose(df_mlp["alpha"], 0.01))
     sm = df_mlp[(df_mlp["rule"] == "conformal") & alpha_m]
     for ds in ["ciciot", "unsw_random", "unsw_official", "botiot", "edge"]:
@@ -515,7 +516,7 @@ def write_tab_hpo_and_audits():
     lines.append(r"\midrule")
 
     # Panel C: Edge beta=0.9999, UNSW clean, BotIoT collision purged, UNSW no-TTL XGB/RF
-    df_eb = pd.read_csv("scratch/klogs/rev-edge-beta/rev_edge_beta09999_metrics.csv")
+    df_eb = pd.read_csv("results/revision_klogs/rev-edge-beta/rev_edge_beta09999_metrics.csv")
     for top, w in [("flat", "cb_b09999"), ("flat", "cb_pow_b09999"), ("2tier", "cb_b09999"), ("3tier", "cb_b09999")]:
         g = df_eb[(df_eb["learner"] == "LightGBM") & (df_eb["topology"] == top) & (df_eb["weighting"] == w) & (df_eb["rule"] == "conformal") & np.isclose(df_eb["alpha"], 0.01) & (df_eb["assign"] == "A0")]
         lines.append(
@@ -526,7 +527,7 @@ def write_tab_hpo_and_audits():
             r"Non-saturating $\beta$ check \\"
         )
 
-    df_uc = pd.read_csv("scratch/klogs/rev-unsw-official-clean/unsw_official_clean_metrics.csv")
+    df_uc = pd.read_csv("results/revision_klogs/rev-unsw-official-clean/unsw_official_clean_metrics.csv")
     for lnr, w in [("LightGBM", "cb"), ("LightGBM", "none"), ("XGBoost", "cb"), ("RandomForest", "cb")]:
         g = df_uc[(df_uc["learner"] == lnr) & (df_uc["topology"] == "flat") & (df_uc["weighting"] == w) & (df_uc["rule"] == "conformal") & np.isclose(df_uc["alpha"], 0.01) & (df_uc["assign"] == "A0")]
         lines.append(
@@ -537,7 +538,7 @@ def write_tab_hpo_and_audits():
             r"Zero test HPO overlap \\"
         )
 
-    df_bp = pd.read_csv("scratch/klogs/rev-hygiene-supp/rev_botiot_collision_purged_metrics.csv")
+    df_bp = pd.read_csv("results/revision_klogs/rev-hygiene-supp/rev_botiot_collision_purged_metrics.csv")
     for w in ["cb", "none"]:
         g = df_bp[(df_bp["learner"] == "LightGBM") & (df_bp["topology"] == "flat") & (df_bp["weighting"] == w)]
         lines.append(
@@ -548,7 +549,7 @@ def write_tab_hpo_and_audits():
             r"Cross-class collisions dropped \\"
         )
 
-    df_nottl = pd.read_csv("scratch/klogs/rev-hygiene-supp/rev_unsw_nottl_extended_metrics.csv")
+    df_nottl = pd.read_csv("results/revision_klogs/rev-hygiene-supp/rev_unsw_nottl_extended_metrics.csv")
     for lnr, top, w in [("XGBoost", "flat", "cb"), ("XGBoost", "flat", "none"), ("RandomForest", "flat", "cb"), ("RandomForest", "flat", "none"), ("LightGBM", "2tier", "cb")]:
         g = df_nottl[(df_nottl["dataset"] == "unsw_random") & (df_nottl["learner"] == lnr) & (df_nottl["topology"] == top) & (df_nottl["weighting"] == w)]
         lines.append(
@@ -561,7 +562,7 @@ def write_tab_hpo_and_audits():
     lines.append(r"\midrule")
 
     # Panel D: R17/R18 Mondrian & Drift
-    df_md = pd.read_csv("scratch/klogs/rev-drift-mondrian/rev_mondrian_fpr.csv")
+    df_md = pd.read_csv("results/revision_klogs/rev-drift-mondrian/rev_mondrian_fpr.csv")
     for ds, grp, strat, subg, note in [
         ("unsw_random", "service", "pooled_conformal", "http", "Subgroup FPR disparity vs. tcp=1.05\\%, ssh=0.00\\%"),
         ("unsw_random", "service", "mondrian_conformal", "http", "Balanced across service (0.96\\%--1.03\\%)"),
@@ -579,7 +580,7 @@ def write_tab_hpo_and_audits():
             f"{note} \\\\"
         )
 
-    df_ood = pd.read_csv("scratch/klogs/rev-drift-mondrian/rev_recal_subgroup_ood.csv")
+    df_ood = pd.read_csv("results/revision_klogs/rev-drift-mondrian/rev_recal_subgroup_ood.csv")
     for strat_col, label_str in [
         ("single_protocol_tcp", "Single-Protocol Calibration (TCP only)"),
         ("protocol_stratified", "Protocol-Stratified Benign Calibration"),

@@ -5,7 +5,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-OUT = Path("scratch/posthoc_audits.json")
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "stats" / "posthoc_audits.json"
 out = {}
 
 # 1. Global Holm + p_5x2
@@ -22,7 +23,7 @@ for rank, idx in enumerate(order):
 pc["p_holm_global"] = p_glob
 pc["dz"] = pc["mean_diff"] / pc["std_diff"]
 pc.to_csv("stats/planned_comparisons_table_full.csv", index=False)
-pc.to_csv("judge_need/stats/planned_comparisons_table.csv", index=False)
+pc.to_csv(ROOT / "stats" / "planned_comparisons_table.csv", index=False)
 out["global_holm_examples"] = {
     "unsw_random_cb_p_glob": float(pc[(pc["dataset"]=="unsw_random")&(pc["comparison"]=="LGBM cb vs none")]["p_holm_global"].iloc[0]),
     "unsw_random_bal_p_glob": float(pc[(pc["dataset"]=="unsw_random")&(pc["comparison"]=="LGBM balanced vs none")]["p_holm_global"].iloc[0]),
@@ -78,12 +79,12 @@ for ds in ["botiot", "ciciot", "edge", "unsw_random", "unsw_official"]:
             "fit_seconds_lgbm": float(tl[tl["model_id"].str.contains(f"lgbm__flat__{w}__main")]["fit_seconds"].mean()),
         })
 out["suppressed_metrics"] = supp_summary
-pd.DataFrame(cv_manifest).to_csv("scratch/code_version_manifest.csv", index=False)
+pd.DataFrame(cv_manifest).to_csv("stats/code_version_manifest.csv", index=False)
 
 # 4. Raw-rare vs Sampled-rare comparison (C13)
 raw_rare_cmp = []
 for ds in ["botiot", "ciciot", "edge"]:
-    rep = json.loads(Path(f"judge_need/dataset_reports/{ds}_dataset_report.json").read_text())
+    rep = json.loads((ROOT / "dataset_reports" / f"{ds}_dataset_report.json").read_text())
     rc_raw = rep["raw_counts"]
     tot_atk_raw = sum(v for k, v in rc_raw.items() if k != "Benign")
     raw_rare = sorted([k for k, v in rc_raw.items() if k != "Benign" and (v / tot_atk_raw) < 0.02])
@@ -109,7 +110,7 @@ for p in sorted(Path("data/processed").glob("*/*.parquet")):
 out["parquet_sha256"] = hashes
 
 OUT.write_text(json.dumps(out, indent=2), encoding="utf-8")
-print("Saved scratch/posthoc_audits.json and scratch/code_version_manifest.csv")
+print("Saved stats/posthoc_audits.json and stats/code_version_manifest.csv")
 print("Enterprise precisions:", json.dumps(ent, indent=2))
 print("Raw rare cmp:", json.dumps(raw_rare_cmp, indent=2))
 print("Conditional exceedance:", json.dumps(exc, indent=2))
