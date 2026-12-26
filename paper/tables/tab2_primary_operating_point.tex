@@ -1,12 +1,13 @@
 \begin{table*}[t]
 \centering
-\caption{\textbf{Evaluation at the Primary Operating Point (Fixed-HPO Factorial).} Conformal false-alarm gate with nominal $\alpha = 0.01$ ($\alpha = 0.02$ on Bot-IoT given $n_{\mathrm{cal,0}}$ mean $88.8$, range $72$--$114$) and argmax attack assignment ($A_0$; mean $\pm$ SD across $J=10$ runs). Status markers: \texttt{botiot} is \emph{degenerate}; \texttt{edge} uses saturated $\beta^*=0.99$ (consistent $\beta=0.9999$ rerun in Table~S10); \texttt{unsw\_official} is \emph{exploratory} (inherited HPO, $10.4\%$ exact overlap, and covariate shift; train-only HPO and overlap-purged rerun in Table~S10). Cross-learner H5 rows span two code commits on Bot-IoT, UNSW, and CICIoT2023 (single-version matched-OHE $J=5$ control in Table~S10D; see Note~S3). In addition to prior-invariant Rare Recall and Benign FPR, we report pooled operational \textbf{Alert Rate} $A = \pi \cdot \mathrm{TPR} + (1-\pi)\cdot\mathrm{FPR}$ (at each testbed's attack prevalence $\pi$: $99.80\%$ Bot-IoT, $98.34\%$ CICIoT2023, $70.49\%$ Edge-IIoTset, $55.06\%$ UNSW-Official, $63.95\%$ UNSW-Random) and \textbf{Worst Rec.$^\dagger$}\ ($\min_{k \ge 1}\mathrm{Recall}_k$ across all attack classes from pooled confusion matrices). $^\dagger$Pooled across all 10 folds (not per-fold mean $\pm$ SD); at enterprise prevalence $\pi=10^{-4}$ ($\alpha=0.001$), projected stationary Bayes-reweighted overall binary precision is $6.0\%$--$11.5\%$ on the three feasible non-degenerate exchangeable splits (Bot-IoT infeasible; $3.1\%$ on exploratory \texttt{unsw\_official}; see Discussion).}
+\caption{\textbf{Evaluation at the Primary Operating Point ($A_0$, Fixed-HPO, $J=10$).} Nominal $\alpha=0.01$ ($\alpha=0.02$ on Bot-IoT). Alert Rate $A=\pi\cdot\mathrm{TPR}+(1-\pi)\cdot\mathrm{FPR}$ uses pooled test-fold prevalence $\pi$ ($99.80\%$ Bot-IoT, $98.34\%$ CICIoT2023, $70.49\%$ Edge-IIoTset, $55.06\%$ UNSW-Official, $63.95\%$ UNSW-Random); Worst Rec.$^\dagger$ is pooled $\min_{k\ge 1}\mathrm{Recall}_k$. Status, H5 two-commit provenance, and clean reruns are in Table~\ref{tab:protocol_deviations} and Appendix~Table~A10.}
 \label{tab:primary_operating_point}
 \resizebox{\textwidth}{!}{
 \begin{tabular}{lllrrrrrrrr}
 \toprule
 \textbf{Dataset} & \textbf{Learner} & \textbf{Weighting} & \textbf{Rare Macro-F1} & \textbf{Rare Recall} & \textbf{Rare Prec.} & \textbf{Benign FPR (\%)} & \textbf{Alert Rate$^\dagger$ (\%)} & \textbf{Worst Rec.$^\dagger$} & \textbf{Macro-F1 (All)} & \textbf{MCC} \\
 \midrule
+\multicolumn{11}{l}{\textit{\textbf{Degenerate Benchmark (Non-Comparable $\alpha = 0.02$; Excluded from General Conclusions; H5 Rows Exploratory)}}} \\
 botiot & BalancedRandomForest & \texttt{none} & 0.377 $\pm$ 0.035 & 0.710 $\pm$ 0.142 & 0.375 $\pm$ 0.031 & 1.42 $\pm$ 1.91 & 70.61 & 0.024 & 0.489 $\pm$ 0.031 & 0.568 $\pm$ 0.065 \\
 botiot & LightGBM & \texttt{balanced} & 0.568 $\pm$ 0.095 & 0.809 $\pm$ 0.128 & 0.525 $\pm$ 0.091 & 2.76 $\pm$ 4.98 & 99.30 & 0.500 & 0.734 $\pm$ 0.027 & 0.854 $\pm$ 0.015 \\
 botiot & 2tier-LightGBM & \texttt{cb} & 0.618 $\pm$ 0.076 & 0.712 $\pm$ 0.121 & 0.584 $\pm$ 0.071 & 1.88 $\pm$ 3.94 & 98.73 & 0.105 & 0.743 $\pm$ 0.042 & 0.897 $\pm$ 0.030 \\
@@ -19,6 +20,7 @@ botiot & RandomForest & \texttt{cb} & 0.368 $\pm$ 0.322 & 0.356 $\pm$ 0.311 & 0.
 botiot & SMOTE-LightGBM & \texttt{none} & 0.663 $\pm$ 0.106 & 0.738 $\pm$ 0.124 & 0.630 $\pm$ 0.102 & 2.87 $\pm$ 5.46 & 99.66 & 0.140 & 0.772 $\pm$ 0.032 & 0.908 $\pm$ 0.007 \\
 botiot & XGBoost & \texttt{cb} & 0.609 $\pm$ 0.081 & 0.675 $\pm$ 0.103 & 0.580 $\pm$ 0.077 & 2.28 $\pm$ 3.88 & 96.81 & 0.093 & 0.715 $\pm$ 0.043 & 0.878 $\pm$ 0.057 \\
 \midrule
+\multicolumn{11}{l}{\textit{\textbf{Core Exchangeable Benchmark \#1: CICIoT2023 ($\alpha = 0.01$; H1/H2 Single-Version; H5 Rows Exploratory)}}} \\
 ciciot & BalancedRandomForest & \texttt{none} & 0.532 $\pm$ 0.004 & 0.526 $\pm$ 0.007 & 0.606 $\pm$ 0.007 & 0.92 $\pm$ 0.14 & 86.25 & 0.068 & 0.631 $\pm$ 0.003 & 0.752 $\pm$ 0.003 \\
 ciciot & LightGBM & \texttt{balanced} & 0.602 $\pm$ 0.004 & 0.580 $\pm$ 0.007 & 0.654 $\pm$ 0.009 & 0.88 $\pm$ 0.22 & 88.07 & 0.133 & 0.681 $\pm$ 0.003 & 0.780 $\pm$ 0.003 \\
 ciciot & 2tier-LightGBM & \texttt{cb} & 0.552 $\pm$ 0.008 & 0.502 $\pm$ 0.008 & 0.691 $\pm$ 0.009 & 1.00 $\pm$ 0.29 & 88.30 & 0.100 & 0.659 $\pm$ 0.005 & 0.787 $\pm$ 0.003 \\
@@ -30,6 +32,7 @@ ciciot & RandomForest & \texttt{cb} & 0.565 $\pm$ 0.005 & 0.505 $\pm$ 0.005 & 0.
 ciciot & SMOTE-LightGBM & \texttt{none} & 0.586 $\pm$ 0.002 & 0.527 $\pm$ 0.003 & 0.737 $\pm$ 0.007 & 0.94 $\pm$ 0.12 & 88.59 & 0.117 & 0.678 $\pm$ 0.001 & 0.791 $\pm$ 0.002 \\
 ciciot & XGBoost & \texttt{cb} & 0.610 $\pm$ 0.004 & 0.560 $\pm$ 0.004 & 0.708 $\pm$ 0.006 & 0.96 $\pm$ 0.21 & 89.13 & 0.182 & 0.691 $\pm$ 0.003 & 0.794 $\pm$ 0.003 \\
 \midrule
+\multicolumn{11}{l}{\textit{\textbf{Boundary Stress Test: Edge-IIoTset ($\alpha = 0.01$; Saturated $\beta^*=0.99$, High Variance; $\beta=0.9999$ Rerun in Table~A10B)}}} \\
 edge & BalancedRandomForest & \texttt{none} & 0.611 $\pm$ 0.137 & 0.919 $\pm$ 0.014 & 0.517 $\pm$ 0.140 & 0.62 $\pm$ 0.93 & 70.67 & 0.778 & 0.883 $\pm$ 0.024 & 0.923 $\pm$ 0.011 \\
 edge & LightGBM & \texttt{balanced} & 0.563 $\pm$ 0.210 & 0.804 $\pm$ 0.202 & 0.588 $\pm$ 0.152 & 1.16 $\pm$ 1.15 & 70.83 & 0.302 & 0.877 $\pm$ 0.036 & 0.923 $\pm$ 0.011 \\
 edge & 2tier-LightGBM & \texttt{cb} & 0.670 $\pm$ 0.241 & 0.666 $\pm$ 0.266 & 0.841 $\pm$ 0.208 & 0.00 $\pm$ 0.00 & 70.49 & 0.273 & 0.895 $\pm$ 0.035 & 0.929 $\pm$ 0.008 \\
@@ -42,6 +45,7 @@ edge & RandomForest & \texttt{cb} & 0.828 $\pm$ 0.139 & 0.842 $\pm$ 0.043 & 0.90
 edge & SMOTE-LightGBM & \texttt{none} & 0.611 $\pm$ 0.206 & 0.768 $\pm$ 0.214 & 0.638 $\pm$ 0.161 & 0.95 $\pm$ 1.11 & 70.77 & 0.302 & 0.885 $\pm$ 0.031 & 0.925 $\pm$ 0.008 \\
 edge & XGBoost & \texttt{cb} & 0.713 $\pm$ 0.215 & 0.718 $\pm$ 0.208 & 0.864 $\pm$ 0.240 & 1.11 $\pm$ 1.19 & 70.82 & 0.302 & 0.896 $\pm$ 0.036 & 0.925 $\pm$ 0.009 \\
 \midrule
+\multicolumn{11}{l}{\textit{\textbf{Covariate-Shift Diagnostic Split: UNSW-Official ($\alpha = 0.01$; Inherited HPO + $10.4\%$ Overlap; Clean Reruns in Table~A10A)}}} \\
 unsw\_official & BalancedRandomForest & \texttt{none} & 0.098 $\pm$ 0.006 & 0.573 $\pm$ 0.011 & 0.058 $\pm$ 0.005 & 4.02 $\pm$ 0.40 & 38.74 & 0.024 & 0.343 $\pm$ 0.006 & 0.528 $\pm$ 0.007 \\
 unsw\_official & LightGBM & \texttt{balanced} & 0.286 $\pm$ 0.014 & 0.597 $\pm$ 0.012 & 0.209 $\pm$ 0.016 & 3.73 $\pm$ 0.16 & 49.86 & 0.151 & 0.502 $\pm$ 0.006 & 0.710 $\pm$ 0.003 \\
 unsw\_official & 2tier-LightGBM & \texttt{cb} & 0.299 $\pm$ 0.019 & 0.516 $\pm$ 0.020 & 0.229 $\pm$ 0.019 & 3.45 $\pm$ 0.36 & 51.74 & 0.108 & 0.529 $\pm$ 0.007 & 0.743 $\pm$ 0.002 \\
@@ -53,6 +57,7 @@ unsw\_official & RandomForest & \texttt{cb} & 0.233 $\pm$ 0.009 & 0.468 $\pm$ 0.
 unsw\_official & SMOTE-LightGBM & \texttt{none} & 0.249 $\pm$ 0.024 & 0.350 $\pm$ 0.035 & 0.212 $\pm$ 0.021 & 3.70 $\pm$ 0.43 & 51.44 & 0.059 & 0.489 $\pm$ 0.010 & 0.754 $\pm$ 0.002 \\
 unsw\_official & XGBoost & \texttt{cb} & 0.315 $\pm$ 0.008 & 0.562 $\pm$ 0.007 & 0.234 $\pm$ 0.008 & 3.89 $\pm$ 0.59 & 51.21 & 0.160 & 0.528 $\pm$ 0.003 & 0.732 $\pm$ 0.002 \\
 \midrule
+\multicolumn{11}{l}{\textit{\textbf{Core Exchangeable Benchmark \#2: UNSW-Random ($\alpha = 0.01$; H1/H2 Single-Version; H5 Rows Exploratory)}}} \\
 unsw\_random & BalancedRandomForest & \texttt{none} & 0.177 $\pm$ 0.009 & 0.542 $\pm$ 0.025 & 0.120 $\pm$ 0.007 & 1.02 $\pm$ 0.12 & 51.59 & 0.008 & 0.421 $\pm$ 0.004 & 0.639 $\pm$ 0.005 \\
 unsw\_random & LightGBM & \texttt{balanced} & 0.360 $\pm$ 0.021 & 0.554 $\pm$ 0.035 & 0.281 $\pm$ 0.028 & 0.99 $\pm$ 0.08 & 55.39 & 0.197 & 0.549 $\pm$ 0.008 & 0.702 $\pm$ 0.005 \\
 unsw\_random & 2tier-LightGBM & \texttt{cb} & 0.386 $\pm$ 0.020 & 0.475 $\pm$ 0.023 & 0.336 $\pm$ 0.031 & 0.98 $\pm$ 0.10 & 56.60 & 0.094 & 0.574 $\pm$ 0.011 & 0.737 $\pm$ 0.006 \\

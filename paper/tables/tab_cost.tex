@@ -1,6 +1,6 @@
-{\scriptsize\setlength{\tabcolsep}{3pt}
-\begin{longtable}{llr rrr rrr}
-\caption{\textbf{Isolated-Subprocess CPU Cost, Memory Footprint, and End-to-End Latency/Throughput (RQ6, \texttt{rev3-cost-isolated}).} Every row runs in a fresh Python subprocess (\texttt{Intel(R) Xeon(R) CPU @ 2.20GHz}) on \texttt{run0} models and raw test DataFrames ($3\times 200$ single-flow E2E timings; $10$-rep batch throughput on $10{,}000$ flows with 95\% percentile CI). No preprocessing times are approximated and all 1T/4T cells are measured directly. Memory reports true per-process loaded-model RSS delta (\texttt{rss\_after\_load - rss\_baseline}) and end-of-process RSS (\texttt{rss\_end}); Linux \texttt{ru\_maxrss} is omitted because \texttt{fork+exec} inherits parent high-water marks.}\\
+{\tiny\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{0.86}
+\begin{longtable}{p{1.8cm}p{2.1cm}l rrr p{2.0cm}p{2.6cm}p{2.7cm}}
+\caption{\textbf{Isolated-Subprocess CPU Cost, Memory, and Latency/Throughput (\texttt{rev3-cost-isolated}).} Fresh Python subprocess per cell on \texttt{run0} (\texttt{Xeon @ 2.20GHz}; 1T/4T directly measured). \texttt{Load~$\Delta$RSS} includes imports plus $10{,}000$ loaded test rows; single-flow timings include 1-row \texttt{pandas} overhead; disk sizes are base-1024 (MiB/GiB).}\\
 \label{tab:cost}\\
 \toprule
 \textbf{Dataset} & \textbf{Learner} & \textbf{T} & \textbf{Disk Size} & \textbf{Load $\Delta$RSS} & \textbf{End RSS} & \textbf{Mod Lat.} & \textbf{E2E Lat. (IQR)} & \textbf{E2E Batch f/s [95\% CI]} \\

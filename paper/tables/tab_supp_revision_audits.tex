@@ -1,6 +1,6 @@
 \begin{table*}[t]
 \centering
-\caption{\textbf{Additional Revision Verification Experiments ($J=10$ Cross-Validation Runs).} Consolidated controls for (A) CICIoT2023 stage-specific HPO and L0 tree-count matching; (B) MLP Class-Balanced cross-entropy vs.\ Logit Adjustment ($\tau=1.0$) and Focal Loss ($\gamma=2.0$); (C) Edge-IIoTset non-saturating $\beta=0.9999$, UNSW-Official train-only HPO (zero test-set HPO overlap), Bot-IoT duplicate-collision purge, and extended \texttt{unsw\_nottl}; and (D) Mondrian subgroup conformal control and OOD benign screening under drift.}
+\caption{\textbf{Revision Verification Audits ($J=10$).} (A) CICIoT2023 capacity controls; (B) MLP long-tail losses; (C) Edge $\beta=0.9999$, \texttt{unsw\_official} train-only HPO, Bot-IoT collision purge, and no-TTL; (D) Mondrian and OOD screening.}
 \label{tab:revision_audits}
 \resizebox{\textwidth}{!}{
 \begin{tabular}{llrrrr}
@@ -51,7 +51,7 @@ UNSW-Random No-TTL & LightGBM-2tier (\texttt{cb}) & 0.3518 $\pm$ 0.0206 & 0.4587
 Subgroup Conformal (unsw\_random) & \texttt{pooled\_conformal} (http) & 0.3803 $\pm$ 0.0156 & -- & 1.74 $\pm$ 0.48 & Subgroup FPR disparity vs. tcp=1.05\%, ssh=0.00\% \\
 Subgroup Conformal (unsw\_random) & \texttt{mondrian\_conformal} (http) & 0.3784 $\pm$ 0.0127 & -- & 1.00 $\pm$ 0.26 & Balanced across service (0.96\%--1.03\%) \\
 Subgroup Conformal (unsw\_official) & \texttt{pooled\_conformal} (http) & 0.2822 $\pm$ 0.0076 & -- & 8.64 $\pm$ 1.53 & Drifted HTTP false alarms inflate under pooled $\hat{q}$ \\
-Subgroup Conformal (unsw\_official) & \texttt{mondrian\_conformal} (http) & 0.2913 $\pm$ 0.0101 & -- & 2.89 $\pm$ 0.98 & Mondrian shrinks HTTP FPR by 66.5\% rel. \\
+Subgroup Conformal (unsw\_official) & \texttt{mondrian\_conformal} (http) & 0.2913 $\pm$ 0.0101 & -- & 2.89 $\pm$ 0.98 & Mondrian shrinks HTTP FPR by 66.5\% rel.\ (exploratory, inherited HPO). \\
 Recalibration Protocol Audit (UNSW-Off.) & Single-Protocol Calibration (TCP only) & 0.3173 $\pm$ 0.0064 & 0.4631 $\pm$ 0.0078 & 1.01 $\pm$ 0.29 & TCP=1.07\%, non-TCP=0.85\% \\
 Recalibration Protocol Audit (UNSW-Off.) & Protocol-Stratified Benign Calibration & 0.3205 $\pm$ 0.0053 & 0.4556 $\pm$ 0.0146 & 0.84 $\pm$ 0.25 & TCP=0.87\%, non-TCP=0.77\% \\
 Recalibration OOD Audit (UNSW-Off.) & IsolationForest OOD Screen ($99$th pct) & -- & -- & 0.74\% & Clean drifted benign flows rejected \\

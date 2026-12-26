@@ -251,7 +251,7 @@ def verify_cost_revisions_and_refs():
     print(f"  [+] Rev4 overlap-purged drift audit verified ({len(dom_df)} AUC rows, {len(mond_df)} Mondrian/pooled rows)!")
 
     tab_hpo = (ROOT / "paper" / "tables" / "tab_hpo_params.tex").read_text(encoding="utf-8")
-    assert "$s^*=1.25$" in tab_hpo and "UNSW-Official (Train-only, Supp.)" in tab_hpo
+    assert "$s^*=1.25$" in tab_hpo and "UNSW-Official (Train-only, App.)" in tab_hpo
 
     tex = (ROOT / "paper" / "paper.tex").read_text(encoding="utf-8")
     sup = (ROOT / "paper" / "supplement.tex").read_text(encoding="utf-8")

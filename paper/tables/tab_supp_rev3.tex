@@ -1,6 +1,6 @@
-{\scriptsize\setlength{\tabcolsep}{3pt}
-\begin{longtable}{lll rrr l}
-\caption{\textbf{Consolidated Train-Only HPO, Consistent-Protocol, Diagnostic, and Matched-Protocol Learner Controls (\texttt{rev3-fair-and-clean}).} (A) Train-only HPO and train-only $\beta^*$ on \texttt{unsw\_official} (5 splits $\times$ 2 seeds, full and 10.4\%-overlap-purged, with split/seed SD decomposition and conditional run-0 1,000-resample paired test-set bootstrap CIs; \texttt{none} inherits $T=50$ early stopping); (B) Edge-IIoTset single consistent protocol (\texttt{max\_delta\_step=2.0} across all topologies); (C) Bot-IoT sensitivity excluding the 6-row \textit{Theft-Data\_Exfiltration} class; and (D) matched-split (identical 90/10 nested early stopping), matched-OHE, 20-trial Optuna learner comparison on \texttt{unsw\_random} and \texttt{ciciot} ($J=5$ paired folds).}\\
+{\tiny\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{p{2.5cm}p{2.3cm}p{3.2cm} r r p{2.5cm} p{2.7cm}}
+\caption{\textbf{Combined Train-Only HPO, Consistent-Protocol, Diagnostic, and Matched-OHE Controls (\texttt{rev3-fair-and-clean}).} (A) \texttt{unsw\_official} train-only HPO + $\beta^*$ (5 splits $\times$ 2 seeds; \texttt{none} inherits 50 boosting rounds); (B) Edge-IIoTset consistent \texttt{max\_delta\_step}=2.0; (C) Bot-IoT ex-\textit{Exfiltration}; (D) matched-OHE 20-trial Optuna learners ($J=5$).}\\
 \label{tab:supp_rev3}\\
 \toprule
 \textbf{Audit Block} & \textbf{Protocol / Variant} & \textbf{Model / Contrast} & \textbf{Mean / Diff} & \textbf{SD / CI$_{95}$} & \textbf{Seed / FPR / $p$} & \textbf{Notes} \\

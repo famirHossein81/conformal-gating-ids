@@ -1,6 +1,6 @@
 {\tiny\setlength{\tabcolsep}{2.2pt}
 \begin{longtable}{lllrrrrr}
-\caption{\textbf{Routing-Error Propagation Trace Across Topologies for All Rare Attack Classes.} Pooled test-flow counts across 10 folds under Class-Balanced (\texttt{cb}) weighting at the primary conformal operating point ($\alpha=0.01$; $\alpha=0.02$ on Bot-IoT), comparing single-stage \texttt{flat} LightGBM (aggregated across \texttt{results/*/confusion/*\_\_lgbm\_\_flat\_\_cb\_\_main.npz} via \texttt{rev\_flat\_routing\_breakdown.csv}) against \texttt{2tier} and \texttt{3tier} cascades (pooled from \texttt{results/*/routing\_trace.csv}). Under \texttt{flat}, \textbf{Lost Gate/L0} counts true attacks evicted as benign by the conformal gate $S(\mathbf{x}) \le \hat{q}$, and \textbf{Wrong Leaf} counts misattributed attack subclasses. Under \texttt{2tier}, L1 is the leaf classifier (\textbf{Lost L1} $=0$); under \texttt{3tier}, L1 routes attack families and L2 is the leaf.}
+\caption{\textbf{Rare-Class Routing-Error Trace ($J=10$).} Pooled test-flow counts under \texttt{cb} at $\alpha=0.01$ (Bot-IoT $\alpha=0.02$) for \texttt{flat}, \texttt{2tier} (\textbf{Lost L1} $=0$), and \texttt{3tier} LightGBM. \textbf{Lost Gate/L0}: evicted as benign ($S\le\hat{q}$); \textbf{Wrong Leaf}: misattributed attack.}
 \label{tab:routing_trace}\\
 \toprule
 \textbf{Dataset} & \textbf{Topology} & \textbf{Rare Class} & \textbf{Total} & \textbf{Lost Gate/L0} & \textbf{Lost L1} & \textbf{Wrong Leaf} & \textbf{Correct} \\

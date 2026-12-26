@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\caption{\textbf{Protocol Adaptations, Diagnostic Roles, and Provenance.} Summary of adaptations from \texttt{analysis\_plan.md} (dated 2026-11-03) and what each clarifies for NIDS evaluation.}
+\label{tab:protocol_deviations}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{p{3.0cm}p{3.3cm}p{4.3cm}p{2.2cm}p{3.1cm}}
+\toprule
+\textbf{Item} & \textbf{Planned Protocol} & \textbf{Actual Execution / Finding} & \textbf{Status} & \textbf{Where Reported} \\
+\midrule
+Bot-IoT conformal level ($\alpha$) & $\alpha=0.01$ across all benchmarks ($n_{\mathrm{cal,0}} \ge 99$) & Only $2/10$ folds feasible at $\alpha=0.01$; run at $\alpha=0.02$ ($n_{\mathrm{cal,0}} \in [72,114]$, $8/10$ hit $k=n_{\mathrm{cal,0}}$) & \textbf{Separate / Degenerate} (excl.\ from general claims) & Table~\ref{tab:datasets}, Table~\ref{tab:primary_operating_point}, Table~A10C \\
+\midrule
+Rare-class definition ($<2\%$) & Rare classes defined \emph{a priori} from attack counts & Pre-split majority downsampling flips 9 classes between raw and sampled $<2\%$ thresholds & \textbf{Both Reported} (raw-rare \& sampled-rare) & Table~\ref{tab:datasets}, Note~A1, Table~A8 \\
+\midrule
+Edge-IIoTset stabilization & Unbounded leaf updates ($\texttt{max\_delta\_step}=0.0$) & Added \texttt{max\_delta\_step}${}=2.0$ on dev set; $\beta^*=0.99$ saturates and $\mathrm{SD}\approx 0.19$--$0.36$ even at $\beta=0.9999$ & \textbf{Inconclusive} (high variance / sat.) & Table~\ref{tab:primary_operating_point}, Table~A4, Table~A10B \\
+\midrule
+\texttt{unsw\_official} HPO \& overlap & Disjoint dev-set HPO and test evaluation & Primary rows inherited pooled \texttt{unsw\_random} dev HPO; $10.4\%$ exact overlap + covariate shift & \textbf{Exploratory} (clean-HPO reruns added) & Tables~\ref{tab:primary_operating_point}, A7, A8, A10A \\
+\midrule
+Cross-learner comparisons (H5) & Single code version \& matched tuning across learners & Canonical Table~\ref{tab:primary_operating_point} spans two commits (\texttt{b853dba4}, \texttt{v4-1793705203}) on 3 datasets; \texttt{rev2}/\texttt{rev3} HPO shifts winner on \texttt{unsw\_official} & \textbf{Exploratory} ($J=5$ single-version OHE control added) & Note~A3, Table~\ref{tab:primary_operating_point}, Table~A10D \\
+\midrule
+Primary HPO freezing & Shared balanced-weight macro-F1 HPO across schemes & Can disadvantage unweighted \texttt{none}; $2\times5$ repeated-CV tests are approximate & \textbf{Descriptive} (per-scheme HPO agrees on primary pairs) & Table~\ref{tab:planned_comparisons}, Table~A8 \\
+\midrule
+CICIoT2023 \texttt{cb\_pow} & Evaluate \texttt{cb\_pow} on all corpora & Optuna selected $s^*=1.0$, making \texttt{cb\_pow} identical to \texttt{cb}; omitted & \textbf{Redundant / Omitted} & Note~A1, Table~A2 \\
+\midrule
+\texttt{TON-IoT Modbus} & Initial candidate corpus & Excluded: 4 register features and $71.5\%$ duplicates with conflicting labels & \textbf{Excluded} & Section~\ref{subsec:meth_prep} \\
+\midrule
+UNSW-NB15 drift timestamps & Chronological recalibration audit & Feature set lacks timestamps; CSV row-order tests reflect index-order sensitivity only & \textbf{Index-Order Only} & Fig.~\ref{fig:validity_drift}c, Note~A1 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}
